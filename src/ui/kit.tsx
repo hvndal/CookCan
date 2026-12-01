@@ -2,23 +2,36 @@ import * as Haptics from 'expo-haptics';
 import { Image } from 'expo-image';
 import { Check, Clock, Flame, Heart, Plus } from 'lucide-react-native';
 import type { ReactNode } from 'react';
-import { Platform, Pressable, StyleSheet, Text, type TextProps, View, type ViewStyle } from 'react-native';
+import { Dimensions, Platform, Pressable, StyleSheet, Text, type TextProps, View, type ViewStyle } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
+import i18n, { upper } from '@/i18n';
+
 import { c, f, r, s } from './theme';
+
+/** Anton only covers Latin scripts; other scripts use the heaviest system face instead of a mismatched fallback. */
+const posterFont = () => !/^(ru|uk|el|ar|he|ja|ko|zh)/.test(i18n.language ?? 'en');
+
+const width = Math.min(Dimensions.get('window').width, 430);
 
 const tap = () => { if (Platform.OS === 'ios') Haptics.selectionAsync(); };
 
 type Variant = 'body' | 'bodyM' | 'label' | 'labelM' | 'labelS' | 'caption' | 'eyebrow' | 'title' | 'titleL' | 'lead';
 export function Txt({ v = 'body', color = c.ink, center, style, ...p }: TextProps & { v?: Variant; color?: string; center?: boolean }) {
-  return <Text {...p} style={[t[v], { color }, center && { textAlign: 'center' }, style]} />;
+  return <Text {...p} style={[t[v], { color }, v === 'eyebrow' && /^ar/.test(i18n.language ?? '') && { letterSpacing: 0 }, center && { textAlign: 'center' }, style]} />;
 }
 /** Italic serif lead-in above a bold poster line. */
 export function Headline({ lead, poster, color = c.tomato, size = 46, center }: { lead?: string; poster: string; color?: string; size?: number; center?: boolean }) {
+  const text = upper(poster);
+  const anton = posterFont();
+  // Never break a word: shrink until the longest one fits the column (Anton is condensed, system faces are wide).
+  const longest = Math.max(...text.split(/\s+/).map(w => [...w].length));
+  const cjk = /^(ja|ko|zh)/.test(i18n.language ?? '');
+  const fit = cjk ? Math.max(26, Math.min(size * 0.85, (width - 56) / [...text].length)) : Math.min(anton ? size : size * 0.8, (width - 56) / (longest * (anton ? 0.5 : 0.74)));
   return (
     <View style={{ gap: 2 }}>
       {lead ? <Txt v="lead" center={center}>{lead}</Txt> : null}
-      <Text accessibilityRole="header" style={{ fontFamily: f.poster, fontSize: size, lineHeight: size * 1.02, color, textTransform: 'uppercase', textAlign: center ? 'center' : 'auto' }}>{poster}</Text>
+      <Text accessibilityRole="header" style={{ ...(anton ? { fontFamily: f.poster } : { fontWeight: '900' as const }), fontSize: fit, lineHeight: fit * (anton ? 1.02 : 1.12), color, textAlign: center ? 'center' : 'auto' }}>{text}</Text>
     </View>
   );
 }

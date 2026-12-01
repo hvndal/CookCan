@@ -15,16 +15,85 @@
         "CFBundleAllowMixedLocalizations": true
       }
     },
-    "web": { "output": "single" },
+    "web": {
+      "output": "single"
+    },
     "plugins": [
       "expo-router",
       "expo-font",
-      "expo-localization",
-      ["expo-splash-screen", { "backgroundColor": "#FBF6EE", "image": "./assets/brand/mark.png", "imageWidth": 140 }],
-      ["expo-camera", { "cameraPermission": "CookCan uses the camera to photograph your fridge and recognise ingredients.", "recordAudioAndroid": false }],
-      ["expo-image-picker", { "photosPermission": "CookCan uses a photo you choose to recognise ingredients." }]
+      [
+        "expo-localization",
+        {
+          "supportedLocales": {
+            "ios": [
+              "en",
+              "en-GB",
+              "en-AU",
+              "en-CA",
+              "fr",
+              "fr-CA",
+              "de",
+              "it",
+              "es",
+              "es-MX",
+              "es-419",
+              "pt-BR",
+              "pt-PT",
+              "nl",
+              "sv",
+              "da",
+              "nb",
+              "fi",
+              "pl",
+              "cs",
+              "sk",
+              "sl",
+              "hr",
+              "hu",
+              "ro",
+              "el",
+              "ca",
+              "ru",
+              "uk",
+              "tr",
+              "ar",
+              "he",
+              "ja",
+              "ko",
+              "zh-Hans",
+              "zh-Hant"
+            ]
+          }
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FBF6EE",
+          "image": "./assets/brand/mark.png",
+          "imageWidth": 140
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "CookCan uses the camera to photograph your fridge and recognise ingredients.",
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "CookCan uses a photo you choose to recognise ingredients."
+        }
+      ]
     ],
-    "experiments": { "typedRoutes": true, "reactCompiler": true },
-    "extra": { "supportsRTL": true }
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "supportsRTL": true
+    }
   }
 }
