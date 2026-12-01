@@ -1,0 +1,160 @@
+{
+  "welcome": {
+    "lead": "看看你的冰箱",
+    "poster": "能變出什麼。",
+    "body": "拍下手邊的食材，我們幫你找出藏在裡面的好料理。",
+    "start": "開始使用",
+    "have": "已經有帳號了？",
+    "signIn": "登入"
+  },
+  "auth": {
+    "lead": "登入後",
+    "poster": "開始下廚。",
+    "body": "你的食譜和購買紀錄會安全地保存在每一台裝置上。",
+    "freeTitle": "前 3 次掃描免費",
+    "freeBody": "付費前，先用自家冰箱試試看。",
+    "apple": "使用 Apple 繼續",
+    "google": "使用 Google 繼續",
+    "legal": "繼續即表示你同意我們的服務條款與隱私權政策。你掃描的照片會傳送給我們的 AI 合作夥伴，用來辨識食材。"
+  },
+  "home": {
+    "lead": "今天你的廚房裡",
+    "poster": "有什麼？",
+    "scanTitle": "掃描冰箱",
+    "scanBody": "拍張照，看看能煮什麼。",
+    "open": "開啟相機",
+    "left_other": "還剩 {{count}} 次免費掃描",
+    "saved": "收藏的食譜",
+    "savedCount_other": "{{count}} 個收藏",
+    "again": "再煮一次",
+    "empty": "你收藏的食譜會顯示在這裡。"
+  },
+  "tabs": {
+    "cook": "下廚",
+    "saved": "收藏",
+    "you": "我的"
+  },
+  "scan": {
+    "title": "掃描冰箱",
+    "hint": "三種以上的食材效果最好",
+    "photos": "照片",
+    "looking": "正在翻看你的冰箱…",
+    "allow": "允許使用相機",
+    "allowBody": "CookCan 需要使用相機來拍攝你的冰箱。"
+  },
+  "pick": {
+    "step": "第 2 步，共 3 步",
+    "lead": "這些是",
+    "poster": "我們找到的。",
+    "body": "點選你想用的食材。選三種以上，點子會更精彩。",
+    "fresh": "生鮮",
+    "fridge": "冷藏",
+    "added": "你加入的",
+    "add": "加入漏掉的食材",
+    "basics": "我還有鹽、胡椒、油和水",
+    "selected_other": "已選 {{count}} 項",
+    "more": "選三種以上，才有最棒的點子。",
+    "next": "選擇料理風格",
+    "rescan": "重新掃描"
+  },
+  "fix": {
+    "lead": "是不是",
+    "poster": "漏了什麼？",
+    "body": "相機難免會看錯。把漏掉的補上，認錯的點一下就能移除。",
+    "placeholder": "輸入食材",
+    "yours": "你的食材",
+    "done": "完成"
+  },
+  "mood": {
+    "step": "第 3 步，共 3 步",
+    "lead": "今天",
+    "poster": "想吃點什麼？",
+    "cuisine": "料理風格",
+    "diet": "飲食偏好",
+    "time": "時間",
+    "go": "看看我能煮什麼",
+    "min": "{{n}} 分鐘",
+    "any": "不限"
+  },
+  "cuisine": {
+    "surprise": "給我驚喜",
+    "mediterranean": "地中海料理",
+    "french": "法式料理",
+    "italian": "義式料理",
+    "mexican": "墨西哥料理",
+    "indian": "印度料理",
+    "japanese": "日式料理",
+    "chinese": "中式料理",
+    "thai": "泰式料理",
+    "middleEastern": "中東料理",
+    "korean": "韓式料理",
+    "greek": "希臘料理"
+  },
+  "diet": {
+    "keto": "生酮",
+    "vegetarian": "素食",
+    "vegan": "純素",
+    "glutenFree": "無麩質",
+    "dairyFree": "無乳製品",
+    "highProtein": "高蛋白",
+    "lowCarb": "低醣",
+    "halal": "清真"
+  },
+  "results": {
+    "lead": "今晚你能煮",
+    "poster_other": "{{count}} 道菜。",
+    "ready": "現在就能煮",
+    "readyNote": "食材都齊了",
+    "short": "只差一樣",
+    "shortNote": "值得順路買一下",
+    "addItem": "加入{{item}}",
+    "thinking": "正在為你找料理…"
+  },
+  "recipe": {
+    "total": "總時間",
+    "servings": "份數",
+    "kcal": "大卡／份",
+    "per": "每份：{{macros}}",
+    "ingredients": "食材",
+    "method": "作法",
+    "start": "開始下廚",
+    "disclaimer": "營養資訊為估算值。若有過敏，請查看食品標示。"
+  },
+  "unlock": {
+    "lead": "免費掃描已用完。",
+    "poster": "繼續下廚吧。",
+    "body": "升級 Pro，掃描和食譜無限使用，沒有廣告。",
+    "b1": "無限次掃描與食譜",
+    "b2": "各種料理風格與飲食偏好，以你的語言呈現",
+    "b3": "收藏喜愛的食譜，一步步跟著做",
+    "once": "一次買斷",
+    "onceNote": "付一次，煮一輩子。",
+    "oncePer": "一次性",
+    "best": "最划算",
+    "monthly": "Pro 月訂閱",
+    "monthlyNote": "隨時可取消",
+    "monthlyPer": "每月",
+    "cta": "以 {{price}} 解鎖",
+    "ctaMonthly": "以每月 {{price}} 開始使用 Pro",
+    "restore": "回復購買項目",
+    "terms": "服務條款",
+    "privacy": "隱私權政策",
+    "later": "先不用"
+  },
+  "you": {
+    "title": "我的",
+    "plan": "方案",
+    "free": "免費版",
+    "pro": "Pro",
+    "language": "語言",
+    "languageNote": "請至 iPhone「設定」更改",
+    "signOut": "登出",
+    "delete": "刪除帳號"
+  },
+  "common": {
+    "back": "返回",
+    "close": "關閉",
+    "save": "儲存",
+    "share": "分享"
+  }
+}

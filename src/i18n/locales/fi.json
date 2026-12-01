@@ -1,0 +1,164 @@
+{
+  "welcome": {
+    "lead": "Katso, mitä jääkaapistasi",
+    "poster": "voi syntyä.",
+    "body": "Ota kuva siitä, mitä sinulla on. Me löydämme siihen kätkeytyvät ruoat.",
+    "start": "Aloita",
+    "have": "Onko sinulla jo tili?",
+    "signIn": "Kirjaudu sisään"
+  },
+  "auth": {
+    "lead": "Kirjaudu sisään ja",
+    "poster": "ala kokata.",
+    "body": "Reseptisi ja ostoksesi pysyvät tallessa kaikilla laitteillasi.",
+    "freeTitle": "3 ensimmäistä skannausta ilmaiseksi",
+    "freeBody": "Kokeile omalla jääkaapillasi ennen kuin maksat.",
+    "apple": "Jatka Applella",
+    "google": "Jatka Googlella",
+    "legal": "Jatkamalla hyväksyt käyttöehtomme ja tietosuojakäytäntömme. Skannaamasi kuvat lähetetään tekoälykumppanillemme ainesten tunnistamista varten."
+  },
+  "home": {
+    "lead": "Mitä keittiöstäsi",
+    "poster": "löytyy tänään?",
+    "scanTitle": "Skannaa jääkaappisi",
+    "scanBody": "Ota kuva ja katso, mitä voit valmistaa.",
+    "open": "Avaa kamera",
+    "left_one": "{{count}} ilmainen skannaus jäljellä",
+    "left_other": "{{count}} ilmaista skannausta jäljellä",
+    "saved": "Tallennetut reseptit",
+    "savedCount_one": "{{count}} suosikki",
+    "savedCount_other": "{{count}} suosikkia",
+    "again": "Kokkaa uudelleen",
+    "empty": "Tallentamasi reseptit näkyvät täällä."
+  },
+  "tabs": {
+    "cook": "Kokkaa",
+    "saved": "Tallennetut",
+    "you": "Profiili"
+  },
+  "scan": {
+    "title": "Skannaa jääkaappisi",
+    "hint": "Parhaiten toimii kolmella tai useammalla aineksella",
+    "photos": "Kuvat",
+    "looking": "Kurkistetaan jääkaappiisi…",
+    "allow": "Salli kamera",
+    "allowBody": "CookCan tarvitsee kameraa jääkaappisi kuvaamiseen."
+  },
+  "pick": {
+    "step": "Vaihe 2/3",
+    "lead": "Tämän kaiken",
+    "poster": "löysimme.",
+    "body": "Napauta aineksia, joista haluat kokata. Kolmella tai useammalla saat parhaat ideat.",
+    "fresh": "Tuoreet",
+    "fridge": "Jääkaappi",
+    "added": "Itse lisätyt",
+    "add": "Lisää jotain, mikä jäi huomaamatta",
+    "basics": "Minulla on myös suolaa, pippuria, öljyä ja vettä",
+    "selected_one": "{{count}} valittu",
+    "selected_other": "{{count}} valittu",
+    "more": "Valitse vähintään kolme, niin saat parhaat ideat.",
+    "next": "Valitse keittiö",
+    "rescan": "Skannaa uudelleen"
+  },
+  "fix": {
+    "lead": "Jäikö jotain",
+    "poster": "huomaamatta?",
+    "body": "Kamera voi erehtyä. Lisää puuttuvat ainekset ja poista väärin tunnistetut napauttamalla niitä.",
+    "placeholder": "Kirjoita ainesosa",
+    "yours": "Omat aineksesi",
+    "done": "Valmis"
+  },
+  "mood": {
+    "step": "Vaihe 3/3",
+    "lead": "Mitä tänään",
+    "poster": "tekisi mieli?",
+    "cuisine": "Keittiö",
+    "diet": "Ruokavalio",
+    "time": "Aika",
+    "go": "Näytä, mitä voin valmistaa",
+    "min": "{{n}} min",
+    "any": "Ei väliä"
+  },
+  "cuisine": {
+    "surprise": "Yllätä minut",
+    "mediterranean": "Välimerellinen",
+    "french": "Ranskalainen",
+    "italian": "Italialainen",
+    "mexican": "Meksikolainen",
+    "indian": "Intialainen",
+    "japanese": "Japanilainen",
+    "chinese": "Kiinalainen",
+    "thai": "Thaimaalainen",
+    "middleEastern": "Lähi-itä",
+    "korean": "Korealainen",
+    "greek": "Kreikkalainen"
+  },
+  "diet": {
+    "keto": "Keto",
+    "vegetarian": "Kasvis",
+    "vegan": "Vegaaninen",
+    "glutenFree": "Gluteeniton",
+    "dairyFree": "Maidoton",
+    "highProtein": "Runsasproteiininen",
+    "lowCarb": "Vähähiilihydraattinen",
+    "halal": "Halal"
+  },
+  "results": {
+    "lead": "Tänä iltana voit tehdä",
+    "poster_one": "{{count}} ruoan.",
+    "poster_other": "{{count}} ruokaa.",
+    "ready": "Valmiina heti",
+    "readyNote": "Sinulla on kaikki ainekset",
+    "short": "Yksi aines puuttuu",
+    "shortNote": "Pienen kauppareissun arvoinen",
+    "addItem": "Lisää {{item}}",
+    "thinking": "Etsitään sinulle ruokia…"
+  },
+  "recipe": {
+    "total": "Kokonaisaika",
+    "servings": "Annoksia",
+    "kcal": "kcal/annos",
+    "per": "Annosta kohden: {{macros}}",
+    "ingredients": "Ainekset",
+    "method": "Valmistus",
+    "start": "Aloita kokkaus",
+    "disclaimer": "Ravintoarvot ovat arvioita. Tarkista pakkausmerkinnät, jos sinulla on allergia."
+  },
+  "unlock": {
+    "lead": "Se oli viimeinen ilmainen skannauksesi.",
+    "poster": "Jatka kokkaamista.",
+    "body": "Hanki Pro, niin saat rajattomasti skannauksia ja reseptejä. Ei mainoksia.",
+    "b1": "Rajattomasti skannauksia ja reseptejä",
+    "b2": "Kaikki keittiöt ja ruokavaliot omalla kielelläsi",
+    "b3": "Tallenna suosikit ja kokkaa vaihe vaiheelta",
+    "once": "Kertaosto",
+    "onceNote": "Maksa kerran. Kokkaa aina.",
+    "oncePer": "kertamaksu",
+    "best": "Paras tarjous",
+    "monthly": "Pro kuukausittain",
+    "monthlyNote": "Peru milloin tahansa",
+    "monthlyPer": "kuukaudessa",
+    "cta": "Avaa hintaan {{price}}",
+    "ctaMonthly": "Aloita Pro hintaan {{price}}/kk",
+    "restore": "Palauta ostot",
+    "terms": "Käyttöehdot",
+    "privacy": "Tietosuoja",
+    "later": "Ei nyt"
+  },
+  "you": {
+    "title": "Profiili",
+    "plan": "Taso",
+    "free": "Ilmainen",
+    "pro": "Pro",
+    "language": "Kieli",
+    "languageNote": "Vaihda se iPhonen Asetuksista",
+    "signOut": "Kirjaudu ulos",
+    "delete": "Poista tili"
+  },
+  "common": {
+    "back": "Takaisin",
+    "close": "Sulje",
+    "save": "Tallenna",
+    "share": "Jaa"
+  }
+}

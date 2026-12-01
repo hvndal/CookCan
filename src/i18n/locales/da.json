@@ -1,0 +1,164 @@
+{
+  "welcome": {
+    "lead": "Se, hvad dit køleskab",
+    "poster": "kan blive til.",
+    "body": "Tag et billede af det, du har. Vi finder de retter, der gemmer sig i det.",
+    "start": "Kom i gang",
+    "have": "Har du allerede en konto?",
+    "signIn": "Log ind"
+  },
+  "auth": {
+    "lead": "Log ind, og",
+    "poster": "gå i køkkenet.",
+    "body": "Dine opskrifter og dit køb er i sikre hænder på alle dine enheder.",
+    "freeTitle": "Dine første 3 scanninger er gratis",
+    "freeBody": "Prøv det på dit eget køleskab, før du betaler.",
+    "apple": "Fortsæt med Apple",
+    "google": "Fortsæt med Google",
+    "legal": "Når du fortsætter, accepterer du vores vilkår og privatlivspolitik. De billeder, du scanner, sendes til vores AI-partner, så ingredienserne kan genkendes."
+  },
+  "home": {
+    "lead": "Hvad har du i",
+    "poster": "køkkenet i dag?",
+    "scanTitle": "Scan dit køleskab",
+    "scanBody": "Tag et billede, og se, hvad du kan lave.",
+    "open": "Åbn kameraet",
+    "left_one": "{{count}} gratis scanning tilbage",
+    "left_other": "{{count}} gratis scanninger tilbage",
+    "saved": "Gemte opskrifter",
+    "savedCount_one": "{{count}} favorit",
+    "savedCount_other": "{{count}} favoritter",
+    "again": "Lav igen",
+    "empty": "Dine gemte opskrifter dukker op her."
+  },
+  "tabs": {
+    "cook": "Lav mad",
+    "saved": "Gemt",
+    "you": "Dig"
+  },
+  "scan": {
+    "title": "Scan dit køleskab",
+    "hint": "Tre eller flere ingredienser fungerer bedst",
+    "photos": "Billeder",
+    "looking": "Kigger i dit køleskab…",
+    "allow": "Tillad kamera",
+    "allowBody": "CookCan skal bruge kameraet til at tage billeder af dit køleskab."
+  },
+  "pick": {
+    "step": "Trin 2 af 3",
+    "lead": "Her er, hvad",
+    "poster": "vi fandt.",
+    "body": "Tryk på det, du vil lave mad med. Tre eller flere giver de bedste idéer.",
+    "fresh": "Frisk",
+    "fridge": "Køleskab",
+    "added": "Tilføjet af dig",
+    "add": "Tilføj noget, vi overså",
+    "basics": "Jeg har også salt, peber, olie og vand",
+    "selected_one": "{{count}} valgt",
+    "selected_other": "{{count}} valgt",
+    "more": "Vælg tre eller flere for at få de bedste idéer.",
+    "next": "Vælg køkken",
+    "rescan": "Scan igen"
+  },
+  "fix": {
+    "lead": "Overså vi",
+    "poster": "noget?",
+    "body": "Kameraet kan tage fejl. Tilføj det, der mangler, og tryk på det, der er forkert, for at fjerne det.",
+    "placeholder": "Skriv en ingrediens",
+    "yours": "Dine ingredienser",
+    "done": "Færdig"
+  },
+  "mood": {
+    "step": "Trin 3 af 3",
+    "lead": "Hvad har du",
+    "poster": "lyst til?",
+    "cuisine": "Køkken",
+    "diet": "Kost",
+    "time": "Tid",
+    "go": "Vis mig, hvad jeg kan lave",
+    "min": "{{n}} min.",
+    "any": "Valgfri"
+  },
+  "cuisine": {
+    "surprise": "Overrask mig",
+    "mediterranean": "Middelhavet",
+    "french": "Fransk",
+    "italian": "Italiensk",
+    "mexican": "Mexicansk",
+    "indian": "Indisk",
+    "japanese": "Japansk",
+    "chinese": "Kinesisk",
+    "thai": "Thailandsk",
+    "middleEastern": "Mellemøstlig",
+    "korean": "Koreansk",
+    "greek": "Græsk"
+  },
+  "diet": {
+    "keto": "Keto",
+    "vegetarian": "Vegetarisk",
+    "vegan": "Vegansk",
+    "glutenFree": "Glutenfri",
+    "dairyFree": "Mælkefri",
+    "highProtein": "Proteinrig",
+    "lowCarb": "Low carb",
+    "halal": "Halal"
+  },
+  "results": {
+    "lead": "Du kan lave",
+    "poster_one": "{{count}} ret i aften.",
+    "poster_other": "{{count}} retter i aften.",
+    "ready": "Klar nu",
+    "readyNote": "Du har det hele",
+    "short": "Mangler én ting",
+    "shortNote": "En hurtig indkøbstur værd",
+    "addItem": "Tilføj {{item}}",
+    "thinking": "Finder dine retter…"
+  },
+  "recipe": {
+    "total": "Samlet tid",
+    "servings": "Portioner",
+    "kcal": "kcal pr. portion",
+    "per": "Pr. portion: {{macros}}",
+    "ingredients": "Ingredienser",
+    "method": "Sådan gør du",
+    "start": "Begynd at lave mad",
+    "disclaimer": "Næringsindholdet er et skøn. Tjek varedeklarationen, hvis du har allergi."
+  },
+  "unlock": {
+    "lead": "Det var din sidste gratis scanning.",
+    "poster": "Lav mad videre.",
+    "body": "Opgrader til Pro, og få ubegrænsede scanninger og opskrifter. Ingen reklamer.",
+    "b1": "Ubegrænsede scanninger og opskrifter",
+    "b2": "Alle køkkener og kostformer – på dit sprog",
+    "b3": "Gem favoritter, og lav mad trin for trin",
+    "once": "Engangskøb",
+    "onceNote": "Betal én gang. Lav mad for altid.",
+    "oncePer": "én gang",
+    "best": "Mest for pengene",
+    "monthly": "Pro pr. måned",
+    "monthlyNote": "Opsig når som helst",
+    "monthlyPer": "pr. måned",
+    "cta": "Lås op for {{price}}",
+    "ctaMonthly": "Start Pro for {{price}} om måneden",
+    "restore": "Gendan køb",
+    "terms": "Vilkår",
+    "privacy": "Privatliv",
+    "later": "Ikke nu"
+  },
+  "you": {
+    "title": "Dig",
+    "plan": "Plan",
+    "free": "Gratis",
+    "pro": "Pro",
+    "language": "Sprog",
+    "languageNote": "Skift det i Indstillinger på din iPhone",
+    "signOut": "Log ud",
+    "delete": "Slet konto"
+  },
+  "common": {
+    "back": "Tilbage",
+    "close": "Luk",
+    "save": "Gem",
+    "share": "Del"
+  }
+}

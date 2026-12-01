@@ -1,0 +1,160 @@
+{
+  "welcome": {
+    "lead": "看看你的冰箱",
+    "poster": "能变出什么。",
+    "body": "拍一张现有食材的照片，我们帮你找出藏在里面的美味。",
+    "start": "开始使用",
+    "have": "已有账号？",
+    "signIn": "登录"
+  },
+  "auth": {
+    "lead": "登录后",
+    "poster": "开始下厨。",
+    "body": "你的食谱和购买记录会在所有设备上安全保存。",
+    "freeTitle": "前 3 次扫描免费",
+    "freeBody": "付费之前，先用自家冰箱试试看。",
+    "apple": "通过 Apple 继续",
+    "google": "通过 Google 继续",
+    "legal": "继续即表示你同意我们的服务条款和隐私政策。你扫描的照片会发送给我们的 AI 合作伙伴，用于识别食材。"
+  },
+  "home": {
+    "lead": "今天你的厨房里",
+    "poster": "有什么？",
+    "scanTitle": "扫描冰箱",
+    "scanBody": "拍张照片，看看能做什么菜。",
+    "open": "打开相机",
+    "left_other": "还剩 {{count}} 次免费扫描",
+    "saved": "收藏的食谱",
+    "savedCount_other": "{{count}} 个收藏",
+    "again": "再做一次",
+    "empty": "你收藏的食谱会显示在这里。"
+  },
+  "tabs": {
+    "cook": "做菜",
+    "saved": "收藏",
+    "you": "我的"
+  },
+  "scan": {
+    "title": "扫描冰箱",
+    "hint": "三种以上食材效果最佳",
+    "photos": "照片",
+    "looking": "正在查看你的冰箱…",
+    "allow": "允许使用相机",
+    "allowBody": "CookCan 需要使用相机来拍摄你的冰箱。"
+  },
+  "pick": {
+    "step": "第 2 步，共 3 步",
+    "lead": "这些是",
+    "poster": "我们找到的。",
+    "body": "点选你想用的食材。选三种以上，灵感更丰富。",
+    "fresh": "生鲜",
+    "fridge": "冷藏",
+    "added": "你添加的",
+    "add": "添加漏掉的食材",
+    "basics": "我还有盐、胡椒、油和水",
+    "selected_other": "已选 {{count}} 项",
+    "more": "选三种以上，才能获得最佳灵感。",
+    "next": "选择菜系",
+    "rescan": "重新扫描"
+  },
+  "fix": {
+    "lead": "是不是",
+    "poster": "漏了什么？",
+    "body": "相机偶尔会认错。把漏掉的加上，认错的点一下即可移除。",
+    "placeholder": "输入食材",
+    "yours": "你的食材",
+    "done": "完成"
+  },
+  "mood": {
+    "step": "第 3 步，共 3 步",
+    "lead": "今天",
+    "poster": "想吃点什么？",
+    "cuisine": "菜系",
+    "diet": "饮食偏好",
+    "time": "时间",
+    "go": "看看我能做什么",
+    "min": "{{n}} 分钟",
+    "any": "不限"
+  },
+  "cuisine": {
+    "surprise": "给我个惊喜",
+    "mediterranean": "地中海菜",
+    "french": "法国菜",
+    "italian": "意大利菜",
+    "mexican": "墨西哥菜",
+    "indian": "印度菜",
+    "japanese": "日本料理",
+    "chinese": "中餐",
+    "thai": "泰国菜",
+    "middleEastern": "中东菜",
+    "korean": "韩国料理",
+    "greek": "希腊菜"
+  },
+  "diet": {
+    "keto": "生酮",
+    "vegetarian": "素食",
+    "vegan": "纯素",
+    "glutenFree": "无麸质",
+    "dairyFree": "无乳制品",
+    "highProtein": "高蛋白",
+    "lowCarb": "低碳水",
+    "halal": "清真"
+  },
+  "results": {
+    "lead": "今晚你能做",
+    "poster_other": "{{count}} 道菜。",
+    "ready": "现在就能做",
+    "readyNote": "食材都齐了",
+    "short": "只差一样",
+    "shortNote": "值得顺路买一下",
+    "addItem": "添加{{item}}",
+    "thinking": "正在为你找菜…"
+  },
+  "recipe": {
+    "total": "总用时",
+    "servings": "份量",
+    "kcal": "千卡/份",
+    "per": "每份：{{macros}}",
+    "ingredients": "用料",
+    "method": "做法",
+    "start": "开始烹饪",
+    "disclaimer": "营养数据为估算值。如有过敏，请查看食品标签。"
+  },
+  "unlock": {
+    "lead": "免费扫描已用完。",
+    "poster": "继续下厨吧。",
+    "body": "升级 Pro，扫描和食谱无限畅享，没有广告。",
+    "b1": "无限次扫描与食谱",
+    "b2": "各种菜系和饮食偏好，用你的语言呈现",
+    "b3": "收藏喜欢的食谱，一步步跟着做",
+    "once": "一次买断",
+    "onceNote": "一次付费，永久使用。",
+    "oncePer": "一次性",
+    "best": "最划算",
+    "monthly": "Pro 月度订阅",
+    "monthlyNote": "随时可取消",
+    "monthlyPer": "每月",
+    "cta": "{{price}} 解锁",
+    "ctaMonthly": "以每月 {{price}} 开通 Pro",
+    "restore": "恢复购买",
+    "terms": "服务条款",
+    "privacy": "隐私政策",
+    "later": "以后再说"
+  },
+  "you": {
+    "title": "我的",
+    "plan": "方案",
+    "free": "免费版",
+    "pro": "Pro",
+    "language": "语言",
+    "languageNote": "请在 iPhone“设置”中更改",
+    "signOut": "退出登录",
+    "delete": "删除账号"
+  },
+  "common": {
+    "back": "返回",
+    "close": "关闭",
+    "save": "保存",
+    "share": "分享"
+  }
+}

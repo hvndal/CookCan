@@ -1,0 +1,164 @@
+{
+  "welcome": {
+    "lead": "Se vad ditt kylskåp",
+    "poster": "kan bli.",
+    "body": "Ta en bild på det du har hemma. Vi hittar rätterna som gömmer sig där.",
+    "start": "Kom igång",
+    "have": "Har du redan ett konto?",
+    "signIn": "Logga in"
+  },
+  "auth": {
+    "lead": "Logga in och",
+    "poster": "börja laga.",
+    "body": "Dina recept och ditt köp finns tryggt på alla dina enheter.",
+    "freeTitle": "Dina 3 första skanningar är gratis",
+    "freeBody": "Testa på ditt eget kylskåp innan du betalar.",
+    "apple": "Fortsätt med Apple",
+    "google": "Fortsätt med Google",
+    "legal": "Genom att fortsätta godkänner du våra villkor och vår integritetspolicy. Bilderna du skannar skickas till vår AI-partner för att känna igen ingredienser."
+  },
+  "home": {
+    "lead": "Vad finns i",
+    "poster": "köket idag?",
+    "scanTitle": "Skanna kylskåpet",
+    "scanBody": "Ta en bild och se vad du kan laga.",
+    "open": "Öppna kameran",
+    "left_one": "{{count}} gratis skanning kvar",
+    "left_other": "{{count}} gratis skanningar kvar",
+    "saved": "Sparade recept",
+    "savedCount_one": "{{count}} favorit",
+    "savedCount_other": "{{count}} favoriter",
+    "again": "Laga igen",
+    "empty": "Dina sparade recept hamnar här."
+  },
+  "tabs": {
+    "cook": "Laga",
+    "saved": "Sparat",
+    "you": "Du"
+  },
+  "scan": {
+    "title": "Skanna kylskåpet",
+    "hint": "Tre eller fler ingredienser ger bäst resultat",
+    "photos": "Bilder",
+    "looking": "Kikar in i ditt kylskåp…",
+    "allow": "Tillåt kameran",
+    "allowBody": "CookCan behöver kameran för att fota ditt kylskåp."
+  },
+  "pick": {
+    "step": "Steg 2 av 3",
+    "lead": "Det här",
+    "poster": "hittade vi.",
+    "body": "Tryck på det du vill laga mat med. Tre eller fler ger de bästa idéerna.",
+    "fresh": "Färskt",
+    "fridge": "Kylskåp",
+    "added": "Tillagt av dig",
+    "add": "Lägg till något vi missade",
+    "basics": "Jag har också salt, peppar, olja och vatten",
+    "selected_one": "{{count}} vald",
+    "selected_other": "{{count}} valda",
+    "more": "Välj tre eller fler för de bästa idéerna.",
+    "next": "Välj kök",
+    "rescan": "Skanna igen"
+  },
+  "fix": {
+    "lead": "Missade vi",
+    "poster": "något?",
+    "body": "Kameran kan ta fel ibland. Lägg till det den missade och tryck på det som blev fel för att ta bort det.",
+    "placeholder": "Skriv en ingrediens",
+    "yours": "Dina ingredienser",
+    "done": "Klar"
+  },
+  "mood": {
+    "step": "Steg 3 av 3",
+    "lead": "Vad är du",
+    "poster": "sugen på?",
+    "cuisine": "Kök",
+    "diet": "Kost",
+    "time": "Tid",
+    "go": "Visa vad jag kan laga",
+    "min": "{{n}} min",
+    "any": "Valfritt"
+  },
+  "cuisine": {
+    "surprise": "Överraska mig",
+    "mediterranean": "Medelhavet",
+    "french": "Franskt",
+    "italian": "Italienskt",
+    "mexican": "Mexikanskt",
+    "indian": "Indiskt",
+    "japanese": "Japanskt",
+    "chinese": "Kinesiskt",
+    "thai": "Thailändskt",
+    "middleEastern": "Mellanöstern",
+    "korean": "Koreanskt",
+    "greek": "Grekiskt"
+  },
+  "diet": {
+    "keto": "Keto",
+    "vegetarian": "Vegetarisk",
+    "vegan": "Vegansk",
+    "glutenFree": "Glutenfri",
+    "dairyFree": "Mjölkfri",
+    "highProtein": "Proteinrik",
+    "lowCarb": "Lågkolhydrat",
+    "halal": "Halal"
+  },
+  "results": {
+    "lead": "Du kan laga",
+    "poster_one": "{{count}} rätt ikväll.",
+    "poster_other": "{{count}} rätter ikväll.",
+    "ready": "Klart att laga",
+    "readyNote": "Du har allt hemma",
+    "short": "En sak saknas",
+    "shortNote": "Värt en snabb tur till affären",
+    "addItem": "Lägg till {{item}}",
+    "thinking": "Letar fram dina rätter…"
+  },
+  "recipe": {
+    "total": "Total tid",
+    "servings": "Portioner",
+    "kcal": "kcal per portion",
+    "per": "Per portion: {{macros}}",
+    "ingredients": "Ingredienser",
+    "method": "Gör så här",
+    "start": "Börja laga",
+    "disclaimer": "Näringsvärdena är uppskattningar. Läs på förpackningen om du har en allergi."
+  },
+  "unlock": {
+    "lead": "Det var din sista gratisskanning.",
+    "poster": "Fortsätt laga.",
+    "body": "Skaffa Pro för obegränsat med skanningar och recept. Ingen reklam.",
+    "b1": "Obegränsat med skanningar och recept",
+    "b2": "Alla kök och koster, på ditt språk",
+    "b3": "Spara favoriter och laga steg för steg",
+    "once": "Engångsköp",
+    "onceNote": "Betala en gång. Laga för alltid.",
+    "oncePer": "engångsbelopp",
+    "best": "Mest prisvärt",
+    "monthly": "Pro per månad",
+    "monthlyNote": "Avsluta när du vill",
+    "monthlyPer": "per månad",
+    "cta": "Lås upp för {{price}}",
+    "ctaMonthly": "Starta Pro för {{price}} i månaden",
+    "restore": "Återställ köp",
+    "terms": "Villkor",
+    "privacy": "Integritet",
+    "later": "Inte nu"
+  },
+  "you": {
+    "title": "Du",
+    "plan": "Plan",
+    "free": "Gratis",
+    "pro": "Pro",
+    "language": "Språk",
+    "languageNote": "Ändra det i iPhone-inställningarna",
+    "signOut": "Logga ut",
+    "delete": "Radera konto"
+  },
+  "common": {
+    "back": "Tillbaka",
+    "close": "Stäng",
+    "save": "Spara",
+    "share": "Dela"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "welcome": {
+    "lead": "Se hva kjøleskapet",
+    "poster": "kan bli til.",
+    "body": "Ta et bilde av det du har. Vi finner rettene som gjemmer seg der.",
+    "start": "Kom i gang",
+    "have": "Har du allerede en konto?",
+    "signIn": "Logg inn"
+  },
+  "auth": {
+    "lead": "Logg inn og",
+    "poster": "lag mat.",
+    "body": "Oppskriftene og kjøpet ditt er trygt lagret på alle enhetene dine.",
+    "freeTitle": "De 3 første skanningene er gratis",
+    "freeBody": "Prøv det på ditt eget kjøleskap før du betaler.",
+    "apple": "Fortsett med Apple",
+    "google": "Fortsett med Google",
+    "legal": "Ved å fortsette godtar du vilkårene og personvernerklæringen vår. Bildene du skanner, sendes til AI-partneren vår for å gjenkjenne ingredienser."
+  },
+  "home": {
+    "lead": "Hva har du på",
+    "poster": "kjøkkenet i dag?",
+    "scanTitle": "Skann kjøleskapet",
+    "scanBody": "Ta et bilde og se hva du kan lage.",
+    "open": "Åpne kameraet",
+    "left_one": "{{count}} gratis skanning igjen",
+    "left_other": "{{count}} gratis skanninger igjen",
+    "saved": "Lagrede oppskrifter",
+    "savedCount_one": "{{count}} favoritt",
+    "savedCount_other": "{{count}} favoritter",
+    "again": "Lag igjen",
+    "empty": "De lagrede oppskriftene dine dukker opp her."
+  },
+  "tabs": {
+    "cook": "Lag mat",
+    "saved": "Lagret",
+    "you": "Deg"
+  },
+  "scan": {
+    "title": "Skann kjøleskapet",
+    "hint": "Tre eller flere ingredienser fungerer best",
+    "photos": "Bilder",
+    "looking": "Kikker i kjøleskapet ditt…",
+    "allow": "Tillat kamera",
+    "allowBody": "CookCan trenger kameraet for å ta bilde av kjøleskapet ditt."
+  },
+  "pick": {
+    "step": "Trinn 2 av 3",
+    "lead": "Dette er det",
+    "poster": "vi fant.",
+    "body": "Trykk på det du vil lage mat med. Tre eller flere gir de beste ideene.",
+    "fresh": "Ferskt",
+    "fridge": "Kjøleskap",
+    "added": "Lagt til av deg",
+    "add": "Legg til noe vi overså",
+    "basics": "Jeg har også salt, pepper, olje og vann",
+    "selected_one": "{{count}} valgt",
+    "selected_other": "{{count}} valgt",
+    "more": "Velg tre eller flere for de beste ideene.",
+    "next": "Velg kjøkken",
+    "rescan": "Skann på nytt"
+  },
+  "fix": {
+    "lead": "Overså vi",
+    "poster": "noe?",
+    "body": "Kameraet kan ta feil. Legg til det som mangler, og trykk på det som ble feil for å fjerne det.",
+    "placeholder": "Skriv inn en ingrediens",
+    "yours": "Ingrediensene dine",
+    "done": "Ferdig"
+  },
+  "mood": {
+    "step": "Trinn 3 av 3",
+    "lead": "Hva har du",
+    "poster": "lyst på?",
+    "cuisine": "Kjøkken",
+    "diet": "Kosthold",
+    "time": "Tid",
+    "go": "Vis meg hva jeg kan lage",
+    "min": "{{n}} min",
+    "any": "Valgfritt"
+  },
+  "cuisine": {
+    "surprise": "Overrask meg",
+    "mediterranean": "Middelhavet",
+    "french": "Fransk",
+    "italian": "Italiensk",
+    "mexican": "Meksikansk",
+    "indian": "Indisk",
+    "japanese": "Japansk",
+    "chinese": "Kinesisk",
+    "thai": "Thai",
+    "middleEastern": "Midtøsten",
+    "korean": "Koreansk",
+    "greek": "Gresk"
+  },
+  "diet": {
+    "keto": "Keto",
+    "vegetarian": "Vegetar",
+    "vegan": "Vegansk",
+    "glutenFree": "Glutenfri",
+    "dairyFree": "Melkefri",
+    "highProtein": "Proteinrik",
+    "lowCarb": "Lavkarbo",
+    "halal": "Halal"
+  },
+  "results": {
+    "lead": "Du kan lage",
+    "poster_one": "{{count}} rett i kveld.",
+    "poster_other": "{{count}} retter i kveld.",
+    "ready": "Klar nå",
+    "readyNote": "Du har alt du trenger",
+    "short": "Mangler én ting",
+    "shortNote": "Verdt en rask tur i butikken",
+    "addItem": "Legg til {{item}}",
+    "thinking": "Finner rettene dine…"
+  },
+  "recipe": {
+    "total": "Total tid",
+    "servings": "Porsjoner",
+    "kcal": "kcal per porsjon",
+    "per": "Per porsjon: {{macros}}",
+    "ingredients": "Ingredienser",
+    "method": "Slik gjør du",
+    "start": "Begynn å lage",
+    "disclaimer": "Næringsinnholdet er et anslag. Sjekk emballasjen hvis du har en allergi."
+  },
+  "unlock": {
+    "lead": "Det var den siste gratis skanningen din.",
+    "poster": "Fortsett å lage mat.",
+    "body": "Oppgrader til Pro for ubegrensede skanninger og oppskrifter. Ingen reklame.",
+    "b1": "Ubegrensede skanninger og oppskrifter",
+    "b2": "Alle kjøkken og kosthold, på ditt språk",
+    "b3": "Lagre favoritter og lag mat trinn for trinn",
+    "once": "Engangskjøp",
+    "onceNote": "Betal én gang. Lag mat for alltid.",
+    "oncePer": "én gang",
+    "best": "Mest for pengene",
+    "monthly": "Pro månedlig",
+    "monthlyNote": "Avslutt når som helst",
+    "monthlyPer": "per måned",
+    "cta": "Lås opp for {{price}}",
+    "ctaMonthly": "Start Pro for {{price}} i måneden",
+    "restore": "Gjenopprett kjøp",
+    "terms": "Vilkår",
+    "privacy": "Personvern",
+    "later": "Ikke nå"
+  },
+  "you": {
+    "title": "Deg",
+    "plan": "Plan",
+    "free": "Gratis",
+    "pro": "Pro",
+    "language": "Språk",
+    "languageNote": "Endre det i Innstillinger på iPhone",
+    "signOut": "Logg ut",
+    "delete": "Slett konto"
+  },
+  "common": {
+    "back": "Tilbake",
+    "close": "Lukk",
+    "save": "Lagre",
+    "share": "Del"
+  }
+}
