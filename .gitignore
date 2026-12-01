@@ -36,3 +36,6 @@ node_modules/
 dist/
 npm-debug.*
 web-build/
+.expo/
+dist/
+expo-env.d.ts

@@ -1,0 +1,40 @@
+import { router } from 'expo-router';
+import { Plus, Search } from 'lucide-react-native';
+import { useState } from 'react';
+import { useTranslation } from 'react-i18next';
+import { KeyboardAvoidingView, Platform, ScrollView, TextInput, View } from 'react-native';
+
+import { useStore } from '@/lib/store';
+import { Button, Headline, IconBtn, IngredientChip, Row, Screen, Txt } from '@/ui/kit';
+import { c, r, s } from '@/ui/theme';
+
+/** Typing is the safety net for when the camera gets something wrong. */
+export default function Fix() {
+  const { t } = useTranslation();
+  const { ingredients, toggleIngredient, addIngredient } = useStore();
+  const [text, setText] = useState('');
+  const add = () => { addIngredient(text); setText(''); };
+  return (
+    <Screen pad={false}>
+      <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
+        <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ padding: s.xxl, gap: s.xl }}>
+          <View style={{ gap: s.sm }}>
+            <Headline lead={t('fix.lead')} poster={t('fix.poster')} />
+            <Txt v="bodyM" color={c.muted}>{t('fix.body')}</Txt>
+          </View>
+          <Row gap={s.sm} style={{ backgroundColor: c.surface, borderWidth: 2, borderColor: c.raspberry, borderRadius: r.md, paddingStart: s.lg, paddingEnd: s.sm, minHeight: 56 }}>
+            <Search size={20} color={c.muted} />
+            <TextInput value={text} onChangeText={setText} onSubmitEditing={add} placeholder={t('fix.placeholder')} placeholderTextColor={c.muted} returnKeyType="done" autoFocus
+              style={{ flex: 1, fontSize: 17, color: c.ink, paddingVertical: s.md }} accessibilityLabel={t('fix.placeholder')} />
+            <IconBtn label={t('pick.add')} onPress={add}><Plus size={22} color={c.raspberry} /></IconBtn>
+          </Row>
+          <View style={{ gap: s.md }}>
+            <Txt v="eyebrow" color={c.muted}>{t('fix.yours')}</Txt>
+            <Row wrap>{ingredients.map((i) => <IngredientChip key={i.id} label={i.name} selected={i.selected} onPress={() => toggleIngredient(i.id)} />)}</Row>
+          </View>
+        </ScrollView>
+        <View style={{ padding: s.xxl, paddingTop: s.md }}><Button label={t('fix.done')} onPress={() => router.back()} /></View>
+      </KeyboardAvoidingView>
+    </Screen>
+  );
+}

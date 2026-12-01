@@ -1,0 +1,121 @@
+import * as Haptics from 'expo-haptics';
+import { Image } from 'expo-image';
+import { Check, Clock, Flame, Heart, Plus } from 'lucide-react-native';
+import type { ReactNode } from 'react';
+import { Platform, Pressable, StyleSheet, Text, type TextProps, View, type ViewStyle } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
+
+import { c, f, r, s } from './theme';
+
+const tap = () => { if (Platform.OS === 'ios') Haptics.selectionAsync(); };
+
+type Variant = 'body' | 'bodyM' | 'label' | 'labelM' | 'labelS' | 'caption' | 'eyebrow' | 'title' | 'titleL' | 'lead';
+export function Txt({ v = 'body', color = c.ink, center, style, ...p }: TextProps & { v?: Variant; color?: string; center?: boolean }) {
+  return <Text {...p} style={[t[v], { color }, center && { textAlign: 'center' }, style]} />;
+}
+/** Italic serif lead-in above a bold poster line. */
+export function Headline({ lead, poster, color = c.tomato, size = 46, center }: { lead?: string; poster: string; color?: string; size?: number; center?: boolean }) {
+  return (
+    <View style={{ gap: 2 }}>
+      {lead ? <Txt v="lead" center={center}>{lead}</Txt> : null}
+      <Text accessibilityRole="header" style={{ fontFamily: f.poster, fontSize: size, lineHeight: size * 1.02, color, textTransform: 'uppercase', textAlign: center ? 'center' : 'auto' }}>{poster}</Text>
+    </View>
+  );
+}
+export function Screen({ children, bg = c.cream, pad = true, style }: { children: ReactNode; bg?: string; pad?: boolean; style?: ViewStyle }) {
+  return <SafeAreaView style={[{ flex: 1, backgroundColor: bg }, pad && { paddingHorizontal: s.xxl }, style]}>{children}</SafeAreaView>;
+}
+type BtnKind = 'primary' | 'light' | 'outline' | 'dark';
+export function Button({ label, onPress, kind = 'primary', left, right, disabled }: { label: string; onPress?: () => void; kind?: BtnKind; left?: ReactNode; right?: ReactNode; disabled?: boolean }) {
+  const bg = { primary: c.raspberry, light: c.surface, outline: c.surface, dark: '#000000' }[kind];
+  const fg = { primary: c.white, light: c.raspberry, outline: c.ink, dark: c.white }[kind];
+  return (
+    <Pressable accessibilityRole="button" disabled={disabled} onPress={() => { tap(); onPress?.(); }}
+      style={({ pressed }) => [st.btn, { backgroundColor: bg, opacity: disabled ? 0.5 : pressed ? 0.85 : 1 }, kind === 'outline' && st.stroke]}>
+      {left}
+      <Txt v="label" color={fg}>{label}</Txt>
+      {right}
+    </Pressable>
+  );
+}
+export function Chip({ label, selected, onPress }: { label: string; selected?: boolean; onPress?: () => void }) {
+  return (
+    <Pressable accessibilityRole="button" accessibilityState={{ selected }} onPress={() => { tap(); onPress?.(); }}
+      style={[st.chip, selected ? { backgroundColor: c.raspberry } : st.stroke]}>
+      <Txt v="labelM" color={selected ? c.white : c.ink}>{label}</Txt>
+    </Pressable>
+  );
+}
+export function IngredientChip({ label, selected, onPress }: { label: string; selected?: boolean; onPress?: () => void }) {
+  const Icon = selected ? Check : Plus;
+  return (
+    <Pressable accessibilityRole="button" accessibilityState={{ selected }} onPress={() => { tap(); onPress?.(); }}
+      style={[st.ing, selected ? { backgroundColor: c.herbTint, borderColor: c.herb } : { backgroundColor: c.surface, borderColor: c.line }]}>
+      <Icon size={18} color={selected ? c.herbDeep : c.muted} strokeWidth={1.75} />
+      <Txt v="labelM" color={selected ? c.herbDeep : c.ink}>{label}</Txt>
+    </Pressable>
+  );
+}
+export function IconBtn({ children, onPress, label, glass }: { children: ReactNode; onPress?: () => void; label: string; glass?: boolean }) {
+  return (
+    <Pressable accessibilityRole="button" accessibilityLabel={label} hitSlop={6} onPress={() => { tap(); onPress?.(); }}
+      style={[st.iconBtn, glass ? { backgroundColor: 'rgba(255,255,255,0.22)' } : st.stroke]}>
+      {children}
+    </Pressable>
+  );
+}
+export function Tag({ label, tone = 'blush' }: { label: string; tone?: 'blush' | 'herb' }) {
+  return (
+    <View style={[st.tag, { backgroundColor: tone === 'herb' ? c.herbTint : c.blush }]}>
+      <Txt v="labelS" color={tone === 'herb' ? c.herbDeep : c.raspberry}>{label}</Txt>
+    </View>
+  );
+}
+export function Row({ children, gap = s.sm, wrap, between, style }: { children: ReactNode; gap?: number; wrap?: boolean; between?: boolean; style?: ViewStyle }) {
+  return <View style={[{ flexDirection: 'row', alignItems: 'center', gap }, wrap && { flexWrap: 'wrap' }, between && { justifyContent: 'space-between' }, style]}>{children}</View>;
+}
+export function RecipeCard({ title, minutes, kcal, image, note, ready, saved, onPress, onSave }: { title: string; minutes: number; kcal: number; image: number; note: string; ready: boolean; saved?: boolean; onPress?: () => void; onSave?: () => void }) {
+  return (
+    <Pressable accessibilityRole="button" onPress={onPress} style={[st.card, st.stroke]}>
+      <Image source={image} style={st.tile} contentFit="cover" />
+      <View style={{ flex: 1, gap: s.sm }}>
+        <Txt v="title">{title}</Txt>
+        <Row gap={s.md}>
+          <Row gap={4}><Clock size={14} color={c.muted} /><Txt v="caption" color={c.muted}>{minutes} min</Txt></Row>
+          <Row gap={4}><Flame size={14} color={c.muted} /><Txt v="caption" color={c.muted}>{kcal} kcal</Txt></Row>
+        </Row>
+        <View style={[st.tag, { alignSelf: 'flex-start', flexDirection: 'row', gap: 4, backgroundColor: ready ? c.herbTint : c.blush }]}>
+          {ready ? <Check size={14} color={c.herbDeep} /> : <Plus size={14} color={c.raspberry} />}
+          <Txt v="labelS" color={ready ? c.herbDeep : c.raspberry}>{note}</Txt>
+        </View>
+      </View>
+      <Pressable accessibilityRole="button" accessibilityLabel="Save" hitSlop={12} onPress={() => { tap(); onSave?.(); }}>
+        <Heart size={22} color={saved ? c.raspberry : c.muted} fill={saved ? c.raspberry : 'none'} strokeWidth={1.75} />
+      </Pressable>
+    </Pressable>
+  );
+}
+
+const sys = Platform.select({ ios: 'System', default: undefined });
+const t = StyleSheet.create({
+  body: { fontFamily: sys, fontSize: 17, lineHeight: 24 },
+  bodyM: { fontFamily: sys, fontSize: 15, lineHeight: 21 },
+  label: { fontFamily: sys, fontSize: 17, lineHeight: 22, fontWeight: '600' },
+  labelM: { fontFamily: sys, fontSize: 15, lineHeight: 20, fontWeight: '500' },
+  labelS: { fontFamily: sys, fontSize: 13, lineHeight: 18, fontWeight: '600' },
+  caption: { fontFamily: sys, fontSize: 13, lineHeight: 18 },
+  eyebrow: { fontFamily: sys, fontSize: 12, lineHeight: 16, fontWeight: '600', letterSpacing: 1.2, textTransform: 'uppercase' },
+  title: { fontFamily: f.serif, fontSize: 21, lineHeight: 25 },
+  titleL: { fontFamily: f.serif, fontSize: 26, lineHeight: 30 },
+  lead: { fontFamily: f.serifItalic, fontSize: 26, lineHeight: 32 },
+});
+const st = StyleSheet.create({
+  stroke: { borderWidth: 1, borderColor: c.line, backgroundColor: c.surface },
+  btn: { height: 56, borderRadius: r.pill, paddingHorizontal: s.xxl, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: s.sm },
+  chip: { minHeight: 44, borderRadius: r.pill, paddingHorizontal: s.lg, justifyContent: 'center' },
+  ing: { minHeight: 44, borderRadius: r.pill, borderWidth: 1, paddingStart: s.md, paddingEnd: s.lg, flexDirection: 'row', alignItems: 'center', gap: s.sm },
+  iconBtn: { width: 44, height: 44, borderRadius: r.pill, alignItems: 'center', justifyContent: 'center' },
+  tag: { borderRadius: r.pill, paddingHorizontal: 12, paddingVertical: 4 },
+  card: { borderRadius: r.lg, padding: s.md, flexDirection: 'row', gap: s.md, alignItems: 'flex-start' },
+  tile: { width: 92, height: 92, borderRadius: r.md },
+});
