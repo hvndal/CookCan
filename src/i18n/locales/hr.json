@@ -160,6 +160,7 @@
     "delete": "Izbriši račun"
   },
   "common": {
+    "failed": "Nije uspjelo. Pokušaj ponovno.",
     "back": "Natrag",
     "close": "Zatvori",
     "save": "Spremi",

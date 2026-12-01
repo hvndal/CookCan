@@ -156,6 +156,7 @@
     "delete": "Account verwijderen"
   },
   "common": {
+    "failed": "Dat is niet gelukt. Probeer het opnieuw.",
     "back": "Terug",
     "close": "Sluiten",
     "save": "Bewaren",

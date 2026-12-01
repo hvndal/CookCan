@@ -156,6 +156,7 @@
     "delete": "Radera konto"
   },
   "common": {
+    "failed": "Det gick inte. Försök igen.",
     "back": "Tillbaka",
     "close": "Stäng",
     "save": "Spara",

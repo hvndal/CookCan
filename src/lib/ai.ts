@@ -1,13 +1,28 @@
+import { Platform } from 'react-native';
+
 import type { Ingredient, Recipe } from './data';
 
 /**
- * The only door to the model. Today it returns sample data so the app can be built and reviewed.
- * It will call our own server (which holds the Gemini key, checks sign-in and purchase, and enforces
- * the free-scan count and the anti-abuse ceiling). The key must never ship inside the app.
+ * The only door to the model. It calls our own server, which holds the Gemini key; the key never ships in the app.
+ * Without a server address (EXPO_PUBLIC_API_URL) on a phone it returns sample data, so the app can still be reviewed.
  */
+const API = process.env.EXPO_PUBLIC_API_URL ?? (Platform.OS === 'web' ? '' : null);
+
+async function post<T>(path: string, body: unknown): Promise<T> {
+  const res = await fetch(`${API}${path}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
+  if (!res.ok) throw new Error(`Server answered ${res.status}`);
+  return res.json();
+}
+async function toBase64(uri: string): Promise<{ image: string; mimeType: string }> {
+  const blob = await (await fetch(uri)).blob();
+  const dataUrl = await new Promise<string>((ok, fail) => { const r = new FileReader(); r.onload = () => ok(String(r.result)); r.onerror = () => fail(r.error); r.readAsDataURL(blob); });
+  return { image: dataUrl.slice(dataUrl.indexOf(',') + 1), mimeType: blob.type || 'image/jpeg' };
+}
+
 const wait = (ms: number) => new Promise((res) => setTimeout(res, ms));
 
-export async function detectIngredients(_photoUri: string | null): Promise<Ingredient[]> {
+export async function detectIngredients(photoUri: string | null, locale: string): Promise<Ingredient[]> {
+  if (API !== null && photoUri) return (await post<{ ingredients: Ingredient[] }>('/api/scan', { ...(await toBase64(photoUri)), locale })).ingredients;
   await wait(1400);
   const mk = (name: string, group: Ingredient['group'], selected = true): Ingredient => ({ id: name.toLowerCase().replace(/\s+/g, '-'), name, group, selected });
   return [
@@ -16,7 +31,8 @@ export async function detectIngredients(_photoUri: string | null): Promise<Ingre
   ];
 }
 
-export async function suggestRecipes(_input: { ingredients: string[]; cuisine: string; diets: string[]; time: string; locale: string }): Promise<Recipe[]> {
+export async function suggestRecipes(input: { ingredients: string[]; cuisine: string; diets: string[]; time: string; locale: string; metric: boolean }): Promise<Recipe[]> {
+  if (API !== null) return (await post<{ recipes: Recipe[] }>('/api/recipes', input)).recipes;
   await wait(1200);
   return [
     { id: 'baked-feta-eggs', title: 'Baked Feta and Tomato Eggs', minutes: 25, kcal: 410, servings: 2, texture: 'tomato', macros: '8 g net carbs, 24 g protein, 31 g fat',

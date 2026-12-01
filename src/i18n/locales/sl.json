@@ -164,6 +164,7 @@
     "delete": "Izbriši račun"
   },
   "common": {
+    "failed": "Ni uspelo. Poskusi znova.",
     "back": "Nazaj",
     "close": "Zapri",
     "save": "Shrani",

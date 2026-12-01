@@ -156,6 +156,7 @@
     "delete": "Fiók törlése"
   },
   "common": {
+    "failed": "Ez nem sikerült. Próbáld újra.",
     "back": "Vissza",
     "close": "Bezárás",
     "save": "Mentés",

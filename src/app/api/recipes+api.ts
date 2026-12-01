@@ -1,0 +1,16 @@
+import { AiError, suggestRecipes } from '@/server/gemini';
+
+/** POST { ingredients, cuisine, diets, time, locale, metric } → { recipes } */
+export async function POST(request: Request) {
+  try {
+    const b = await request.json();
+    if (!Array.isArray(b.ingredients) || !b.ingredients.length) return Response.json({ error: 'No ingredients' }, { status: 400 });
+    const recipes = await suggestRecipes({
+      ingredients: b.ingredients.map(String), cuisine: String(b.cuisine ?? 'surprise'), diets: Array.isArray(b.diets) ? b.diets.map(String).slice(0, 8) : [],
+      time: String(b.time ?? 'any'), locale: String(b.locale ?? 'en').slice(0, 12), metric: b.metric !== false,
+    });
+    return Response.json({ recipes });
+  } catch (e) {
+    return Response.json({ error: e instanceof AiError ? e.message : 'Recipes failed' }, { status: e instanceof AiError ? e.status : 500 });
+  }
+}

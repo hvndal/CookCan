@@ -6,7 +6,7 @@ import { StatusBar } from 'expo-status-bar';
 import { Image as ImageIcon, Sparkles, X, Zap } from 'lucide-react-native';
 import { useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { ActivityIndicator, Platform, Pressable, StyleSheet, View } from 'react-native';
+import { ActivityIndicator, Alert, Platform, Pressable, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { detectIngredients } from '@/lib/ai';
@@ -15,7 +15,7 @@ import { Button, IconBtn, Row, Txt } from '@/ui/kit';
 import { c, r, s } from '@/ui/theme';
 
 export default function Scan() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const { set, scansUsed, pro } = useStore();
   const cam = useRef<CameraView>(null);
   const [permission, request] = useCameraPermissions();
@@ -26,9 +26,11 @@ export default function Scan() {
   async function analyse(uri: string | null) {
     setBusy(true);
     try {
-      const ingredients = await detectIngredients(uri);
+      const ingredients = await detectIngredients(uri, i18n.language);
       set({ photo: uri, ingredients, scansUsed: pro ? scansUsed : scansUsed + 1 });
       router.replace('/cook/pick');
+    } catch {
+      Alert.alert(t('common.failed'));
     } finally { setBusy(false); }
   }
   async function shoot() {

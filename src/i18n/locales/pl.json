@@ -164,6 +164,7 @@
     "delete": "Usuń konto"
   },
   "common": {
+    "failed": "Nie udało się. Spróbuj ponownie.",
     "back": "Wstecz",
     "close": "Zamknij",
     "save": "Zapisz",

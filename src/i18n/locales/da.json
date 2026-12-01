@@ -156,6 +156,7 @@
     "delete": "Slet konto"
   },
   "common": {
+    "failed": "Det lykkedes ikke. Prøv igen.",
     "back": "Tilbage",
     "close": "Luk",
     "save": "Gem",

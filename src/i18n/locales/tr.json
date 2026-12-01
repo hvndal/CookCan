@@ -156,6 +156,7 @@
     "delete": "Hesabı sil"
   },
   "common": {
+    "failed": "Bu olmadı. Lütfen tekrar dene.",
     "back": "Geri",
     "close": "Kapat",
     "save": "Kaydet",

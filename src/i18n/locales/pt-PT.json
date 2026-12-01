@@ -93,6 +93,7 @@
     "delete": "Eliminar conta"
   },
   "common": {
+    "failed": "Não funcionou. Tenta outra vez.",
     "save": "Guardar",
     "share": "Partilhar"
   }

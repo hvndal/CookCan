@@ -164,6 +164,7 @@
     "delete": "Smazat účet"
   },
   "common": {
+    "failed": "Nepovedlo se. Zkus to znovu.",
     "back": "Zpět",
     "close": "Zavřít",
     "save": "Uložit",

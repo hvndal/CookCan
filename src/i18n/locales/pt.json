@@ -160,6 +160,7 @@
     "delete": "Excluir conta"
   },
   "common": {
+    "failed": "Não deu certo. Tente de novo.",
     "back": "Voltar",
     "close": "Fechar",
     "save": "Salvar",

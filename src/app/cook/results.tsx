@@ -2,9 +2,10 @@ import { router } from 'expo-router';
 import { SlidersHorizontal } from 'lucide-react-native';
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { ActivityIndicator, ScrollView, View } from 'react-native';
+import { ActivityIndicator, Alert, ScrollView, View } from 'react-native';
 import Animated, { FadeInDown } from 'react-native-reanimated';
 
+import { usesMetric } from '@/i18n';
 import { suggestRecipes } from '@/lib/ai';
 import { type Recipe, TEXTURES } from '@/lib/data';
 import { useStore } from '@/lib/store';
@@ -18,8 +19,8 @@ export default function Results() {
   const [loading, setLoading] = useState(true);
   useEffect(() => {
     let live = true;
-    suggestRecipes({ ingredients: ingredients.filter((i) => i.selected).map((i) => i.name), cuisine, diets, time, locale: i18n.language })
-      .then((list) => { if (live) set({ recipes: list }); }).finally(() => { if (live) setLoading(false); });
+    suggestRecipes({ ingredients: ingredients.filter((i) => i.selected).map((i) => i.name), cuisine, diets, time, locale: i18n.language, metric: usesMetric })
+      .then((list) => { if (live) set({ recipes: list }); }).catch(() => { if (live) { set({ recipes: [] }); Alert.alert(t('common.failed')); } }).finally(() => { if (live) setLoading(false); });
     return () => { live = false; };
     // Runs once per visit: the inputs are fixed by the time this screen opens.
     // eslint-disable-next-line react-hooks/exhaustive-deps

@@ -160,6 +160,7 @@
     "delete": "Elimina el compte"
   },
   "common": {
+    "failed": "No ha funcionat. Torna-ho a provar.",
     "back": "Enrere",
     "close": "Tanca",
     "save": "Desa",

@@ -156,6 +156,7 @@
     "delete": "Poista tili"
   },
   "common": {
+    "failed": "Se ei onnistunut. Yritä uudelleen.",
     "back": "Takaisin",
     "close": "Sulje",
     "save": "Tallenna",

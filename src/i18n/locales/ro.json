@@ -160,6 +160,7 @@
     "delete": "Șterge contul"
   },
   "common": {
+    "failed": "Nu a mers. Încearcă din nou.",
     "back": "Înapoi",
     "close": "Închide",
     "save": "Salvează",

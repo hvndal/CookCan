@@ -160,6 +160,7 @@
     "delete": "Elimina account"
   },
   "common": {
+    "failed": "Non ha funzionato. Riprova.",
     "back": "Indietro",
     "close": "Chiudi",
     "save": "Salva",

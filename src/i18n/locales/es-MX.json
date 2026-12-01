@@ -53,5 +53,8 @@
   },
   "you": {
     "languageNote": "Cámbialo en Configuración del iPhone"
+  },
+  "common": {
+    "failed": "No funcionó. Inténtalo de nuevo."
   }
 }

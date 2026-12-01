@@ -13,6 +13,6 @@ export const en = {
   recipe: { total: 'Total time', servings: 'Servings', kcal: 'kcal each', per: 'Per serving: {{macros}}', ingredients: 'Ingredients', method: 'Method', start: 'Start cooking', disclaimer: 'Nutrition is an estimate. Check labels if you have an allergy.' },
   unlock: { lead: 'That was your last free scan.', poster: 'Keep cooking.', body: 'Go Pro for unlimited scans and recipes. No ads.', b1: 'Unlimited scans and recipes', b2: 'Every cuisine and diet, in your language', b3: 'Save favorites and cook step by step', once: 'One-time', onceNote: 'Pay once. Cook forever.', oncePer: 'one time', best: 'Best value', monthly: 'Pro monthly', monthlyNote: 'Cancel anytime', monthlyPer: 'per month', cta: 'Unlock for {{price}}', ctaMonthly: 'Start Pro for {{price}} a month', restore: 'Restore purchases', terms: 'Terms', privacy: 'Privacy', later: 'Not now' },
   you: { title: 'You', plan: 'Plan', free: 'Free', pro: 'Pro', language: 'Language', languageNote: 'Change it in iPhone Settings', signOut: 'Sign out', delete: 'Delete account' },
-  common: { back: 'Back', close: 'Close', save: 'Save', share: 'Share' },
+  common: { failed: 'That didn’t work. Please try again.', back: 'Back', close: 'Close', save: 'Save', share: 'Share' },
 };
 export type Strings = typeof en;
