@@ -15,7 +15,12 @@
     "freeBody": "Prova-ho amb la teva nevera abans de pagar.",
     "apple": "Continua amb Apple",
     "google": "Continua amb Google",
-    "legal": "En continuar, acceptes els nostres Termes i la Política de privacitat. Les fotos que escaneges s’envien al nostre soci d’IA per reconèixer els ingredients."
+    "legal": "En continuar, acceptes els nostres Termes i la Política de privacitat. Les fotos que escaneges s’envien al nostre soci d’IA per reconèixer els ingredients.",
+    "email": "Continua amb el correu electrònic",
+    "emailHint": "La teva adreça electrònica",
+    "send": "Envia’m un codi",
+    "sent": "Introdueix el codi de 6 dígits que hem enviat a {{email}}.",
+    "verify": "Verifica"
   },
   "home": {
     "lead": "Què hi ha avui",

@@ -15,7 +15,12 @@
     "freeBody": "Probeer het uit op je eigen koelkast voordat je betaalt.",
     "apple": "Doorgaan met Apple",
     "google": "Doorgaan met Google",
-    "legal": "Als je doorgaat, ga je akkoord met onze voorwaarden en ons privacybeleid. Foto’s die je scant, worden naar onze AI-partner gestuurd om ingrediënten te herkennen."
+    "legal": "Als je doorgaat, ga je akkoord met onze voorwaarden en ons privacybeleid. Foto’s die je scant, worden naar onze AI-partner gestuurd om ingrediënten te herkennen.",
+    "email": "Doorgaan met e-mail",
+    "emailHint": "Je e-mailadres",
+    "send": "Mail me een code",
+    "sent": "Voer de 6-cijferige code in die we naar {{email}} hebben gestuurd.",
+    "verify": "Verifiëren"
   },
   "home": {
     "lead": "Wat ligt er vandaag in",

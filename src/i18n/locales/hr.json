@@ -15,7 +15,12 @@
     "freeBody": "Isprobaj na vlastitom hladnjaku prije nego što platiš.",
     "apple": "Nastavi s Appleom",
     "google": "Nastavi s Googleom",
-    "legal": "Nastavkom prihvaćaš naše Uvjete i Pravila o privatnosti. Fotografije koje skeniraš šaljemo našem AI partneru radi prepoznavanja sastojaka."
+    "legal": "Nastavkom prihvaćaš naše Uvjete i Pravila o privatnosti. Fotografije koje skeniraš šaljemo našem AI partneru radi prepoznavanja sastojaka.",
+    "email": "Nastavi s e-poštom",
+    "emailHint": "Tvoja adresa e-pošte",
+    "send": "Pošalji mi kod",
+    "sent": "Unesi 6-znamenkasti kod koji smo poslali na {{email}}.",
+    "verify": "Potvrdi"
   },
   "home": {
     "lead": "Što danas imaš",

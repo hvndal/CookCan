@@ -15,7 +15,12 @@
     "freeBody": "Testa på ditt eget kylskåp innan du betalar.",
     "apple": "Fortsätt med Apple",
     "google": "Fortsätt med Google",
-    "legal": "Genom att fortsätta godkänner du våra villkor och vår integritetspolicy. Bilderna du skannar skickas till vår AI-partner för att känna igen ingredienser."
+    "legal": "Genom att fortsätta godkänner du våra villkor och vår integritetspolicy. Bilderna du skannar skickas till vår AI-partner för att känna igen ingredienser.",
+    "email": "Fortsätt med e-post",
+    "emailHint": "Din e-postadress",
+    "send": "Mejla mig en kod",
+    "sent": "Ange den 6-siffriga koden som vi skickade till {{email}}.",
+    "verify": "Verifiera"
   },
   "home": {
     "lead": "Vad finns i",

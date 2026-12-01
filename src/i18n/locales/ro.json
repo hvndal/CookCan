@@ -15,7 +15,12 @@
     "freeBody": "Încearcă pe frigiderul tău înainte să plătești.",
     "apple": "Continuă cu Apple",
     "google": "Continuă cu Google",
-    "legal": "Dacă mergi mai departe, accepți Termenii și Politica de confidențialitate. Fotografiile pe care le scanezi sunt trimise partenerului nostru de AI pentru recunoașterea ingredientelor."
+    "legal": "Dacă mergi mai departe, accepți Termenii și Politica de confidențialitate. Fotografiile pe care le scanezi sunt trimise partenerului nostru de AI pentru recunoașterea ingredientelor.",
+    "email": "Continuă cu e-mailul",
+    "emailHint": "Adresa ta de e-mail",
+    "send": "Trimite-mi un cod pe e-mail",
+    "sent": "Introdu codul din 6 cifre pe care l-am trimis la {{email}}.",
+    "verify": "Verifică"
   },
   "home": {
     "lead": "Ce ai azi",

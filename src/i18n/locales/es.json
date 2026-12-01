@@ -15,7 +15,12 @@
     "freeBody": "Pruébalo con tu propia nevera antes de pagar.",
     "apple": "Continuar con Apple",
     "google": "Continuar con Google",
-    "legal": "Al continuar, aceptas nuestros Términos y la Política de privacidad. Las fotos que escaneas se envían a nuestro socio de IA para reconocer los ingredientes."
+    "legal": "Al continuar, aceptas nuestros Términos y la Política de privacidad. Las fotos que escaneas se envían a nuestro socio de IA para reconocer los ingredientes.",
+    "email": "Continuar con correo electrónico",
+    "emailHint": "Tu correo electrónico",
+    "send": "Envíame un código",
+    "sent": "Introduce el código de 6 dígitos que te hemos enviado a {{email}}.",
+    "verify": "Verificar"
   },
   "home": {
     "lead": "¿Qué hay hoy",

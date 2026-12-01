@@ -15,7 +15,12 @@
     "freeBody": "Vyzkoušej to na vlastní lednici, než zaplatíš.",
     "apple": "Pokračovat přes Apple",
     "google": "Pokračovat přes Google",
-    "legal": "Pokračováním souhlasíš s našimi Podmínkami a Zásadami ochrany soukromí. Naskenované fotky posíláme našemu AI partnerovi, aby rozpoznal suroviny."
+    "legal": "Pokračováním souhlasíš s našimi Podmínkami a Zásadami ochrany soukromí. Naskenované fotky posíláme našemu AI partnerovi, aby rozpoznal suroviny.",
+    "email": "Pokračovat přes e-mail",
+    "emailHint": "Tvůj e-mail",
+    "send": "Poslat kód e-mailem",
+    "sent": "Zadej 6místný kód, který jsme ti poslali na {{email}}.",
+    "verify": "Ověřit"
   },
   "home": {
     "lead": "Co máš dnes",

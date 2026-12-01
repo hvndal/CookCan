@@ -15,7 +15,12 @@
     "freeBody": "Kokeile omalla jääkaapillasi ennen kuin maksat.",
     "apple": "Jatka Applella",
     "google": "Jatka Googlella",
-    "legal": "Jatkamalla hyväksyt käyttöehtomme ja tietosuojakäytäntömme. Skannaamasi kuvat lähetetään tekoälykumppanillemme ainesten tunnistamista varten."
+    "legal": "Jatkamalla hyväksyt käyttöehtomme ja tietosuojakäytäntömme. Skannaamasi kuvat lähetetään tekoälykumppanillemme ainesten tunnistamista varten.",
+    "email": "Jatka sähköpostilla",
+    "emailHint": "Sähköpostiosoitteesi",
+    "send": "Lähetä koodi sähköpostiin",
+    "sent": "Syötä 6-numeroinen koodi, jonka lähetimme osoitteeseen {{email}}.",
+    "verify": "Vahvista"
   },
   "home": {
     "lead": "Mitä keittiöstäsi",

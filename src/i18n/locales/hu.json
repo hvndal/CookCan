@@ -15,7 +15,12 @@
     "freeBody": "Próbáld ki a saját hűtődön, mielőtt fizetnél.",
     "apple": "Folytatás Apple-fiókkal",
     "google": "Folytatás Google-fiókkal",
-    "legal": "A folytatással elfogadod a felhasználási feltételeinket és az adatvédelmi irányelveinket. A beszkennelt fotókat MI-partnerünknek küldjük el, hogy felismerje a hozzávalókat."
+    "legal": "A folytatással elfogadod a felhasználási feltételeinket és az adatvédelmi irányelveinket. A beszkennelt fotókat MI-partnerünknek küldjük el, hogy felismerje a hozzávalókat.",
+    "email": "Folytatás e-mail-címmel",
+    "emailHint": "Az e-mail-címed",
+    "send": "Kód küldése e-mailben",
+    "sent": "Írd be a 6 számjegyű kódot, amelyet a(z) {{email}} címre küldtünk.",
+    "verify": "Ellenőrzés"
   },
   "home": {
     "lead": "Mi van ma",

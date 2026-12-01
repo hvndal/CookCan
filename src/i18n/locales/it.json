@@ -15,7 +15,12 @@
     "freeBody": "Provala sul tuo frigo prima di pagare.",
     "apple": "Continua con Apple",
     "google": "Continua con Google",
-    "legal": "Continuando accetti i nostri Termini e l’Informativa sulla privacy. Le foto che scansioni vengono inviate al nostro partner di IA per riconoscere gli ingredienti."
+    "legal": "Continuando accetti i nostri Termini e l’Informativa sulla privacy. Le foto che scansioni vengono inviate al nostro partner di IA per riconoscere gli ingredienti.",
+    "email": "Continua con l’email",
+    "emailHint": "Il tuo indirizzo email",
+    "send": "Inviami un codice via email",
+    "sent": "Inserisci il codice di 6 cifre che abbiamo inviato a {{email}}.",
+    "verify": "Verifica"
   },
   "home": {
     "lead": "Cosa c’è oggi",

@@ -1,6 +1,7 @@
 import { Platform } from 'react-native';
 
 import type { Ingredient, Recipe } from './data';
+import { accessToken } from './supabase';
 
 /**
  * The only door to the model. It calls our own server, which holds the Gemini key; the key never ships in the app.
@@ -8,9 +9,16 @@ import type { Ingredient, Recipe } from './data';
  */
 const API = process.env.EXPO_PUBLIC_API_URL ?? (Platform.OS === 'web' ? '' : null);
 
+/** The server said no for a reason the app should act on: 401 sign in again, 402 free scans used, 429 daily limit. */
+export class ServerRefusal extends Error {
+  constructor(public status: number, public usage?: Usage) { super(`Server answered ${status}`); }
+}
+export type Usage = { scansUsed: number; pro: boolean };
+
 async function post<T>(path: string, body: unknown): Promise<T> {
-  const res = await fetch(`${API}${path}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
-  if (!res.ok) throw new Error(`Server answered ${res.status}`);
+  const token = await accessToken();
+  const res = await fetch(`${API}${path}`, { method: 'POST', headers: { 'content-type': 'application/json', ...(token ? { authorization: `Bearer ${token}` } : {}) }, body: JSON.stringify(body) });
+  if (!res.ok) throw new ServerRefusal(res.status, (await res.json().catch(() => null))?.usage);
   return res.json();
 }
 async function toBase64(uri: string): Promise<{ image: string; mimeType: string }> {
@@ -21,14 +29,14 @@ async function toBase64(uri: string): Promise<{ image: string; mimeType: string 
 
 const wait = (ms: number) => new Promise((res) => setTimeout(res, ms));
 
-export async function detectIngredients(photoUri: string | null, locale: string): Promise<Ingredient[]> {
-  if (API !== null && photoUri) return (await post<{ ingredients: Ingredient[] }>('/api/scan', { ...(await toBase64(photoUri)), locale })).ingredients;
+export async function detectIngredients(photoUri: string | null, locale: string): Promise<{ ingredients: Ingredient[]; usage: Usage | null }> {
+  if (API !== null && photoUri) return post('/api/scan', { ...(await toBase64(photoUri)), locale });
   await wait(1400);
   const mk = (name: string, group: Ingredient['group'], selected = true): Ingredient => ({ id: name.toLowerCase().replace(/\s+/g, '-'), name, group, selected });
-  return [
+  return { usage: null, ingredients: [
     mk('Tomatoes', 'fresh'), mk('Spinach', 'fresh'), mk('Zucchini', 'fresh'), mk('Lemons', 'fresh'), mk('Garlic', 'fresh'),
     mk('Eggs', 'fridge'), mk('Feta', 'fridge'), mk('Salmon', 'fridge'), mk('Greek yogurt', 'fridge', false), mk('Olives', 'fridge', false),
-  ];
+  ] };
 }
 
 export async function suggestRecipes(input: { ingredients: string[]; cuisine: string; diets: string[]; time: string; locale: string; metric: boolean }): Promise<Recipe[]> {

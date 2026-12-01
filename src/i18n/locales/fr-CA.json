@@ -1,4 +1,9 @@
 {
+  "auth": {
+    "email": "Continuer par courriel",
+    "emailHint": "Ton adresse courriel",
+    "send": "Recevoir un code par courriel"
+  },
   "diet": {
     "vegan": "Végane",
     "lowCarb": "Faible en glucides"

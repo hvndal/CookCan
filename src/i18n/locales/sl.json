@@ -15,7 +15,12 @@
     "freeBody": "Preizkusi na svojem hladilniku, preden plačaš.",
     "apple": "Nadaljuj z Apple",
     "google": "Nadaljuj z Google",
-    "legal": "Z nadaljevanjem se strinjaš z našimi Pogoji uporabe in Pravilnikom o zasebnosti. Skenirane fotografije pošljemo našemu partnerju za umetno inteligenco, da prepozna sestavine."
+    "legal": "Z nadaljevanjem se strinjaš z našimi Pogoji uporabe in Pravilnikom o zasebnosti. Skenirane fotografije pošljemo našemu partnerju za umetno inteligenco, da prepozna sestavine.",
+    "email": "Nadaljuj z e-pošto",
+    "emailHint": "Tvoj e-poštni naslov",
+    "send": "Pošlji mi kodo",
+    "sent": "Vnesi 6-mestno kodo, ki smo jo poslali na {{email}}.",
+    "verify": "Potrdi"
   },
   "home": {
     "lead": "Kaj imaš danes",

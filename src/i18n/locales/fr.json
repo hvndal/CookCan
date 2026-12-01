@@ -15,7 +15,12 @@
     "freeBody": "Essaie sur ton propre frigo avant de payer.",
     "apple": "Continuer avec Apple",
     "google": "Continuer avec Google",
-    "legal": "En continuant, tu acceptes nos Conditions d’utilisation et notre Politique de confidentialité. Les photos que tu scannes sont envoyées à notre partenaire d’IA pour reconnaître les ingrédients."
+    "legal": "En continuant, tu acceptes nos Conditions d’utilisation et notre Politique de confidentialité. Les photos que tu scannes sont envoyées à notre partenaire d’IA pour reconnaître les ingrédients.",
+    "email": "Continuer avec l’e-mail",
+    "emailHint": "Ton adresse e-mail",
+    "send": "Recevoir un code par e-mail",
+    "sent": "Saisis le code à 6 chiffres envoyé à {{email}}.",
+    "verify": "Vérifier"
   },
   "home": {
     "lead": "Aujourd’hui, qu’y a-t-il",

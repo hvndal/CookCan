@@ -15,7 +15,12 @@
     "freeBody": "Probier’s an deinem eigenen Kühlschrank aus, bevor du zahlst.",
     "apple": "Mit Apple fortfahren",
     "google": "Weiter mit Google",
-    "legal": "Wenn du fortfährst, stimmst du unseren Nutzungsbedingungen und unserer Datenschutzerklärung zu. Fotos, die du scannst, werden an unseren KI-Partner gesendet, um Zutaten zu erkennen."
+    "legal": "Wenn du fortfährst, stimmst du unseren Nutzungsbedingungen und unserer Datenschutzerklärung zu. Fotos, die du scannst, werden an unseren KI-Partner gesendet, um Zutaten zu erkennen.",
+    "email": "Weiter mit E-Mail",
+    "emailHint": "Deine E-Mail-Adresse",
+    "send": "Code per E-Mail senden",
+    "sent": "Gib den 6-stelligen Code ein, den wir an {{email}} gesendet haben.",
+    "verify": "Bestätigen"
   },
   "home": {
     "lead": "Was gibt’s heute in",

@@ -4,7 +4,8 @@
     "body": "Toma una foto de lo que tienes. Encontramos los platillos que se esconden ahí."
   },
   "auth": {
-    "freeBody": "Pruébalo con tu propio refri antes de pagar."
+    "freeBody": "Pruébalo con tu propio refri antes de pagar.",
+    "sent": "Ingresa el código de 6 dígitos que te enviamos a {{email}}."
   },
   "home": {
     "scanTitle": "Escanea tu refri",

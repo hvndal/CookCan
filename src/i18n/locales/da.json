@@ -15,7 +15,12 @@
     "freeBody": "Prøv det på dit eget køleskab, før du betaler.",
     "apple": "Fortsæt med Apple",
     "google": "Fortsæt med Google",
-    "legal": "Når du fortsætter, accepterer du vores vilkår og privatlivspolitik. De billeder, du scanner, sendes til vores AI-partner, så ingredienserne kan genkendes."
+    "legal": "Når du fortsætter, accepterer du vores vilkår og privatlivspolitik. De billeder, du scanner, sendes til vores AI-partner, så ingredienserne kan genkendes.",
+    "email": "Fortsæt med e-mail",
+    "emailHint": "Din e-mailadresse",
+    "send": "Send mig en kode",
+    "sent": "Indtast den 6-cifrede kode, vi har sendt til {{email}}.",
+    "verify": "Bekræft"
   },
   "home": {
     "lead": "Hvad har du i",

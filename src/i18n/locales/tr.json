@@ -15,7 +15,12 @@
     "freeBody": "Ödeme yapmadan önce kendi buzdolabında dene.",
     "apple": "Apple ile devam et",
     "google": "Google ile devam et",
-    "legal": "Devam ederek Koşullarımızı ve Gizlilik Politikamızı kabul etmiş olursun. Taradığın fotoğraflar, malzemelerin tanınması için yapay zekâ iş ortağımıza gönderilir."
+    "legal": "Devam ederek Koşullarımızı ve Gizlilik Politikamızı kabul etmiş olursun. Taradığın fotoğraflar, malzemelerin tanınması için yapay zekâ iş ortağımıza gönderilir.",
+    "email": "E-posta ile devam et",
+    "emailHint": "E-posta adresin",
+    "send": "Bana kod gönder",
+    "sent": "{{email}} adresine gönderdiğimiz 6 haneli kodu gir.",
+    "verify": "Doğrula"
   },
   "home": {
     "lead": "Bugün mutfağında",

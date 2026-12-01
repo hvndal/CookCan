@@ -1,14 +1,22 @@
 import { router } from 'expo-router';
 import { useTranslation } from 'react-i18next';
-import { Linking, View } from 'react-native';
+import { Alert, Linking, Pressable, View } from 'react-native';
 
 import { useStore } from '@/lib/store';
+import { supabase } from '@/lib/supabase';
 import { Button, Headline, Row, Screen, Txt } from '@/ui/kit';
 import { c, r, s } from '@/ui/theme';
 
 export default function You() {
   const { t, i18n } = useTranslation();
   const { pro, signOut } = useStore();
+  const erase = () => Alert.alert(t('you.delete'), undefined, [
+    { text: t('common.back'), style: 'cancel' },
+    { text: t('you.delete'), style: 'destructive', onPress: async () => {
+      const out = await supabase?.rpc('delete_account');
+      if (out?.error) Alert.alert(t('common.failed')); else signOut();
+    } },
+  ]);
   return (
     <Screen>
       <View style={{ flex: 1, gap: s.xxl, paddingTop: s.xxl }}>
@@ -22,7 +30,7 @@ export default function You() {
       </View>
       <View style={{ gap: s.md, paddingBottom: s.lg }}>
         <Button kind="outline" label={t('you.signOut')} onPress={signOut} />
-        <Txt v="caption" center color={c.muted}>{t('you.delete')}</Txt>
+        <Pressable accessibilityRole="button" onPress={erase} style={{ minHeight: 44, justifyContent: 'center' }}><Txt v="caption" center color={c.muted}>{t('you.delete')}</Txt></Pressable>
       </View>
     </Screen>
   );

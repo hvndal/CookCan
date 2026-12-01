@@ -15,7 +15,12 @@
     "freeBody": "Teste na sua própria geladeira antes de pagar.",
     "apple": "Continuar com a Apple",
     "google": "Continuar com o Google",
-    "legal": "Ao continuar, você concorda com nossos Termos e com a Política de Privacidade. As fotos que você escaneia são enviadas ao nosso parceiro de IA para reconhecer os ingredientes."
+    "legal": "Ao continuar, você concorda com nossos Termos e com a Política de Privacidade. As fotos que você escaneia são enviadas ao nosso parceiro de IA para reconhecer os ingredientes.",
+    "email": "Continuar com o e-mail",
+    "emailHint": "Seu endereço de e-mail",
+    "send": "Enviar código por e-mail",
+    "sent": "Digite o código de 6 dígitos que enviamos para {{email}}.",
+    "verify": "Verificar"
   },
   "home": {
     "lead": "O que tem hoje",

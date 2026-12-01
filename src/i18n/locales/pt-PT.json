@@ -12,7 +12,9 @@
     "body": "As tuas receitas e a tua compra ficam seguras em todos os teus dispositivos.",
     "freeTitle": "Os teus 3 primeiros scans são grátis",
     "freeBody": "Experimenta no teu próprio frigorífico antes de pagar.",
-    "legal": "Ao continuares, aceitas os nossos Termos e a Política de Privacidade. As fotos que tiras são enviadas ao nosso parceiro de IA para reconhecer os ingredientes."
+    "legal": "Ao continuares, aceitas os nossos Termos e a Política de Privacidade. As fotos que tiras são enviadas ao nosso parceiro de IA para reconhecer os ingredientes.",
+    "emailHint": "O teu endereço de e-mail",
+    "sent": "Introduz o código de 6 dígitos que enviámos para {{email}}."
   },
   "home": {
     "lead": "O que há hoje",

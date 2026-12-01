@@ -15,7 +15,12 @@
     "freeBody": "Wypróbuj na własnej lodówce, zanim zapłacisz.",
     "apple": "Kontynuuj z Apple",
     "google": "Kontynuuj z Google",
-    "legal": "Kontynuując, akceptujesz Regulamin i Politykę prywatności. Skanowane zdjęcia wysyłamy do naszego partnera AI, który rozpoznaje składniki."
+    "legal": "Kontynuując, akceptujesz Regulamin i Politykę prywatności. Skanowane zdjęcia wysyłamy do naszego partnera AI, który rozpoznaje składniki.",
+    "email": "Kontynuuj z adresem e-mail",
+    "emailHint": "Twój adres e-mail",
+    "send": "Wyślij mi kod",
+    "sent": "Wpisz 6-cyfrowy kod, który wysłaliśmy na adres {{email}}.",
+    "verify": "Zweryfikuj"
   },
   "home": {
     "lead": "Co masz dziś",

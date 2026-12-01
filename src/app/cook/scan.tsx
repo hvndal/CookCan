@@ -9,14 +9,14 @@ import { useTranslation } from 'react-i18next';
 import { ActivityIndicator, Alert, Platform, Pressable, StyleSheet, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-import { detectIngredients } from '@/lib/ai';
+import { detectIngredients, ServerRefusal } from '@/lib/ai';
 import { useStore } from '@/lib/store';
 import { Button, IconBtn, Row, Txt } from '@/ui/kit';
 import { c, r, s } from '@/ui/theme';
 
 export default function Scan() {
   const { t, i18n } = useTranslation();
-  const { set, scansUsed, pro } = useStore();
+  const { set, scansUsed, pro, signOut } = useStore();
   const cam = useRef<CameraView>(null);
   const [permission, request] = useCameraPermissions();
   const [torch, setTorch] = useState(false);
@@ -26,11 +26,14 @@ export default function Scan() {
   async function analyse(uri: string | null) {
     setBusy(true);
     try {
-      const ingredients = await detectIngredients(uri, i18n.language);
-      set({ photo: uri, ingredients, scansUsed: pro ? scansUsed : scansUsed + 1 });
+      const { ingredients, usage } = await detectIngredients(uri, i18n.language);
+      // The server's count is the truth when there is one; otherwise count on the phone.
+      set({ photo: uri, ingredients, ...(usage ?? { scansUsed: pro ? scansUsed : scansUsed + 1 }) });
       router.replace('/cook/pick');
-    } catch {
-      Alert.alert(t('common.failed'));
+    } catch (e) {
+      if (e instanceof ServerRefusal && e.status === 402) { if (e.usage) set(e.usage); router.replace('/unlock'); }
+      else if (e instanceof ServerRefusal && e.status === 401) signOut();
+      else Alert.alert(t('common.failed'));
     } finally { setBusy(false); }
   }
   async function shoot() {

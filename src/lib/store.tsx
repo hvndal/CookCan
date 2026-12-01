@@ -2,6 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { createContext, type ReactNode, use, useEffect, useMemo, useState } from 'react';
 
 import { FREE_SCANS, type Ingredient, type Recipe } from './data';
+import { supabase } from './supabase';
 
 type Persisted = { signedIn: boolean; pro: boolean; scansUsed: number; saved: string[] };
 type Cook = { photo: string | null; ingredients: Ingredient[]; basics: boolean; cuisine: string; diets: string[]; time: string; recipes: Recipe[] };
@@ -21,6 +22,13 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     AsyncStorage.getItem(KEY).then((raw) => { if (raw) setState((s) => ({ ...s, ...(JSON.parse(raw) as Persisted) })); }).catch(() => {}).finally(() => setReady(true));
   }, []);
+  // With real accounts, being signed in means holding a session; follow it as it starts, refreshes and ends.
+  useEffect(() => {
+    if (!supabase) return;
+    supabase.auth.getSession().then(({ data }) => setState((s) => ({ ...s, signedIn: !!data.session })));
+    const { data } = supabase.auth.onAuthStateChange((_event, session) => setState((s) => (session ? { ...s, signedIn: true } : { ...base })));
+    return () => data.subscription.unsubscribe();
+  }, []);
   useEffect(() => {
     if (!ready) return;
     const { signedIn, pro, scansUsed, saved } = state;
@@ -38,7 +46,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       return { ...s, ingredients: [...s.ingredients, { id, name: name.trim(), group: 'added', selected: true }] };
     }),
     toggleSaved: (id) => setState((s) => ({ ...s, saved: s.saved.includes(id) ? s.saved.filter((x) => x !== id) : [...s.saved, id] })),
-    signOut: () => setState({ ...base }),
+    signOut: () => { supabase?.auth.signOut().catch(() => {}); setState({ ...base }); },
   }), [state, ready]);
   return <Ctx value={value}>{children}</Ctx>;
 }
