@@ -1,0 +1,164 @@
+{
+  "welcome": {
+    "lead": "Nézd meg, mi készülhet",
+    "poster": "a hűtődből.",
+    "body": "Fotózd le, amid van. Megkeressük a benne rejlő fogásokat.",
+    "start": "Kezdjük",
+    "have": "Már van fiókod?",
+    "signIn": "Bejelentkezés"
+  },
+  "auth": {
+    "lead": "Jelentkezz be, és",
+    "poster": "kezdj el főzni.",
+    "body": "A receptjeid és a vásárlásod minden eszközödön biztonságban vannak.",
+    "freeTitle": "Az első 3 szkennelés ingyenes",
+    "freeBody": "Próbáld ki a saját hűtődön, mielőtt fizetnél.",
+    "apple": "Folytatás Apple-fiókkal",
+    "google": "Folytatás Google-fiókkal",
+    "legal": "A folytatással elfogadod a felhasználási feltételeinket és az adatvédelmi irányelveinket. A beszkennelt fotókat MI-partnerünknek küldjük el, hogy felismerje a hozzávalókat."
+  },
+  "home": {
+    "lead": "Mi van ma",
+    "poster": "a konyhádban?",
+    "scanTitle": "Szkenneld be a hűtőd",
+    "scanBody": "Készíts egy fotót, és nézd meg, mit főzhetsz.",
+    "open": "Kamera megnyitása",
+    "left_one": "Még {{count}} ingyenes szkennelés",
+    "left_other": "Még {{count}} ingyenes szkennelés",
+    "saved": "Mentett receptek",
+    "savedCount_one": "{{count}} kedvenc",
+    "savedCount_other": "{{count}} kedvenc",
+    "again": "Főzd meg újra",
+    "empty": "Itt jelennek meg a mentett receptjeid."
+  },
+  "tabs": {
+    "cook": "Főzés",
+    "saved": "Mentett",
+    "you": "Profil"
+  },
+  "scan": {
+    "title": "Szkenneld be a hűtőd",
+    "hint": "Három vagy több hozzávalóval a legjobb",
+    "photos": "Fotók",
+    "looking": "Körülnézünk a hűtődben…",
+    "allow": "Kamera engedélyezése",
+    "allowBody": "A CookCannek szüksége van a kamerára, hogy lefotózhasd a hűtődet."
+  },
+  "pick": {
+    "step": "2/3. lépés",
+    "lead": "Íme, amit",
+    "poster": "találtunk.",
+    "body": "Koppints arra, amiből főznél. Három vagy több hozzávalóból születnek a legjobb ötletek.",
+    "fresh": "Friss",
+    "fridge": "Hűtő",
+    "added": "Te adtad hozzá",
+    "add": "Add hozzá, ami kimaradt",
+    "basics": "Só, bors, olaj és víz is van itthon",
+    "selected_one": "{{count}} kiválasztva",
+    "selected_other": "{{count}} kiválasztva",
+    "more": "Válassz legalább hármat a legjobb ötletekért.",
+    "next": "Válassz konyhát",
+    "rescan": "Újraszkennelés"
+  },
+  "fix": {
+    "lead": "Kimaradt",
+    "poster": "valami?",
+    "body": "A kamera néha téved. Add hozzá, ami kimaradt, és koppints arra, amit rosszul ismert fel, hogy eltávolítsd.",
+    "placeholder": "Írj be egy hozzávalót",
+    "yours": "A hozzávalóid",
+    "done": "Kész"
+  },
+  "mood": {
+    "step": "3/3. lépés",
+    "lead": "Mihez van",
+    "poster": "ma kedved?",
+    "cuisine": "Konyha",
+    "diet": "Étrend",
+    "time": "Idő",
+    "go": "Mutasd, mit főzhetek",
+    "min": "{{n}} perc",
+    "any": "Mindegy"
+  },
+  "cuisine": {
+    "surprise": "Lepj meg",
+    "mediterranean": "Mediterrán",
+    "french": "Francia",
+    "italian": "Olasz",
+    "mexican": "Mexikói",
+    "indian": "Indiai",
+    "japanese": "Japán",
+    "chinese": "Kínai",
+    "thai": "Thai",
+    "middleEastern": "Közel-keleti",
+    "korean": "Koreai",
+    "greek": "Görög"
+  },
+  "diet": {
+    "keto": "Keto",
+    "vegetarian": "Vegetáriánus",
+    "vegan": "Vegán",
+    "glutenFree": "Gluténmentes",
+    "dairyFree": "Tejmentes",
+    "highProtein": "Fehérjedús",
+    "lowCarb": "Szénhidrátszegény",
+    "halal": "Halal"
+  },
+  "results": {
+    "lead": "Ma este elkészíthetsz",
+    "poster_one": "{{count}} fogást.",
+    "poster_other": "{{count}} fogást.",
+    "ready": "Azonnal főzhető",
+    "readyNote": "Minden van itthon",
+    "short": "Egy dolog hiányzik",
+    "shortNote": "Megér egy gyors bevásárlást",
+    "addItem": "Hozzáadás: {{item}}",
+    "thinking": "Keressük a fogásaidat…"
+  },
+  "recipe": {
+    "total": "Teljes idő",
+    "servings": "Adag",
+    "kcal": "kcal/adag",
+    "per": "Adagonként: {{macros}}",
+    "ingredients": "Hozzávalók",
+    "method": "Elkészítés",
+    "start": "Kezdjünk főzni",
+    "disclaimer": "A tápértékek becsült adatok. Allergia esetén ellenőrizd a címkéket."
+  },
+  "unlock": {
+    "lead": "Ez volt az utolsó ingyenes szkennelésed.",
+    "poster": "Főzz tovább.",
+    "body": "Válts Pro-ra a korlátlan szkennelésért és receptekért. Reklámok nélkül.",
+    "b1": "Korlátlan szkennelés és recept",
+    "b2": "Minden konyha és étrend, a saját nyelveden",
+    "b3": "Mentsd el a kedvenceidet, és főzz lépésről lépésre",
+    "once": "Egyszeri",
+    "onceNote": "Egyszer fizetsz. Örökké főzhetsz.",
+    "oncePer": "egyszeri díj",
+    "best": "Legjobb ajánlat",
+    "monthly": "Pro havonta",
+    "monthlyNote": "Bármikor lemondható",
+    "monthlyPer": "havonta",
+    "cta": "Feloldás: {{price}}",
+    "ctaMonthly": "Pro indítása: {{price}}/hó",
+    "restore": "Vásárlások visszaállítása",
+    "terms": "Feltételek",
+    "privacy": "Adatvédelem",
+    "later": "Most nem"
+  },
+  "you": {
+    "title": "Profil",
+    "plan": "Csomag",
+    "free": "Ingyenes",
+    "pro": "Pro",
+    "language": "Nyelv",
+    "languageNote": "Az iPhone Beállításokban módosíthatod",
+    "signOut": "Kijelentkezés",
+    "delete": "Fiók törlése"
+  },
+  "common": {
+    "back": "Vissza",
+    "close": "Bezárás",
+    "save": "Mentés",
+    "share": "Megosztás"
+  }
+}

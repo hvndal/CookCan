@@ -1,0 +1,168 @@
+{
+  "welcome": {
+    "lead": "Vezi ce poate deveni",
+    "poster": "frigiderul tău.",
+    "body": "Fă o poză cu ce ai. Găsim noi preparatele care se ascund acolo.",
+    "start": "Începe",
+    "have": "Ai deja un cont?",
+    "signIn": "Conectează-te"
+  },
+  "auth": {
+    "lead": "Conectează-te și",
+    "poster": "apucă-te de gătit.",
+    "body": "Rețetele și achiziția ta rămân în siguranță pe orice dispozitiv.",
+    "freeTitle": "Primele 3 scanări sunt gratuite",
+    "freeBody": "Încearcă pe frigiderul tău înainte să plătești.",
+    "apple": "Continuă cu Apple",
+    "google": "Continuă cu Google",
+    "legal": "Dacă mergi mai departe, accepți Termenii și Politica de confidențialitate. Fotografiile pe care le scanezi sunt trimise partenerului nostru de AI pentru recunoașterea ingredientelor."
+  },
+  "home": {
+    "lead": "Ce ai azi",
+    "poster": "în bucătărie?",
+    "scanTitle": "Scanează frigiderul",
+    "scanBody": "Fă o poză și vezi ce poți găti.",
+    "open": "Deschide camera",
+    "left_one": "{{count}} scanare gratuită rămasă",
+    "left_few": "{{count}} scanări gratuite rămase",
+    "left_other": "{{count}} de scanări gratuite rămase",
+    "saved": "Rețete salvate",
+    "savedCount_one": "{{count}} favorită",
+    "savedCount_few": "{{count}} favorite",
+    "savedCount_other": "{{count}} de favorite",
+    "again": "Gătește din nou",
+    "empty": "Rețetele salvate vor apărea aici."
+  },
+  "tabs": {
+    "cook": "Gătește",
+    "saved": "Salvate",
+    "you": "Profil"
+  },
+  "scan": {
+    "title": "Scanează frigiderul",
+    "hint": "Cel mai bine merge cu trei sau mai multe ingrediente",
+    "photos": "Poze",
+    "looking": "Ne uităm prin frigiderul tău…",
+    "allow": "Permite accesul la cameră",
+    "allowBody": "CookCan are nevoie de cameră ca să-ți fotografieze frigiderul."
+  },
+  "pick": {
+    "step": "Pasul 2 din 3",
+    "lead": "Uite ce",
+    "poster": "am găsit.",
+    "body": "Atinge ingredientele cu care vrei să gătești. Cu trei sau mai multe primești cele mai bune idei.",
+    "fresh": "Proaspete",
+    "fridge": "Frigider",
+    "added": "Adăugate de tine",
+    "add": "Adaugă ce ne-a scăpat",
+    "basics": "Mai am sare, piper, ulei și apă",
+    "selected_one": "{{count}} selectat",
+    "selected_few": "{{count}} selectate",
+    "selected_other": "{{count}} selectate",
+    "more": "Alege cel puțin trei pentru cele mai bune idei.",
+    "next": "Alege bucătăria",
+    "rescan": "Scanează din nou"
+  },
+  "fix": {
+    "lead": "Ne-a scăpat",
+    "poster": "ceva?",
+    "body": "Camera mai greșește. Adaugă ce i-a scăpat și atinge ce a recunoscut greșit ca să elimini.",
+    "placeholder": "Scrie un ingredient",
+    "yours": "Ingredientele tale",
+    "done": "Gata"
+  },
+  "mood": {
+    "step": "Pasul 3 din 3",
+    "lead": "De ce ai",
+    "poster": "poftă azi?",
+    "cuisine": "Bucătărie",
+    "diet": "Dietă",
+    "time": "Timp",
+    "go": "Arată-mi ce pot găti",
+    "min": "{{n}} min",
+    "any": "Oricare"
+  },
+  "cuisine": {
+    "surprise": "Surprinde-mă",
+    "mediterranean": "Mediteraneeană",
+    "french": "Franțuzească",
+    "italian": "Italiană",
+    "mexican": "Mexicană",
+    "indian": "Indiană",
+    "japanese": "Japoneză",
+    "chinese": "Chinezească",
+    "thai": "Thailandeză",
+    "middleEastern": "Orientul Mijlociu",
+    "korean": "Coreeană",
+    "greek": "Grecească"
+  },
+  "diet": {
+    "keto": "Keto",
+    "vegetarian": "Vegetariană",
+    "vegan": "Vegană",
+    "glutenFree": "Fără gluten",
+    "dairyFree": "Fără lactate",
+    "highProtein": "Bogată în proteine",
+    "lowCarb": "Săracă în carbohidrați",
+    "halal": "Halal"
+  },
+  "results": {
+    "lead": "Diseară poți găti",
+    "poster_one": "{{count}} preparat.",
+    "poster_few": "{{count}} preparate.",
+    "poster_other": "{{count}} de preparate.",
+    "ready": "Gata de gătit",
+    "readyNote": "Ai tot ce-ți trebuie",
+    "short": "Lipsește un ingredient",
+    "shortNote": "Merită un drum scurt la magazin",
+    "addItem": "Adaugă {{item}}",
+    "thinking": "Îți căutăm preparatele…"
+  },
+  "recipe": {
+    "total": "Timp total",
+    "servings": "Porții",
+    "kcal": "kcal pe porție",
+    "per": "Per porție: {{macros}}",
+    "ingredients": "Ingrediente",
+    "method": "Mod de preparare",
+    "start": "Începe să gătești",
+    "disclaimer": "Valorile nutriționale sunt estimative. Verifică etichetele dacă ai alergii."
+  },
+  "unlock": {
+    "lead": "Aceasta a fost ultima ta scanare gratuită.",
+    "poster": "Gătește mai departe.",
+    "body": "Treci la Pro pentru scanări și rețete nelimitate. Fără reclame.",
+    "b1": "Scanări și rețete nelimitate",
+    "b2": "Toate bucătăriile și dietele, în limba ta",
+    "b3": "Salvează favoritele și gătește pas cu pas",
+    "once": "Plată unică",
+    "onceNote": "Plătești o dată. Gătești pentru totdeauna.",
+    "oncePer": "o singură dată",
+    "best": "Cea mai bună ofertă",
+    "monthly": "Pro lunar",
+    "monthlyNote": "Anulezi oricând",
+    "monthlyPer": "pe lună",
+    "cta": "Deblochează cu {{price}}",
+    "ctaMonthly": "Începe Pro cu {{price}} pe lună",
+    "restore": "Restabilește achizițiile",
+    "terms": "Termeni",
+    "privacy": "Confidențialitate",
+    "later": "Nu acum"
+  },
+  "you": {
+    "title": "Profil",
+    "plan": "Plan",
+    "free": "Gratuit",
+    "pro": "Pro",
+    "language": "Limbă",
+    "languageNote": "Schimb-o din Configurări, pe iPhone",
+    "signOut": "Deconectează-te",
+    "delete": "Șterge contul"
+  },
+  "common": {
+    "back": "Înapoi",
+    "close": "Închide",
+    "save": "Salvează",
+    "share": "Distribuie"
+  }
+}

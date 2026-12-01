@@ -1,0 +1,57 @@
+{
+  "welcome": {
+    "poster": "tu refri.",
+    "body": "Toma una foto de lo que tienes. Encontramos los platillos que se esconden ahí."
+  },
+  "auth": {
+    "freeBody": "Pruébalo con tu propio refri antes de pagar."
+  },
+  "home": {
+    "scanTitle": "Escanea tu refri",
+    "scanBody": "Toma una foto y descubre qué puedes preparar."
+  },
+  "scan": {
+    "title": "Escanea tu refri",
+    "looking": "Revisando tu refri…",
+    "allowBody": "CookCan necesita la cámara para tomar fotos de tu refri."
+  },
+  "pick": {
+    "poster": "encontramos.",
+    "fridge": "Refrigerador",
+    "added": "Agregados por ti",
+    "add": "Agregar algo que se nos pasó"
+  },
+  "fix": {
+    "lead": "¿Se nos pasó",
+    "body": "La cámara puede equivocarse. Agrega lo que falte y toca lo que esté mal para quitarlo."
+  },
+  "mood": {
+    "lead": "¿Qué se te",
+    "poster": "antoja hoy?",
+    "go": "Muéstrame qué puedo preparar"
+  },
+  "cuisine": {
+    "middleEastern": "Medio Oriente"
+  },
+  "diet": {
+    "lowCarb": "Baja en carbohidratos"
+  },
+  "results": {
+    "poster_one": "{{count}} platillo.",
+    "poster_other": "{{count}} platillos.",
+    "poster_many": "{{count}} platillos.",
+    "readyNote": "Tienes todo",
+    "shortNote": "Vale una vuelta rápida al súper",
+    "addItem": "Agrega {{item}}",
+    "thinking": "Buscando tus platillos…"
+  },
+  "recipe": {
+    "servings": "Porciones",
+    "kcal": "kcal por porción",
+    "per": "Por porción: {{macros}}",
+    "method": "Preparación"
+  },
+  "you": {
+    "languageNote": "Cámbialo en Configuración del iPhone"
+  }
+}

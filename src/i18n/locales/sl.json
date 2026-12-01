@@ -1,0 +1,172 @@
+{
+  "welcome": {
+    "lead": "Poglej, kaj vse zmore",
+    "poster": "tvoj hladilnik.",
+    "body": "Fotografiraj, kar imaš doma. Poiskali bomo jedi, ki se skrivajo v tem.",
+    "start": "Začni",
+    "have": "Že imaš račun?",
+    "signIn": "Prijavi se"
+  },
+  "auth": {
+    "lead": "Prijavi se",
+    "poster": "in začni kuhati.",
+    "body": "Tvoji recepti in nakup so varni v vseh napravah.",
+    "freeTitle": "Prva 3 skeniranja so brezplačna",
+    "freeBody": "Preizkusi na svojem hladilniku, preden plačaš.",
+    "apple": "Nadaljuj z Apple",
+    "google": "Nadaljuj z Google",
+    "legal": "Z nadaljevanjem se strinjaš z našimi Pogoji uporabe in Pravilnikom o zasebnosti. Skenirane fotografije pošljemo našemu partnerju za umetno inteligenco, da prepozna sestavine."
+  },
+  "home": {
+    "lead": "Kaj imaš danes",
+    "poster": "v kuhinji?",
+    "scanTitle": "Skeniraj hladilnik",
+    "scanBody": "Fotografiraj in poglej, kaj lahko skuhaš.",
+    "open": "Odpri kamero",
+    "left_one": "Še {{count}} brezplačno skeniranje",
+    "left_two": "Še {{count}} brezplačni skeniranji",
+    "left_few": "Še {{count}} brezplačna skeniranja",
+    "left_other": "Še {{count}} brezplačnih skeniranj",
+    "saved": "Shranjeni recepti",
+    "savedCount_one": "{{count}} priljubljen",
+    "savedCount_two": "{{count}} priljubljena",
+    "savedCount_few": "{{count}} priljubljeni",
+    "savedCount_other": "{{count}} priljubljenih",
+    "again": "Skuhaj znova",
+    "empty": "Tukaj se bodo prikazali tvoji shranjeni recepti."
+  },
+  "tabs": {
+    "cook": "Kuhaj",
+    "saved": "Shranjeno",
+    "you": "Profil"
+  },
+  "scan": {
+    "title": "Skeniraj hladilnik",
+    "hint": "Najbolje deluje s tremi sestavinami ali več",
+    "photos": "Fotografije",
+    "looking": "Brskamo po tvojem hladilniku…",
+    "allow": "Dovoli kamero",
+    "allowBody": "CookCan potrebuje kamero, da fotografira tvoj hladilnik."
+  },
+  "pick": {
+    "step": "Korak 2 od 3",
+    "lead": "Tole smo",
+    "poster": "našli.",
+    "body": "Tapni, s čim želiš kuhati. S tremi sestavinami ali več dobiš najboljše ideje.",
+    "fresh": "Sveže",
+    "fridge": "Hladilnik",
+    "added": "Tvoji dodatki",
+    "add": "Dodaj, kar smo spregledali",
+    "basics": "Imam tudi sol, poper, olje in vodo",
+    "selected_one": "Izbrano: {{count}}",
+    "selected_two": "Izbrano: {{count}}",
+    "selected_few": "Izbrano: {{count}}",
+    "selected_other": "Izbrano: {{count}}",
+    "more": "Izberi vsaj tri za najboljše ideje.",
+    "next": "Izberi kuhinjo",
+    "rescan": "Skeniraj znova"
+  },
+  "fix": {
+    "lead": "Smo kaj",
+    "poster": "spregledali?",
+    "body": "Kamera se lahko zmoti. Dodaj, kar je spregledala, in tapni, kar je prepoznala narobe, da to odstraniš.",
+    "placeholder": "Vpiši sestavino",
+    "yours": "Tvoje sestavine",
+    "done": "Končano"
+  },
+  "mood": {
+    "step": "Korak 3 od 3",
+    "lead": "Kaj ti danes",
+    "poster": "diši?",
+    "cuisine": "Kuhinja",
+    "diet": "Prehrana",
+    "time": "Čas",
+    "go": "Pokaži, kaj lahko skuham",
+    "min": "{{n}} min",
+    "any": "Vseeno"
+  },
+  "cuisine": {
+    "surprise": "Preseneti me",
+    "mediterranean": "Sredozemska",
+    "french": "Francoska",
+    "italian": "Italijanska",
+    "mexican": "Mehiška",
+    "indian": "Indijska",
+    "japanese": "Japonska",
+    "chinese": "Kitajska",
+    "thai": "Tajska",
+    "middleEastern": "Bližnjevzhodna",
+    "korean": "Korejska",
+    "greek": "Grška"
+  },
+  "diet": {
+    "keto": "Keto",
+    "vegetarian": "Vegetarijanska",
+    "vegan": "Veganska",
+    "glutenFree": "Brez glutena",
+    "dairyFree": "Brez mlečnih izdelkov",
+    "highProtein": "Bogata z beljakovinami",
+    "lowCarb": "Malo ogljikovih hidratov",
+    "halal": "Halal"
+  },
+  "results": {
+    "lead": "Nocoj lahko skuhaš",
+    "poster_one": "{{count}} jed.",
+    "poster_two": "{{count}} jedi.",
+    "poster_few": "{{count}} jedi.",
+    "poster_other": "{{count}} jedi.",
+    "ready": "Lahko skuhaš takoj",
+    "readyNote": "Imaš vse",
+    "short": "Manjka ena stvar",
+    "shortNote": "Vredno skoka v trgovino",
+    "addItem": "Dodaj: {{item}}",
+    "thinking": "Iščemo jedi zate…"
+  },
+  "recipe": {
+    "total": "Skupni čas",
+    "servings": "Porcije",
+    "kcal": "kcal na porcijo",
+    "per": "Na porcijo: {{macros}}",
+    "ingredients": "Sestavine",
+    "method": "Priprava",
+    "start": "Začni kuhati",
+    "disclaimer": "Hranilne vrednosti so ocena. Če imaš alergijo, preveri oznake na živilih."
+  },
+  "unlock": {
+    "lead": "To je bilo tvoje zadnje brezplačno skeniranje.",
+    "poster": "Kuhaj naprej.",
+    "body": "Preklopi na Pro za neomejeno skeniranje in recepte. Brez oglasov.",
+    "b1": "Neomejeno skeniranje in recepti",
+    "b2": "Vse kuhinje in načini prehrane, v tvojem jeziku",
+    "b3": "Shrani priljubljene in kuhaj korak za korakom",
+    "once": "Enkratno",
+    "onceNote": "Plačaš enkrat. Kuhaš za vedno.",
+    "oncePer": "enkratno",
+    "best": "Najugodneje",
+    "monthly": "Pro mesečno",
+    "monthlyNote": "Prekličeš kadar koli",
+    "monthlyPer": "na mesec",
+    "cta": "Odkleni za {{price}}",
+    "ctaMonthly": "Začni s Pro za {{price}} na mesec",
+    "restore": "Obnovi nakupe",
+    "terms": "Pogoji",
+    "privacy": "Zasebnost",
+    "later": "Ne zdaj"
+  },
+  "you": {
+    "title": "Profil",
+    "plan": "Paket",
+    "free": "Brezplačni",
+    "pro": "Pro",
+    "language": "Jezik",
+    "languageNote": "Spremeniš ga v Nastavitvah iPhona",
+    "signOut": "Odjavi se",
+    "delete": "Izbriši račun"
+  },
+  "common": {
+    "back": "Nazaj",
+    "close": "Zapri",
+    "save": "Shrani",
+    "share": "Deli"
+  }
+}

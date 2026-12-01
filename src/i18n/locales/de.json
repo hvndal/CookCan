@@ -1,0 +1,164 @@
+{
+  "welcome": {
+    "lead": "Entdecke, was in deinem",
+    "poster": "Kühlschrank steckt.",
+    "body": "Mach ein Foto von dem, was du dahast. Wir finden die Gerichte, die sich darin verstecken.",
+    "start": "Los geht’s",
+    "have": "Schon ein Konto?",
+    "signIn": "Anmelden"
+  },
+  "auth": {
+    "lead": "Melde dich an und",
+    "poster": "koch gleich los.",
+    "body": "Deine Rezepte und dein Kauf sind auf all deinen Geräten sicher.",
+    "freeTitle": "Deine ersten 3 Scans sind gratis",
+    "freeBody": "Probier’s an deinem eigenen Kühlschrank aus, bevor du zahlst.",
+    "apple": "Mit Apple fortfahren",
+    "google": "Weiter mit Google",
+    "legal": "Wenn du fortfährst, stimmst du unseren Nutzungsbedingungen und unserer Datenschutzerklärung zu. Fotos, die du scannst, werden an unseren KI-Partner gesendet, um Zutaten zu erkennen."
+  },
+  "home": {
+    "lead": "Was gibt’s heute in",
+    "poster": "deiner Küche?",
+    "scanTitle": "Scanne deinen Kühlschrank",
+    "scanBody": "Mach ein Foto und sieh, was du daraus kochen kannst.",
+    "open": "Kamera öffnen",
+    "left_one": "Noch {{count}} Gratis-Scan",
+    "left_other": "Noch {{count}} Gratis-Scans",
+    "saved": "Gespeicherte Rezepte",
+    "savedCount_one": "{{count}} Favorit",
+    "savedCount_other": "{{count}} Favoriten",
+    "again": "Nochmal kochen",
+    "empty": "Hier erscheinen deine gespeicherten Rezepte."
+  },
+  "tabs": {
+    "cook": "Kochen",
+    "saved": "Gespeichert",
+    "you": "Profil"
+  },
+  "scan": {
+    "title": "Scanne deinen Kühlschrank",
+    "hint": "Am besten klappt’s ab drei Zutaten",
+    "photos": "Fotos",
+    "looking": "Wir schauen in deinen Kühlschrank …",
+    "allow": "Kamera erlauben",
+    "allowBody": "CookCan braucht die Kamera, um deinen Kühlschrank zu fotografieren."
+  },
+  "pick": {
+    "step": "Schritt 2 von 3",
+    "lead": "Das haben wir",
+    "poster": "gefunden.",
+    "body": "Tippe an, womit du kochen möchtest. Ab drei Zutaten gibt’s die besten Ideen.",
+    "fresh": "Frisch",
+    "fridge": "Kühlschrank",
+    "added": "Von dir hinzugefügt",
+    "add": "Etwas hinzufügen, das fehlt",
+    "basics": "Salz, Pfeffer, Öl und Wasser habe ich auch",
+    "selected_one": "{{count}} ausgewählt",
+    "selected_other": "{{count}} ausgewählt",
+    "more": "Wähle mindestens drei für die besten Ideen.",
+    "next": "Länderküche wählen",
+    "rescan": "Neu scannen"
+  },
+  "fix": {
+    "lead": "Etwas",
+    "poster": "übersehen?",
+    "body": "Die Kamera liegt manchmal daneben. Ergänze, was fehlt, und tippe an, was nicht stimmt, um es zu entfernen.",
+    "placeholder": "Zutat eingeben",
+    "yours": "Deine Zutaten",
+    "done": "Fertig"
+  },
+  "mood": {
+    "step": "Schritt 3 von 3",
+    "lead": "Worauf hast du",
+    "poster": "heute Lust?",
+    "cuisine": "Länderküche",
+    "diet": "Ernährung",
+    "time": "Zeit",
+    "go": "Zeig mir, was ich kochen kann",
+    "min": "{{n}} Min.",
+    "any": "Egal"
+  },
+  "cuisine": {
+    "surprise": "Überrasch mich",
+    "mediterranean": "Mediterran",
+    "french": "Französisch",
+    "italian": "Italienisch",
+    "mexican": "Mexikanisch",
+    "indian": "Indisch",
+    "japanese": "Japanisch",
+    "chinese": "Chinesisch",
+    "thai": "Thailändisch",
+    "middleEastern": "Orientalisch",
+    "korean": "Koreanisch",
+    "greek": "Griechisch"
+  },
+  "diet": {
+    "keto": "Keto",
+    "vegetarian": "Vegetarisch",
+    "vegan": "Vegan",
+    "glutenFree": "Glutenfrei",
+    "dairyFree": "Milchfrei",
+    "highProtein": "Proteinreich",
+    "lowCarb": "Low Carb",
+    "halal": "Halal"
+  },
+  "results": {
+    "lead": "Heute Abend kannst du",
+    "poster_one": "{{count}} Gericht kochen.",
+    "poster_other": "{{count}} Gerichte kochen.",
+    "ready": "Sofort machbar",
+    "readyNote": "Du hast alles da",
+    "short": "Eine Zutat fehlt",
+    "shortNote": "Ein kurzer Einkauf lohnt sich",
+    "addItem": "{{item}} hinzufügen",
+    "thinking": "Wir suchen deine Gerichte …"
+  },
+  "recipe": {
+    "total": "Gesamtzeit",
+    "servings": "Portionen",
+    "kcal": "kcal pro Portion",
+    "per": "Pro Portion: {{macros}}",
+    "ingredients": "Zutaten",
+    "method": "Zubereitung",
+    "start": "Jetzt kochen",
+    "disclaimer": "Die Nährwerte sind geschätzt. Bei Allergien bitte die Etiketten prüfen."
+  },
+  "unlock": {
+    "lead": "Das war dein letzter Gratis-Scan.",
+    "poster": "Koch weiter.",
+    "body": "Hol dir Pro für unbegrenzte Scans und Rezepte. Ohne Werbung.",
+    "b1": "Unbegrenzt Scans und Rezepte",
+    "b2": "Alle Länderküchen und Ernährungsweisen, in deiner Sprache",
+    "b3": "Favoriten speichern und Schritt für Schritt kochen",
+    "once": "Einmalkauf",
+    "onceNote": "Einmal zahlen. Für immer kochen.",
+    "oncePer": "einmalig",
+    "best": "Bestes Angebot",
+    "monthly": "Pro monatlich",
+    "monthlyNote": "Jederzeit kündbar",
+    "monthlyPer": "pro Monat",
+    "cta": "Für {{price}} freischalten",
+    "ctaMonthly": "Pro für {{price}} im Monat starten",
+    "restore": "Käufe wiederherstellen",
+    "terms": "Nutzungsbedingungen",
+    "privacy": "Datenschutz",
+    "later": "Nicht jetzt"
+  },
+  "you": {
+    "title": "Profil",
+    "plan": "Tarif",
+    "free": "Kostenlos",
+    "pro": "Pro",
+    "language": "Sprache",
+    "languageNote": "Änderbar in den iPhone-Einstellungen",
+    "signOut": "Abmelden",
+    "delete": "Konto löschen"
+  },
+  "common": {
+    "back": "Zurück",
+    "close": "Schließen",
+    "save": "Speichern",
+    "share": "Teilen"
+  }
+}

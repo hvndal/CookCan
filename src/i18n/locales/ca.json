@@ -1,0 +1,168 @@
+{
+  "welcome": {
+    "lead": "Mira en què es pot convertir",
+    "poster": "la teva nevera.",
+    "body": "Fes una foto del que tens. Trobarem els plats que s’hi amaguen.",
+    "start": "Comença",
+    "have": "Ja tens un compte?",
+    "signIn": "Inicia la sessió"
+  },
+  "auth": {
+    "lead": "Inicia la sessió i",
+    "poster": "posa’t a cuinar.",
+    "body": "Les teves receptes i la teva compra estaran segures a tots els teus dispositius.",
+    "freeTitle": "Els 3 primers escanejos són gratis",
+    "freeBody": "Prova-ho amb la teva nevera abans de pagar.",
+    "apple": "Continua amb Apple",
+    "google": "Continua amb Google",
+    "legal": "En continuar, acceptes els nostres Termes i la Política de privacitat. Les fotos que escaneges s’envien al nostre soci d’IA per reconèixer els ingredients."
+  },
+  "home": {
+    "lead": "Què hi ha avui",
+    "poster": "a la teva cuina?",
+    "scanTitle": "Escaneja la nevera",
+    "scanBody": "Fes una foto i descobreix què pots preparar.",
+    "open": "Obre la càmera",
+    "left_one": "Et queda {{count}} escaneig gratis",
+    "left_other": "Et queden {{count}} escanejos gratis",
+    "left_many": "Et queden {{count}} escanejos gratis",
+    "saved": "Receptes desades",
+    "savedCount_one": "{{count}} preferida",
+    "savedCount_other": "{{count}} preferides",
+    "savedCount_many": "{{count}} preferides",
+    "again": "Torna a cuinar",
+    "empty": "Les receptes que desis apareixeran aquí."
+  },
+  "tabs": {
+    "cook": "Cuina",
+    "saved": "Desades",
+    "you": "Perfil"
+  },
+  "scan": {
+    "title": "Escaneja la nevera",
+    "hint": "Va millor amb tres ingredients o més",
+    "photos": "Fotos",
+    "looking": "Estem donant un cop d’ull a la nevera…",
+    "allow": "Permet la càmera",
+    "allowBody": "CookCan necessita la càmera per fotografiar la teva nevera."
+  },
+  "pick": {
+    "step": "Pas 2 de 3",
+    "lead": "Això és el que",
+    "poster": "hem trobat.",
+    "body": "Toca els ingredients amb què vols cuinar. Amb tres o més surten les millors idees.",
+    "fresh": "Frescos",
+    "fridge": "Nevera",
+    "added": "Afegits per tu",
+    "add": "Afegeix alguna cosa que se’ns ha escapat",
+    "basics": "També tinc sal, pebre, oli i aigua",
+    "selected_one": "{{count}} seleccionat",
+    "selected_other": "{{count}} seleccionats",
+    "selected_many": "{{count}} seleccionats",
+    "more": "Tria’n tres o més per tenir les millors idees.",
+    "next": "Tria una cuina",
+    "rescan": "Torna a escanejar"
+  },
+  "fix": {
+    "lead": "Se’ns ha escapat",
+    "poster": "alguna cosa?",
+    "body": "La càmera es pot equivocar. Afegeix el que falti i toca el que no sigui correcte per treure-ho.",
+    "placeholder": "Escriu un ingredient",
+    "yours": "Els teus ingredients",
+    "done": "Fet"
+  },
+  "mood": {
+    "step": "Pas 3 de 3",
+    "lead": "Què et ve",
+    "poster": "de gust?",
+    "cuisine": "Cuina",
+    "diet": "Dieta",
+    "time": "Temps",
+    "go": "Ensenya’m què puc preparar",
+    "min": "{{n}} min",
+    "any": "Qualsevol"
+  },
+  "cuisine": {
+    "surprise": "Sorprèn-me",
+    "mediterranean": "Mediterrània",
+    "french": "Francesa",
+    "italian": "Italiana",
+    "mexican": "Mexicana",
+    "indian": "Índia",
+    "japanese": "Japonesa",
+    "chinese": "Xinesa",
+    "thai": "Tailandesa",
+    "middleEastern": "Orient Mitjà",
+    "korean": "Coreana",
+    "greek": "Grega"
+  },
+  "diet": {
+    "keto": "Keto",
+    "vegetarian": "Vegetariana",
+    "vegan": "Vegana",
+    "glutenFree": "Sense gluten",
+    "dairyFree": "Sense lactis",
+    "highProtein": "Rica en proteïnes",
+    "lowCarb": "Baixa en carbohidrats",
+    "halal": "Halal"
+  },
+  "results": {
+    "lead": "Aquesta nit pots preparar",
+    "poster_one": "{{count}} plat.",
+    "poster_other": "{{count}} plats.",
+    "poster_many": "{{count}} plats.",
+    "ready": "A punt ara mateix",
+    "readyNote": "Ho tens tot",
+    "short": "Et falta una cosa",
+    "shortNote": "Val la pena una compra ràpida",
+    "addItem": "Afegeix {{item}}",
+    "thinking": "Estem buscant els teus plats…"
+  },
+  "recipe": {
+    "total": "Temps total",
+    "servings": "Racions",
+    "kcal": "kcal per ració",
+    "per": "Per ració: {{macros}}",
+    "ingredients": "Ingredients",
+    "method": "Elaboració",
+    "start": "Comença a cuinar",
+    "disclaimer": "Els valors nutricionals són aproximats. Si tens alguna al·lèrgia, revisa les etiquetes."
+  },
+  "unlock": {
+    "lead": "Aquest era l’últim escaneig gratis.",
+    "poster": "Continua cuinant.",
+    "body": "Fes-te Pro i tindràs escanejos i receptes il·limitats. Sense anuncis.",
+    "b1": "Escanejos i receptes il·limitats",
+    "b2": "Totes les cuines i dietes, en la teva llengua",
+    "b3": "Desa les preferides i cuina pas a pas",
+    "once": "Pagament únic",
+    "onceNote": "Paga un cop. Cuina per sempre.",
+    "oncePer": "un sol cop",
+    "best": "La millor opció",
+    "monthly": "Pro mensual",
+    "monthlyNote": "Cancel·la quan vulguis",
+    "monthlyPer": "al mes",
+    "cta": "Desbloqueja per {{price}}",
+    "ctaMonthly": "Comença Pro per {{price}} al mes",
+    "restore": "Restaura les compres",
+    "terms": "Termes",
+    "privacy": "Privadesa",
+    "later": "Ara no"
+  },
+  "you": {
+    "title": "Perfil",
+    "plan": "Pla",
+    "free": "Gratuït",
+    "pro": "Pro",
+    "language": "Idioma",
+    "languageNote": "Canvia’l a la Configuració de l’iPhone",
+    "signOut": "Tanca la sessió",
+    "delete": "Elimina el compte"
+  },
+  "common": {
+    "back": "Enrere",
+    "close": "Tanca",
+    "save": "Desa",
+    "share": "Comparteix"
+  }
+}

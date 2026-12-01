@@ -1,0 +1,168 @@
+{
+  "welcome": {
+    "lead": "Scopri cosa può diventare",
+    "poster": "il tuo frigo.",
+    "body": "Scatta una foto di quello che hai. Troviamo noi i piatti che si nascondono lì dentro.",
+    "start": "Inizia",
+    "have": "Hai già un account?",
+    "signIn": "Accedi"
+  },
+  "auth": {
+    "lead": "Accedi e",
+    "poster": "inizia a cucinare.",
+    "body": "Le tue ricette e il tuo acquisto restano al sicuro su tutti i tuoi dispositivi.",
+    "freeTitle": "Le prime 3 scansioni sono gratis",
+    "freeBody": "Provala sul tuo frigo prima di pagare.",
+    "apple": "Continua con Apple",
+    "google": "Continua con Google",
+    "legal": "Continuando accetti i nostri Termini e l’Informativa sulla privacy. Le foto che scansioni vengono inviate al nostro partner di IA per riconoscere gli ingredienti."
+  },
+  "home": {
+    "lead": "Cosa c’è oggi",
+    "poster": "nella tua cucina?",
+    "scanTitle": "Scansiona il frigo",
+    "scanBody": "Scatta una foto e scopri cosa puoi preparare.",
+    "open": "Apri la fotocamera",
+    "left_one": "{{count}} scansione gratuita rimasta",
+    "left_other": "{{count}} scansioni gratuite rimaste",
+    "left_many": "{{count}} scansioni gratuite rimaste",
+    "saved": "Ricette salvate",
+    "savedCount_one": "{{count}} preferito",
+    "savedCount_other": "{{count}} preferiti",
+    "savedCount_many": "{{count}} preferiti",
+    "again": "Cucina di nuovo",
+    "empty": "Le tue ricette salvate appariranno qui."
+  },
+  "tabs": {
+    "cook": "Cucina",
+    "saved": "Salvate",
+    "you": "Profilo"
+  },
+  "scan": {
+    "title": "Scansiona il frigo",
+    "hint": "Con almeno tre ingredienti funziona meglio",
+    "photos": "Foto",
+    "looking": "Stiamo sbirciando nel tuo frigo…",
+    "allow": "Consenti la fotocamera",
+    "allowBody": "CookCan ha bisogno della fotocamera per fotografare il tuo frigo."
+  },
+  "pick": {
+    "step": "Passaggio 2 di 3",
+    "lead": "Ecco cosa",
+    "poster": "abbiamo trovato.",
+    "body": "Tocca gli ingredienti con cui vuoi cucinare. Con tre o più, le idee sono migliori.",
+    "fresh": "Freschi",
+    "fridge": "Frigo",
+    "added": "Aggiunti da te",
+    "add": "Aggiungi quello che ci è sfuggito",
+    "basics": "Ho anche sale, pepe, olio e acqua",
+    "selected_one": "{{count}} selezionato",
+    "selected_other": "{{count}} selezionati",
+    "selected_many": "{{count}} selezionati",
+    "more": "Scegline almeno tre per le idee migliori.",
+    "next": "Scegli una cucina",
+    "rescan": "Scansiona di nuovo"
+  },
+  "fix": {
+    "lead": "Ci è sfuggito",
+    "poster": "qualcosa?",
+    "body": "La fotocamera può sbagliare. Aggiungi quello che manca e tocca quello che non va per toglierlo.",
+    "placeholder": "Scrivi un ingrediente",
+    "yours": "I tuoi ingredienti",
+    "done": "Fatto"
+  },
+  "mood": {
+    "step": "Passaggio 3 di 3",
+    "lead": "Di cosa",
+    "poster": "hai voglia?",
+    "cuisine": "Cucina",
+    "diet": "Dieta",
+    "time": "Tempo",
+    "go": "Mostrami cosa posso preparare",
+    "min": "{{n}} min",
+    "any": "Qualsiasi"
+  },
+  "cuisine": {
+    "surprise": "Sorprendimi",
+    "mediterranean": "Mediterranea",
+    "french": "Francese",
+    "italian": "Italiana",
+    "mexican": "Messicana",
+    "indian": "Indiana",
+    "japanese": "Giapponese",
+    "chinese": "Cinese",
+    "thai": "Thailandese",
+    "middleEastern": "Mediorientale",
+    "korean": "Coreana",
+    "greek": "Greca"
+  },
+  "diet": {
+    "keto": "Keto",
+    "vegetarian": "Vegetariana",
+    "vegan": "Vegana",
+    "glutenFree": "Senza glutine",
+    "dairyFree": "Senza latticini",
+    "highProtein": "Ricca di proteine",
+    "lowCarb": "Low carb",
+    "halal": "Halal"
+  },
+  "results": {
+    "lead": "Stasera puoi preparare",
+    "poster_one": "{{count}} piatto.",
+    "poster_other": "{{count}} piatti.",
+    "poster_many": "{{count}} piatti.",
+    "ready": "Pronti subito",
+    "readyNote": "Hai già tutto",
+    "short": "Manca un ingrediente",
+    "shortNote": "Vale un salto al supermercato",
+    "addItem": "Aggiungi {{item}}",
+    "thinking": "Stiamo cercando i tuoi piatti…"
+  },
+  "recipe": {
+    "total": "Tempo totale",
+    "servings": "Porzioni",
+    "kcal": "kcal a porzione",
+    "per": "Per porzione: {{macros}}",
+    "ingredients": "Ingredienti",
+    "method": "Preparazione",
+    "start": "Inizia a cucinare",
+    "disclaimer": "I valori nutrizionali sono una stima. Se hai un’allergia, controlla le etichette."
+  },
+  "unlock": {
+    "lead": "Era la tua ultima scansione gratuita.",
+    "poster": "Resta ai fornelli.",
+    "body": "Passa a Pro per scansioni e ricette illimitate. Senza pubblicità.",
+    "b1": "Scansioni e ricette illimitate",
+    "b2": "Tutte le cucine e le diete, nella tua lingua",
+    "b3": "Salva i preferiti e cucina passo dopo passo",
+    "once": "Una tantum",
+    "onceNote": "Paghi una volta. Cucini per sempre.",
+    "oncePer": "una sola volta",
+    "best": "Più conveniente",
+    "monthly": "Pro mensile",
+    "monthlyNote": "Disdici quando vuoi",
+    "monthlyPer": "al mese",
+    "cta": "Sblocca a {{price}}",
+    "ctaMonthly": "Inizia Pro a {{price}} al mese",
+    "restore": "Ripristina acquisti",
+    "terms": "Termini",
+    "privacy": "Privacy",
+    "later": "Non ora"
+  },
+  "you": {
+    "title": "Profilo",
+    "plan": "Piano",
+    "free": "Gratuito",
+    "pro": "Pro",
+    "language": "Lingua",
+    "languageNote": "Cambiala nelle Impostazioni di iPhone",
+    "signOut": "Esci",
+    "delete": "Elimina account"
+  },
+  "common": {
+    "back": "Indietro",
+    "close": "Chiudi",
+    "save": "Salva",
+    "share": "Condividi"
+  }
+}

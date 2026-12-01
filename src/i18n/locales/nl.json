@@ -1,0 +1,164 @@
+{
+  "welcome": {
+    "lead": "Ontdek wat je koelkast",
+    "poster": "in huis heeft.",
+    "body": "Maak een foto van wat je hebt. Wij vinden de gerechten die erin verstopt zitten.",
+    "start": "Aan de slag",
+    "have": "Heb je al een account?",
+    "signIn": "Inloggen"
+  },
+  "auth": {
+    "lead": "Log in en",
+    "poster": "begin met koken.",
+    "body": "Je recepten en je aankoop blijven veilig op al je apparaten.",
+    "freeTitle": "Je eerste 3 scans zijn gratis",
+    "freeBody": "Probeer het uit op je eigen koelkast voordat je betaalt.",
+    "apple": "Doorgaan met Apple",
+    "google": "Doorgaan met Google",
+    "legal": "Als je doorgaat, ga je akkoord met onze voorwaarden en ons privacybeleid. Foto’s die je scant, worden naar onze AI-partner gestuurd om ingrediënten te herkennen."
+  },
+  "home": {
+    "lead": "Wat ligt er vandaag in",
+    "poster": "je keuken?",
+    "scanTitle": "Scan je koelkast",
+    "scanBody": "Maak een foto en ontdek wat je kunt maken.",
+    "open": "Camera openen",
+    "left_one": "Nog {{count}} gratis scan",
+    "left_other": "Nog {{count}} gratis scans",
+    "saved": "Bewaarde recepten",
+    "savedCount_one": "{{count}} favoriet",
+    "savedCount_other": "{{count}} favorieten",
+    "again": "Nog eens koken",
+    "empty": "Je bewaarde recepten verschijnen hier."
+  },
+  "tabs": {
+    "cook": "Koken",
+    "saved": "Bewaard",
+    "you": "Profiel"
+  },
+  "scan": {
+    "title": "Scan je koelkast",
+    "hint": "Met drie of meer ingrediënten werkt het het best",
+    "photos": "Foto’s",
+    "looking": "We nemen een kijkje in je koelkast…",
+    "allow": "Camera toestaan",
+    "allowBody": "CookCan heeft de camera nodig om je koelkast te fotograferen."
+  },
+  "pick": {
+    "step": "Stap 2 van 3",
+    "lead": "Dit hebben we",
+    "poster": "gevonden.",
+    "body": "Tik aan waarmee je wilt koken. Met drie of meer krijg je de beste ideeën.",
+    "fresh": "Vers",
+    "fridge": "Koelkast",
+    "added": "Door jou toegevoegd",
+    "add": "Voeg toe wat we gemist hebben",
+    "basics": "Ik heb ook zout, peper, olie en water",
+    "selected_one": "{{count}} geselecteerd",
+    "selected_other": "{{count}} geselecteerd",
+    "more": "Kies er drie of meer voor de beste ideeën.",
+    "next": "Kies een keuken",
+    "rescan": "Opnieuw scannen"
+  },
+  "fix": {
+    "lead": "Iets",
+    "poster": "gemist?",
+    "body": "De camera zit er weleens naast. Voeg toe wat ontbreekt en tik aan wat niet klopt om het te verwijderen.",
+    "placeholder": "Typ een ingrediënt",
+    "yours": "Jouw ingrediënten",
+    "done": "Klaar"
+  },
+  "mood": {
+    "step": "Stap 3 van 3",
+    "lead": "Waar heb je",
+    "poster": "zin in?",
+    "cuisine": "Keuken",
+    "diet": "Dieet",
+    "time": "Tijd",
+    "go": "Laat zien wat ik kan maken",
+    "min": "{{n}} min",
+    "any": "Maakt niet uit"
+  },
+  "cuisine": {
+    "surprise": "Verras me",
+    "mediterranean": "Mediterraans",
+    "french": "Frans",
+    "italian": "Italiaans",
+    "mexican": "Mexicaans",
+    "indian": "Indiaas",
+    "japanese": "Japans",
+    "chinese": "Chinees",
+    "thai": "Thais",
+    "middleEastern": "Midden-Oosters",
+    "korean": "Koreaans",
+    "greek": "Grieks"
+  },
+  "diet": {
+    "keto": "Keto",
+    "vegetarian": "Vegetarisch",
+    "vegan": "Vegan",
+    "glutenFree": "Glutenvrij",
+    "dairyFree": "Zuivelvrij",
+    "highProtein": "Eiwitrijk",
+    "lowCarb": "Koolhydraatarm",
+    "halal": "Halal"
+  },
+  "results": {
+    "lead": "Vanavond kun je",
+    "poster_one": "{{count}} gerecht maken.",
+    "poster_other": "{{count}} gerechten maken.",
+    "ready": "Nu te maken",
+    "readyNote": "Je hebt alles in huis",
+    "short": "Eén ding te kort",
+    "shortNote": "Even snel naar de winkel waard",
+    "addItem": "Voeg {{item}} toe",
+    "thinking": "We zoeken je gerechten…"
+  },
+  "recipe": {
+    "total": "Totale tijd",
+    "servings": "Porties",
+    "kcal": "kcal per portie",
+    "per": "Per portie: {{macros}}",
+    "ingredients": "Ingrediënten",
+    "method": "Bereiding",
+    "start": "Begin met koken",
+    "disclaimer": "Voedingswaarden zijn een schatting. Check het etiket als je een allergie hebt."
+  },
+  "unlock": {
+    "lead": "Dat was je laatste gratis scan.",
+    "poster": "Blijf koken.",
+    "body": "Ga voor Pro: onbeperkt scans en recepten. Geen advertenties.",
+    "b1": "Onbeperkt scans en recepten",
+    "b2": "Elke keuken en elk dieet, in jouw taal",
+    "b3": "Bewaar favorieten en kook stap voor stap",
+    "once": "Eenmalig",
+    "onceNote": "Eén keer betalen. Voor altijd koken.",
+    "oncePer": "eenmalig",
+    "best": "Meest voordelig",
+    "monthly": "Pro per maand",
+    "monthlyNote": "Altijd opzegbaar",
+    "monthlyPer": "per maand",
+    "cta": "Ontgrendel voor {{price}}",
+    "ctaMonthly": "Start Pro voor {{price}} per maand",
+    "restore": "Aankopen herstellen",
+    "terms": "Voorwaarden",
+    "privacy": "Privacy",
+    "later": "Niet nu"
+  },
+  "you": {
+    "title": "Profiel",
+    "plan": "Pakket",
+    "free": "Gratis",
+    "pro": "Pro",
+    "language": "Taal",
+    "languageNote": "Wijzig dit in Instellingen op je iPhone",
+    "signOut": "Uitloggen",
+    "delete": "Account verwijderen"
+  },
+  "common": {
+    "back": "Terug",
+    "close": "Sluiten",
+    "save": "Bewaren",
+    "share": "Delen"
+  }
+}

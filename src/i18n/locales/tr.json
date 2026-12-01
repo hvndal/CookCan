@@ -1,0 +1,164 @@
+{
+  "welcome": {
+    "lead": "Bak bakalım buzdolabından",
+    "poster": "neler çıkıyor.",
+    "body": "Elindekilerin fotoğrafını çek. İçinde saklanan yemekleri biz bulalım.",
+    "start": "Başla",
+    "have": "Zaten hesabın var mı?",
+    "signIn": "Giriş yap"
+  },
+  "auth": {
+    "lead": "Giriş yap,",
+    "poster": "mutfağa gir.",
+    "body": "Tariflerin ve satın alımın tüm cihazlarında güvende.",
+    "freeTitle": "İlk 3 tarama ücretsiz",
+    "freeBody": "Ödeme yapmadan önce kendi buzdolabında dene.",
+    "apple": "Apple ile devam et",
+    "google": "Google ile devam et",
+    "legal": "Devam ederek Koşullarımızı ve Gizlilik Politikamızı kabul etmiş olursun. Taradığın fotoğraflar, malzemelerin tanınması için yapay zekâ iş ortağımıza gönderilir."
+  },
+  "home": {
+    "lead": "Bugün mutfağında",
+    "poster": "neler var?",
+    "scanTitle": "Buzdolabını tara",
+    "scanBody": "Bir fotoğraf çek, neler yapabileceğini gör.",
+    "open": "Kamerayı aç",
+    "left_one": "{{count}} ücretsiz tarama kaldı",
+    "left_other": "{{count}} ücretsiz tarama kaldı",
+    "saved": "Kayıtlı tarifler",
+    "savedCount_one": "{{count}} favori",
+    "savedCount_other": "{{count}} favori",
+    "again": "Yeniden pişir",
+    "empty": "Kaydettiğin tarifler burada görünecek."
+  },
+  "tabs": {
+    "cook": "Pişir",
+    "saved": "Kaydedilenler",
+    "you": "Profil"
+  },
+  "scan": {
+    "title": "Buzdolabını tara",
+    "hint": "En iyi sonuç için üç veya daha fazla malzeme",
+    "photos": "Fotoğraflar",
+    "looking": "Buzdolabına göz atıyoruz…",
+    "allow": "Kameraya izin ver",
+    "allowBody": "CookCan, buzdolabının fotoğrafını çekmek için kameraya ihtiyaç duyar."
+  },
+  "pick": {
+    "step": "Adım 2/3",
+    "lead": "İşte",
+    "poster": "bulduklarımız.",
+    "body": "Yemekte kullanmak istediklerine dokun. Üç veya daha fazlası en iyi fikirleri getirir.",
+    "fresh": "Taze",
+    "fridge": "Buzdolabı",
+    "added": "Senin eklediklerin",
+    "add": "Gözümüzden kaçanı ekle",
+    "basics": "Tuz, karabiber, yağ ve su da var",
+    "selected_one": "{{count}} seçildi",
+    "selected_other": "{{count}} seçildi",
+    "more": "En iyi fikirler için üç veya daha fazlasını seç.",
+    "next": "Mutfak seç",
+    "rescan": "Yeniden tara"
+  },
+  "fix": {
+    "lead": "Bir şey mi",
+    "poster": "kaçırdık?",
+    "body": "Kamera yanılabilir. Kaçırdıklarını ekle, yanlış tanıdıklarını kaldırmak için üzerlerine dokun.",
+    "placeholder": "Bir malzeme yaz",
+    "yours": "Malzemelerin",
+    "done": "Bitti"
+  },
+  "mood": {
+    "step": "Adım 3/3",
+    "lead": "Canın bugün",
+    "poster": "ne çekiyor?",
+    "cuisine": "Mutfak",
+    "diet": "Beslenme",
+    "time": "Süre",
+    "go": "Neler yapabileceğimi göster",
+    "min": "{{n}} dk",
+    "any": "Fark etmez"
+  },
+  "cuisine": {
+    "surprise": "Şaşırt beni",
+    "mediterranean": "Akdeniz",
+    "french": "Fransız",
+    "italian": "İtalyan",
+    "mexican": "Meksika",
+    "indian": "Hint",
+    "japanese": "Japon",
+    "chinese": "Çin",
+    "thai": "Tayland",
+    "middleEastern": "Orta Doğu",
+    "korean": "Kore",
+    "greek": "Yunan"
+  },
+  "diet": {
+    "keto": "Keto",
+    "vegetarian": "Vejetaryen",
+    "vegan": "Vegan",
+    "glutenFree": "Glütensiz",
+    "dairyFree": "Sütsüz",
+    "highProtein": "Yüksek proteinli",
+    "lowCarb": "Düşük karbonhidratlı",
+    "halal": "Helal"
+  },
+  "results": {
+    "lead": "Bu akşam yapabileceğin",
+    "poster_one": "{{count}} yemek var.",
+    "poster_other": "{{count}} yemek var.",
+    "ready": "Hemen hazır",
+    "readyNote": "Her şey elinde",
+    "short": "Tek bir eksik var",
+    "shortNote": "Markete uğramaya değer",
+    "addItem": "{{item}} ekle",
+    "thinking": "Yemeklerin bulunuyor…"
+  },
+  "recipe": {
+    "total": "Toplam süre",
+    "servings": "Porsiyon",
+    "kcal": "kcal/porsiyon",
+    "per": "Porsiyon başına: {{macros}}",
+    "ingredients": "Malzemeler",
+    "method": "Hazırlanışı",
+    "start": "Pişirmeye başla",
+    "disclaimer": "Besin değerleri tahminidir. Alerjin varsa etiketleri kontrol et."
+  },
+  "unlock": {
+    "lead": "Bu, son ücretsiz taramandı.",
+    "poster": "Pişirmeye devam.",
+    "body": "Sınırsız tarama ve tarif için Pro’ya geç. Reklam yok.",
+    "b1": "Sınırsız tarama ve tarif",
+    "b2": "Her mutfak ve beslenme tarzı, kendi dilinde",
+    "b3": "Favorilerini kaydet, adım adım pişir",
+    "once": "Tek seferlik",
+    "onceNote": "Bir kez öde. Sonsuza dek pişir.",
+    "oncePer": "tek seferlik",
+    "best": "En avantajlı",
+    "monthly": "Aylık Pro",
+    "monthlyNote": "İstediğin zaman iptal et",
+    "monthlyPer": "aylık",
+    "cta": "{{price}} karşılığında kilidi aç",
+    "ctaMonthly": "Ayda {{price}} ile Pro’yu başlat",
+    "restore": "Satın alımları geri yükle",
+    "terms": "Koşullar",
+    "privacy": "Gizlilik",
+    "later": "Şimdi değil"
+  },
+  "you": {
+    "title": "Profil",
+    "plan": "Plan",
+    "free": "Ücretsiz",
+    "pro": "Pro",
+    "language": "Dil",
+    "languageNote": "iPhone Ayarları’ndan değiştir",
+    "signOut": "Çıkış yap",
+    "delete": "Hesabı sil"
+  },
+  "common": {
+    "back": "Geri",
+    "close": "Kapat",
+    "save": "Kaydet",
+    "share": "Paylaş"
+  }
+}

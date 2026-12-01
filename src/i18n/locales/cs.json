@@ -1,0 +1,172 @@
+{
+  "welcome": {
+    "lead": "Podívej, co všechno umí",
+    "poster": "tvoje lednice.",
+    "body": "Vyfoť, co máš doma. Najdeme jídla, která se v tom skrývají.",
+    "start": "Začít",
+    "have": "Už máš účet?",
+    "signIn": "Přihlásit se"
+  },
+  "auth": {
+    "lead": "Přihlas se",
+    "poster": "a jde se vařit.",
+    "body": "Tvoje recepty i nákup zůstanou v bezpečí na každém zařízení.",
+    "freeTitle": "První 3 skeny máš zdarma",
+    "freeBody": "Vyzkoušej to na vlastní lednici, než zaplatíš.",
+    "apple": "Pokračovat přes Apple",
+    "google": "Pokračovat přes Google",
+    "legal": "Pokračováním souhlasíš s našimi Podmínkami a Zásadami ochrany soukromí. Naskenované fotky posíláme našemu AI partnerovi, aby rozpoznal suroviny."
+  },
+  "home": {
+    "lead": "Co máš dnes",
+    "poster": "v kuchyni?",
+    "scanTitle": "Naskenuj lednici",
+    "scanBody": "Vyfoť ji a uvidíš, co si můžeš uvařit.",
+    "open": "Otevřít fotoaparát",
+    "left_one": "Zbývá {{count}} sken zdarma",
+    "left_few": "Zbývají {{count}} skeny zdarma",
+    "left_many": "Zbývá {{count}} skenu zdarma",
+    "left_other": "Zbývá {{count}} skenů zdarma",
+    "saved": "Uložené recepty",
+    "savedCount_one": "{{count}} oblíbený",
+    "savedCount_few": "{{count}} oblíbené",
+    "savedCount_many": "{{count}} oblíbeného",
+    "savedCount_other": "{{count}} oblíbených",
+    "again": "Uvařit znovu",
+    "empty": "Tady se objeví tvoje uložené recepty."
+  },
+  "tabs": {
+    "cook": "Vařit",
+    "saved": "Uložené",
+    "you": "Profil"
+  },
+  "scan": {
+    "title": "Naskenuj lednici",
+    "hint": "Nejlíp to funguje se třemi a více surovinami",
+    "photos": "Fotky",
+    "looking": "Díváme se ti do lednice…",
+    "allow": "Povolit fotoaparát",
+    "allowBody": "CookCan potřebuje fotoaparát, aby mohl vyfotit tvoji lednici."
+  },
+  "pick": {
+    "step": "Krok 2 ze 3",
+    "lead": "Tohle jsme",
+    "poster": "našli.",
+    "body": "Klepni na to, z čeho chceš vařit. Se třemi a více surovinami budou nápady nejlepší.",
+    "fresh": "Čerstvé",
+    "fridge": "Lednice",
+    "added": "Přidáno tebou",
+    "add": "Přidej, co nám uteklo",
+    "basics": "Mám taky sůl, pepř, olej a vodu",
+    "selected_one": "Vybráno: {{count}}",
+    "selected_few": "Vybráno: {{count}}",
+    "selected_many": "Vybráno: {{count}}",
+    "selected_other": "Vybráno: {{count}}",
+    "more": "Vyber aspoň tři, ať jsou nápady co nejlepší.",
+    "next": "Vybrat kuchyni",
+    "rescan": "Skenovat znovu"
+  },
+  "fix": {
+    "lead": "Něco nám",
+    "poster": "uteklo?",
+    "body": "Fotoaparát se může splést. Doplň, co přehlédl, a klepnutím odeber, co poznal špatně.",
+    "placeholder": "Napiš surovinu",
+    "yours": "Tvoje suroviny",
+    "done": "Hotovo"
+  },
+  "mood": {
+    "step": "Krok 3 ze 3",
+    "lead": "Na co máš",
+    "poster": "dnes chuť?",
+    "cuisine": "Kuchyně",
+    "diet": "Dieta",
+    "time": "Čas",
+    "go": "Ukaž, co si můžu uvařit",
+    "min": "{{n}} min",
+    "any": "Libovolně"
+  },
+  "cuisine": {
+    "surprise": "Překvap mě",
+    "mediterranean": "Středomořská",
+    "french": "Francouzská",
+    "italian": "Italská",
+    "mexican": "Mexická",
+    "indian": "Indická",
+    "japanese": "Japonská",
+    "chinese": "Čínská",
+    "thai": "Thajská",
+    "middleEastern": "Blízkovýchodní",
+    "korean": "Korejská",
+    "greek": "Řecká"
+  },
+  "diet": {
+    "keto": "Keto",
+    "vegetarian": "Vegetariánská",
+    "vegan": "Veganská",
+    "glutenFree": "Bez lepku",
+    "dairyFree": "Bez mléčných výrobků",
+    "highProtein": "Vysokoproteinová",
+    "lowCarb": "Nízkosacharidová",
+    "halal": "Halal"
+  },
+  "results": {
+    "lead": "Dnes večer můžeš uvařit",
+    "poster_one": "{{count}} jídlo.",
+    "poster_few": "{{count}} jídla.",
+    "poster_many": "{{count}} jídla.",
+    "poster_other": "{{count}} jídel.",
+    "ready": "Můžeš vařit hned",
+    "readyNote": "Máš všechno",
+    "short": "Chybí jedna věc",
+    "shortNote": "Stojí za rychlý nákup",
+    "addItem": "Přidat: {{item}}",
+    "thinking": "Hledáme jídla pro tebe…"
+  },
+  "recipe": {
+    "total": "Celkový čas",
+    "servings": "Porce",
+    "kcal": "kcal na porci",
+    "per": "Na porci: {{macros}}",
+    "ingredients": "Suroviny",
+    "method": "Postup",
+    "start": "Začít vařit",
+    "disclaimer": "Výživové hodnoty jsou orientační. Pokud máš alergii, zkontroluj etikety."
+  },
+  "unlock": {
+    "lead": "To byl tvůj poslední sken zdarma.",
+    "poster": "Vař dál.",
+    "body": "Pořiď si Pro: neomezené skeny a recepty. Bez reklam.",
+    "b1": "Neomezené skeny a recepty",
+    "b2": "Všechny kuchyně a diety, ve tvém jazyce",
+    "b3": "Ukládej oblíbené a vař krok za krokem",
+    "once": "Jednorázově",
+    "onceNote": "Zaplať jednou. Vař napořád.",
+    "oncePer": "jednorázově",
+    "best": "Nejvýhodnější",
+    "monthly": "Pro měsíčně",
+    "monthlyNote": "Zrušíš kdykoli",
+    "monthlyPer": "měsíčně",
+    "cta": "Odemknout za {{price}}",
+    "ctaMonthly": "Začít s Pro za {{price}} měsíčně",
+    "restore": "Obnovit nákupy",
+    "terms": "Podmínky",
+    "privacy": "Soukromí",
+    "later": "Teď ne"
+  },
+  "you": {
+    "title": "Profil",
+    "plan": "Tarif",
+    "free": "Zdarma",
+    "pro": "Pro",
+    "language": "Jazyk",
+    "languageNote": "Změníš ho v Nastavení iPhonu",
+    "signOut": "Odhlásit se",
+    "delete": "Smazat účet"
+  },
+  "common": {
+    "back": "Zpět",
+    "close": "Zavřít",
+    "save": "Uložit",
+    "share": "Sdílet"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "diet": {
+    "vegan": "Végane",
+    "lowCarb": "Faible en glucides"
+  },
+  "results": {
+    "shortNote": "Ça vaut un saut à l’épicerie"
+  },
+  "unlock": {
+    "body": "Passe à Pro pour des scans et des recettes en illimité. Sans publicité.",
+    "monthlyNote": "Annule en tout temps"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "welcome": {
+    "lead": "Descobre no que o teu frigorífico",
+    "poster": "se pode tornar.",
+    "body": "Tira uma foto ao que tens. Nós encontramos os pratos que lá se escondem.",
+    "have": "Já tens conta?",
+    "signIn": "Iniciar sessão"
+  },
+  "auth": {
+    "lead": "Inicia sessão e",
+    "poster": "começa a cozinhar.",
+    "body": "As tuas receitas e a tua compra ficam seguras em todos os teus dispositivos.",
+    "freeTitle": "Os teus 3 primeiros scans são grátis",
+    "freeBody": "Experimenta no teu próprio frigorífico antes de pagar.",
+    "legal": "Ao continuares, aceitas os nossos Termos e a Política de Privacidade. As fotos que tiras são enviadas ao nosso parceiro de IA para reconhecer os ingredientes."
+  },
+  "home": {
+    "lead": "O que há hoje",
+    "poster": "na tua cozinha?",
+    "scanTitle": "Fotografa o teu frigorífico",
+    "scanBody": "Tira uma foto e vê o que podes fazer.",
+    "open": "Abrir a câmara",
+    "saved": "Receitas guardadas",
+    "again": "Voltar a fazer",
+    "empty": "As tuas receitas guardadas vão aparecer aqui."
+  },
+  "tabs": {
+    "saved": "Guardadas"
+  },
+  "scan": {
+    "title": "Fotografa o teu frigorífico",
+    "looking": "A espreitar o teu frigorífico…",
+    "allow": "Permitir câmara",
+    "allowBody": "O CookCan precisa da câmara para fotografar o teu frigorífico."
+  },
+  "pick": {
+    "step": "Passo 2 de 3",
+    "lead": "Olha o que",
+    "poster": "encontrámos.",
+    "body": "Toca no que queres usar para cozinhar. Com três ou mais, as ideias são melhores.",
+    "fridge": "Frigorífico",
+    "added": "Adicionados por ti",
+    "add": "Adicionar algo que nos escapou",
+    "basics": "Também tenho sal, pimenta, óleo e água",
+    "more": "Escolhe três ou mais para teres as melhores ideias.",
+    "next": "Escolher a cozinha",
+    "rescan": "Novo scan"
+  },
+  "fix": {
+    "body": "A câmara pode enganar-se. Adiciona o que faltou e toca no que estiver errado para remover.",
+    "placeholder": "Escreve um ingrediente",
+    "yours": "Os teus ingredientes"
+  },
+  "mood": {
+    "step": "Passo 3 de 3",
+    "lead": "O que te",
+    "poster": "apetece hoje?",
+    "cuisine": "Cozinha",
+    "go": "Mostrar o que posso fazer"
+  },
+  "cuisine": {
+    "surprise": "Surpreende-me",
+    "middleEastern": "Médio Oriente"
+  },
+  "results": {
+    "lead": "Esta noite podes fazer",
+    "ready": "Prontos a fazer",
+    "readyNote": "Tens tudo",
+    "shortNote": "Vale um saltinho ao supermercado",
+    "addItem": "Adiciona {{item}}",
+    "thinking": "À procura dos teus pratos…"
+  },
+  "recipe": {
+    "servings": "Doses",
+    "kcal": "kcal por dose",
+    "per": "Por dose: {{macros}}",
+    "method": "Preparação",
+    "disclaimer": "A informação nutricional é uma estimativa. Se tens alguma alergia, confirma os rótulos."
+  },
+  "unlock": {
+    "lead": "Este foi o teu último scan grátis.",
+    "poster": "Não pares agora.",
+    "body": "Passa a Pro e tem scans e receitas ilimitados. Sem anúncios.",
+    "b2": "Todas as cozinhas e dietas, na tua língua",
+    "b3": "Guarda favoritas e cozinha passo a passo",
+    "onceNote": "Paga uma vez. Cozinha para sempre.",
+    "best": "Melhor oferta",
+    "monthlyNote": "Cancela quando quiseres"
+  },
+  "you": {
+    "languageNote": "Altera nas Definições do iPhone",
+    "signOut": "Terminar sessão",
+    "delete": "Eliminar conta"
+  },
+  "common": {
+    "save": "Guardar",
+    "share": "Partilhar"
+  }
+}

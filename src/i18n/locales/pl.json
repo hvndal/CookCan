@@ -1,0 +1,172 @@
+{
+  "welcome": {
+    "lead": "Zobacz, co potrafi",
+    "poster": "Twoja lodówka.",
+    "body": "Zrób zdjęcie tego, co masz. Znajdziemy dania, które się w tym kryją.",
+    "start": "Zaczynamy",
+    "have": "Masz już konto?",
+    "signIn": "Zaloguj się"
+  },
+  "auth": {
+    "lead": "Zaloguj się i",
+    "poster": "zacznij gotować.",
+    "body": "Twoje przepisy i zakup są bezpieczne na każdym urządzeniu.",
+    "freeTitle": "Pierwsze 3 skany masz za darmo",
+    "freeBody": "Wypróbuj na własnej lodówce, zanim zapłacisz.",
+    "apple": "Kontynuuj z Apple",
+    "google": "Kontynuuj z Google",
+    "legal": "Kontynuując, akceptujesz Regulamin i Politykę prywatności. Skanowane zdjęcia wysyłamy do naszego partnera AI, który rozpoznaje składniki."
+  },
+  "home": {
+    "lead": "Co masz dziś",
+    "poster": "w kuchni?",
+    "scanTitle": "Zeskanuj lodówkę",
+    "scanBody": "Zrób zdjęcie i zobacz, co możesz ugotować.",
+    "open": "Otwórz aparat",
+    "left_one": "Został {{count}} darmowy skan",
+    "left_few": "Zostały {{count}} darmowe skany",
+    "left_many": "Zostało {{count}} darmowych skanów",
+    "left_other": "Zostało {{count}} darmowego skanu",
+    "saved": "Zapisane przepisy",
+    "savedCount_one": "{{count}} ulubiony",
+    "savedCount_few": "{{count}} ulubione",
+    "savedCount_many": "{{count}} ulubionych",
+    "savedCount_other": "{{count}} ulubionego",
+    "again": "Ugotuj ponownie",
+    "empty": "Tu pojawią się Twoje zapisane przepisy."
+  },
+  "tabs": {
+    "cook": "Gotuj",
+    "saved": "Zapisane",
+    "you": "Profil"
+  },
+  "scan": {
+    "title": "Zeskanuj lodówkę",
+    "hint": "Najlepiej, gdy widać co najmniej trzy składniki",
+    "photos": "Zdjęcia",
+    "looking": "Zaglądamy do Twojej lodówki…",
+    "allow": "Włącz dostęp do aparatu",
+    "allowBody": "CookCan potrzebuje aparatu, żeby sfotografować Twoją lodówkę."
+  },
+  "pick": {
+    "step": "Krok 2 z 3",
+    "lead": "Oto, co",
+    "poster": "znaleźliśmy.",
+    "body": "Stuknij to, z czego chcesz gotować. Przy trzech składnikach lub więcej pomysły są najlepsze.",
+    "fresh": "Świeże",
+    "fridge": "Lodówka",
+    "added": "Dodane przez Ciebie",
+    "add": "Dodaj coś, co pominęliśmy",
+    "basics": "Mam też sól, pieprz, olej i wodę",
+    "selected_one": "Wybrano: {{count}}",
+    "selected_few": "Wybrano: {{count}}",
+    "selected_many": "Wybrano: {{count}}",
+    "selected_other": "Wybrano: {{count}}",
+    "more": "Wybierz co najmniej trzy, a pomysły będą najlepsze.",
+    "next": "Wybierz kuchnię",
+    "rescan": "Skanuj ponownie"
+  },
+  "fix": {
+    "lead": "Coś nam",
+    "poster": "umknęło?",
+    "body": "Aparat czasem się myli. Dodaj to, co pominął, i stuknij to, co rozpoznał źle, żeby to usunąć.",
+    "placeholder": "Wpisz składnik",
+    "yours": "Twoje składniki",
+    "done": "Gotowe"
+  },
+  "mood": {
+    "step": "Krok 3 z 3",
+    "lead": "Na co masz",
+    "poster": "dziś ochotę?",
+    "cuisine": "Kuchnia",
+    "diet": "Dieta",
+    "time": "Czas",
+    "go": "Pokaż, co mogę ugotować",
+    "min": "{{n}} min",
+    "any": "Dowolnie"
+  },
+  "cuisine": {
+    "surprise": "Zaskocz mnie",
+    "mediterranean": "Śródziemnomorska",
+    "french": "Francuska",
+    "italian": "Włoska",
+    "mexican": "Meksykańska",
+    "indian": "Indyjska",
+    "japanese": "Japońska",
+    "chinese": "Chińska",
+    "thai": "Tajska",
+    "middleEastern": "Bliskowschodnia",
+    "korean": "Koreańska",
+    "greek": "Grecka"
+  },
+  "diet": {
+    "keto": "Keto",
+    "vegetarian": "Wegetariańska",
+    "vegan": "Wegańska",
+    "glutenFree": "Bez glutenu",
+    "dairyFree": "Bez nabiału",
+    "highProtein": "Wysokobiałkowa",
+    "lowCarb": "Niskowęglowodanowa",
+    "halal": "Halal"
+  },
+  "results": {
+    "lead": "Dziś wieczorem ugotujesz",
+    "poster_one": "{{count}} danie.",
+    "poster_few": "{{count}} dania.",
+    "poster_many": "{{count}} dań.",
+    "poster_other": "{{count}} dania.",
+    "ready": "Ugotujesz od razu",
+    "readyNote": "Masz wszystko",
+    "short": "Brakuje jednej rzeczy",
+    "shortNote": "Warto wyskoczyć do sklepu",
+    "addItem": "Dodaj: {{item}}",
+    "thinking": "Szukamy dań dla Ciebie…"
+  },
+  "recipe": {
+    "total": "Łączny czas",
+    "servings": "Porcje",
+    "kcal": "kcal na porcję",
+    "per": "Na porcję: {{macros}}",
+    "ingredients": "Składniki",
+    "method": "Przygotowanie",
+    "start": "Zacznij gotować",
+    "disclaimer": "Wartości odżywcze są szacunkowe. Jeśli masz alergię, sprawdź etykiety."
+  },
+  "unlock": {
+    "lead": "To był Twój ostatni darmowy skan.",
+    "poster": "Gotuj dalej.",
+    "body": "Przejdź na Pro: skany i przepisy bez limitu. Bez reklam.",
+    "b1": "Skany i przepisy bez limitu",
+    "b2": "Każda kuchnia i dieta, w Twoim języku",
+    "b3": "Zapisuj ulubione i gotuj krok po kroku",
+    "once": "Jednorazowo",
+    "onceNote": "Płacisz raz. Gotujesz zawsze.",
+    "oncePer": "jednorazowo",
+    "best": "Najkorzystniej",
+    "monthly": "Pro miesięcznie",
+    "monthlyNote": "Zrezygnujesz, kiedy chcesz",
+    "monthlyPer": "miesięcznie",
+    "cta": "Odblokuj za {{price}}",
+    "ctaMonthly": "Zacznij Pro za {{price}} miesięcznie",
+    "restore": "Przywróć zakupy",
+    "terms": "Regulamin",
+    "privacy": "Prywatność",
+    "later": "Nie teraz"
+  },
+  "you": {
+    "title": "Profil",
+    "plan": "Plan",
+    "free": "Darmowy",
+    "pro": "Pro",
+    "language": "Język",
+    "languageNote": "Zmienisz go w Ustawieniach iPhone’a",
+    "signOut": "Wyloguj się",
+    "delete": "Usuń konto"
+  },
+  "common": {
+    "back": "Wstecz",
+    "close": "Zamknij",
+    "save": "Zapisz",
+    "share": "Udostępnij"
+  }
+}
