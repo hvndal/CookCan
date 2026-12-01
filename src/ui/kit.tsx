@@ -12,7 +12,7 @@ import { c, f, r, s } from './theme';
 /** Anton only covers Latin scripts; other scripts use the heaviest system face instead of a mismatched fallback. */
 const posterFont = () => !/^(ru|uk|el|ar|he|ja|ko|zh)/.test(i18n.language ?? 'en');
 
-const width = Math.min(Dimensions.get('window').width, 430);
+const width = Math.min(Dimensions.get('window').width, 560);
 
 const tap = () => { if (Platform.OS === 'ios') Haptics.selectionAsync(); };
 
@@ -36,7 +36,12 @@ export function Headline({ lead, poster, color = c.tomato, size = 46, center }: 
   );
 }
 export function Screen({ children, bg = c.cream, pad = true, style }: { children: ReactNode; bg?: string; pad?: boolean; style?: ViewStyle }) {
-  return <SafeAreaView style={[{ flex: 1, backgroundColor: bg }, pad && { paddingHorizontal: s.xxl }, style]}>{children}</SafeAreaView>;
+  // Content stops growing at 560 pt so wide screens (a folding iPhone opened flat) keep a readable column.
+  return (
+    <SafeAreaView style={[{ flex: 1, backgroundColor: bg }, style]}>
+      <View style={[{ flex: 1, width: '100%', maxWidth: 560, alignSelf: 'center' }, pad && { paddingHorizontal: s.xxl }]}>{children}</View>
+    </SafeAreaView>
+  );
 }
 type BtnKind = 'primary' | 'light' | 'outline' | 'dark';
 export function Button({ label, onPress, kind = 'primary', left, right, disabled }: { label: string; onPress?: () => void; kind?: BtnKind; left?: ReactNode; right?: ReactNode; disabled?: boolean }) {

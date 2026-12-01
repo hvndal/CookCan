@@ -1,6 +1,8 @@
+import { useAudioPlayer } from 'expo-audio';
 import { Image } from 'expo-image';
 import { router } from 'expo-router';
 import { ArrowRight } from 'lucide-react-native';
+import { useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { I18nManager, Pressable, View } from 'react-native';
 import Animated, { Easing, FadeIn, FadeInDown, ZoomIn } from 'react-native-reanimated';
@@ -13,6 +15,12 @@ const ease = Easing.out(Easing.cubic);
 /** Cream page; the logo sits on its own pink card and is revealed, then the words rise in. */
 export default function Welcome() {
   const { t } = useTranslation();
+  // A soft chime as the logo appears. It follows the phone's silent switch, and browsers may block it; both are fine.
+  const chime = useAudioPlayer(require('@/assets/sounds/chime.mp3'));
+  useEffect(() => {
+    const id = setTimeout(() => { try { chime.volume = 0.6; chime.play(); } catch {} }, 350);
+    return () => clearTimeout(id);
+  }, [chime]);
   const rise = (i: number) => FadeInDown.delay(700 + i * motion.stagger).duration(motion.base).easing(ease);
   return (
     <Screen>
