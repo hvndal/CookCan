@@ -1,16 +1,25 @@
-import { Tabs } from 'expo-router';
-import { Bookmark, ChefHat, User } from 'lucide-react-native';
+import { NativeTabs } from 'expo-router/unstable-native-tabs';
 import { useTranslation } from 'react-i18next';
 
 import { c } from '@/ui/theme';
 
+/** System tab bar: Liquid Glass on iOS 26 and later, the standard blurred bar before. */
 export default function TabsLayout() {
   const { t } = useTranslation();
   return (
-    <Tabs screenOptions={{ headerShown: false, tabBarActiveTintColor: c.raspberry, tabBarInactiveTintColor: c.muted, sceneStyle: { backgroundColor: c.cream } }}>
-      <Tabs.Screen name="index" options={{ title: t('tabs.cook'), tabBarIcon: ({ color }) => <ChefHat size={22} color={color} strokeWidth={1.75} /> }} />
-      <Tabs.Screen name="saved" options={{ title: t('tabs.saved'), tabBarIcon: ({ color }) => <Bookmark size={22} color={color} strokeWidth={1.75} /> }} />
-      <Tabs.Screen name="you" options={{ title: t('tabs.you'), tabBarIcon: ({ color }) => <User size={22} color={color} strokeWidth={1.75} /> }} />
-    </Tabs>
+    <NativeTabs tintColor={c.raspberry} minimizeBehavior="onScrollDown">
+      <NativeTabs.Trigger name="index">
+        <NativeTabs.Trigger.Label>{t('tabs.cook')}</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon sf="fork.knife" />
+      </NativeTabs.Trigger>
+      <NativeTabs.Trigger name="saved">
+        <NativeTabs.Trigger.Label>{t('tabs.saved')}</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon sf="heart" />
+      </NativeTabs.Trigger>
+      <NativeTabs.Trigger name="you">
+        <NativeTabs.Trigger.Label>{t('tabs.you')}</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon sf="person" />
+      </NativeTabs.Trigger>
+    </NativeTabs>
   );
 }

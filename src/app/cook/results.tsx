@@ -27,16 +27,16 @@ export default function Results() {
     // Runs once per visit (and per retry): the inputs are fixed by the time this screen opens.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [attempt]);
-  const card = (x: Recipe, i: number) => (
+  const card = (x: Recipe, i: number, hero = false) => (
     <Animated.View key={x.id} entering={FadeInDown.delay(i * motion.stagger).duration(motion.base)}>
-      <RecipeCard title={x.title} minutes={x.minutes} kcal={x.kcal} image={TEXTURES[x.texture]} ready={!x.missing} saved={saved.includes(x.id)}
+      <RecipeCard title={x.title} minutes={x.minutes} kcal={x.kcal} image={TEXTURES[x.texture]} ready={!x.missing} hero={hero} saved={saved.includes(x.id)}
         note={x.missing ? t('results.addItem', { item: x.missing }) : t('results.readyNote')} onSave={() => toggleSaved(x.id)} onPress={() => router.push(`/cook/recipe/${x.id}`)} />
     </Animated.View>
   );
   const ready = recipes.filter((x) => !x.missing), short = recipes.filter((x) => x.missing);
   return (
     <Screen pad={false}>
-      <ScrollView contentContainerStyle={{ padding: s.xxl, paddingTop: s.sm, gap: s.xl }}>
+      <ScrollView contentContainerStyle={{ padding: s.xxl, paddingTop: s.sm, gap: s.xxl }}>
         <Nav back={t('common.back')} right={<IconBtn label={t('mood.cuisine')} onPress={() => router.back()}><SlidersHorizontal size={22} color={c.ink} /></IconBtn>} />
         {loading ? (
           <View style={{ gap: s.lg }}>
@@ -58,7 +58,7 @@ export default function Results() {
                 <Tag label={time === 'any' ? t('mood.any') : t('mood.min', { n: time })} />
               </Row>
             </View>
-            {ready.length ? <View style={{ gap: s.md }}><Row><Txt v="eyebrow">{t('results.ready')}</Txt><Txt v="caption" color={c.muted}>{t('results.readyNote')}</Txt></Row>{ready.map(card)}</View> : null}
+            {ready.length ? <View style={{ gap: s.md }}><Row><Txt v="eyebrow">{t('results.ready')}</Txt><Txt v="caption" color={c.muted}>{t('results.readyNote')}</Txt></Row>{ready.map((x, i) => card(x, i, i === 0))}</View> : null}
             {short.length ? <View style={{ gap: s.md }}><Row><Txt v="eyebrow">{t('results.short')}</Txt><Txt v="caption" color={c.muted}>{t('results.shortNote')}</Txt></Row>{short.map((x, i) => card(x, i + ready.length))}</View> : null}
           </>
         )}

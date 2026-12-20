@@ -1,13 +1,15 @@
 import * as Haptics from 'expo-haptics';
 import { Image } from 'expo-image';
+import { LinearGradient } from 'expo-linear-gradient';
 import { Check, Clock, Flame, Heart, Plus } from 'lucide-react-native';
 import type { ReactNode } from 'react';
 import { Dimensions, Platform, Pressable, StyleSheet, Text, type TextProps, View, type ViewStyle } from 'react-native';
+import Animated, { useAnimatedStyle, useSharedValue, withSpring } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import i18n from '@/i18n';
 
-import { c, f, r, s } from './theme';
+import { c, f, motion, r, s, shadow } from './theme';
 
 /** Source Serif 4 covers Latin, Cyrillic, Greek and Vietnamese. Other scripts use the system face. */
 const serifOk = () => !/^(ar|he|ja|ko|zh|th)/.test(i18n.language ?? 'en');
@@ -50,7 +52,7 @@ export function Button({ label, onPress, kind = 'primary', left, right, disabled
   const fg = { primary: c.white, light: c.raspberry, outline: c.ink, dark: c.white }[kind];
   return (
     <Pressable accessibilityRole="button" disabled={disabled} onPress={() => { tap(); onPress?.(); }}
-      style={({ pressed }) => [st.btn, { backgroundColor: bg, opacity: disabled ? 0.5 : pressed ? 0.85 : 1 }, kind === 'outline' && st.stroke]}>
+      style={({ pressed }) => [st.btn, { backgroundColor: bg, opacity: disabled ? 0.5 : 1, transform: [{ scale: pressed ? 0.98 : 1 }] }, kind === 'primary' && shadow.lift, kind === 'outline' && st.stroke]}>
       {left}
       <Txt v="label" color={fg}>{label}</Txt>
       {right}
@@ -78,7 +80,7 @@ export function IngredientChip({ label, selected, onPress }: { label: string; se
 export function IconBtn({ children, onPress, label, glass }: { children: ReactNode; onPress?: () => void; label: string; glass?: boolean }) {
   return (
     <Pressable accessibilityRole="button" accessibilityLabel={label} hitSlop={6} onPress={() => { tap(); onPress?.(); }}
-      style={[st.iconBtn, glass ? { backgroundColor: 'rgba(255,255,255,0.22)' } : st.stroke]}>
+      style={[st.iconBtn, glass ? { backgroundColor: 'rgba(43,16,22,0.38)' } : st.stroke]}>
       {children}
     </Pressable>
   );
@@ -93,25 +95,48 @@ export function Tag({ label, tone = 'blush' }: { label: string; tone?: 'blush' |
 export function Row({ children, gap = s.sm, wrap, between, style }: { children: ReactNode; gap?: number; wrap?: boolean; between?: boolean; style?: ViewStyle }) {
   return <View style={[{ flexDirection: 'row', alignItems: 'center', gap }, wrap && { flexWrap: 'wrap' }, between && { justifyContent: 'space-between' }, style]}>{children}</View>;
 }
-export function RecipeCard({ title, minutes, kcal, image, note, ready, saved, onPress, onSave }: { title: string; minutes: number; kcal: number; image: number; note: string; ready: boolean; saved?: boolean; onPress?: () => void; onSave?: () => void }) {
+type CardProps = { title: string; minutes: number; kcal: number; image: number; note: string; ready: boolean; saved?: boolean; onPress?: () => void; onSave?: () => void; hero?: boolean };
+/** Photo-led recipe card. The first result is a tall hero; the rest are 4:3. Presses spring in, hearts sit in glass on the photo. */
+export function RecipeCard({ title, minutes, kcal, image, note, ready, saved, onPress, onSave, hero }: CardProps) {
+  const sc = useSharedValue(1);
+  const a = useAnimatedStyle(() => ({ transform: [{ scale: sc.value }] }));
   return (
-    <Pressable accessibilityRole="button" onPress={onPress} style={[st.card, st.stroke]}>
-      <Image source={image} style={st.tile} contentFit="cover" />
-      <View style={{ flex: 1, gap: s.sm }}>
-        <Txt v="title">{title}</Txt>
-        <Row gap={s.md}>
-          <Row gap={4}><Clock size={14} color={c.muted} /><Txt v="caption" color={c.muted}>{minutes} min</Txt></Row>
-          <Row gap={4}><Flame size={14} color={c.muted} /><Txt v="caption" color={c.muted}>{kcal} kcal</Txt></Row>
-        </Row>
-        <View style={[st.tag, { alignSelf: 'flex-start', flexDirection: 'row', gap: 4, backgroundColor: ready ? c.herbTint : c.blush }]}>
-          {ready ? <Check size={14} color={c.herbDeep} /> : <Plus size={14} color={c.raspberry} />}
-          <Txt v="labelS" color={ready ? c.herbDeep : c.raspberry}>{note}</Txt>
+    <Animated.View style={[a, shadow.card, { borderRadius: 28, backgroundColor: c.surface }]}>
+      <Pressable accessibilityRole="button" onPress={onPress} onPressIn={() => { sc.set(withSpring(0.975, motion.spring)); }} onPressOut={() => { sc.set(withSpring(1, motion.spring)); }} style={{ borderRadius: 28, overflow: 'hidden' }}>
+        <View style={{ aspectRatio: hero ? 0.95 : 1.45 }}>
+          <Image source={image} style={StyleSheet.absoluteFill} contentFit="cover" transition={250} />
+          <LinearGradient colors={['rgba(43,30,32,0)', hero ? 'rgba(43,16,22,0.78)' : 'rgba(43,16,22,0)']} locations={[0.45, 1]} style={StyleSheet.absoluteFill} />
+          <Pressable accessibilityRole="button" accessibilityLabel="Save" hitSlop={10} onPress={() => { tap(); onSave?.(); }}
+            style={{ position: 'absolute', top: 14, end: 14, width: 44, height: 44, borderRadius: 22, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(255,251,245,0.88)' }}>
+            <Heart size={21} color={saved ? c.raspberry : c.ink} fill={saved ? c.raspberry : 'none'} strokeWidth={1.75} />
+          </Pressable>
+          {hero ? (
+            <View style={{ position: 'absolute', start: 20, end: 20, bottom: 20, gap: s.sm }}>
+              <Txt v="titleL" color={c.cream}>{title}</Txt>
+              <Row gap={s.md}>
+                <Row gap={5}><Clock size={15} color={c.cream} /><Txt v="caption" color={c.cream}>{minutes} min</Txt></Row>
+                <Row gap={5}><Flame size={15} color={c.cream} /><Txt v="caption" color={c.cream}>{kcal} kcal</Txt></Row>
+              </Row>
+            </View>
+          ) : null}
         </View>
-      </View>
-      <Pressable accessibilityRole="button" accessibilityLabel="Save" hitSlop={12} onPress={() => { tap(); onSave?.(); }}>
-        <Heart size={22} color={saved ? c.raspberry : c.muted} fill={saved ? c.raspberry : 'none'} strokeWidth={1.75} />
+        {!hero ? (
+          <View style={{ padding: s.lg, gap: s.sm }}>
+            <Txt v="title">{title}</Txt>
+            <Row gap={s.md}>
+              <Row gap={5}><Clock size={14} color={c.muted} /><Txt v="caption" color={c.muted}>{minutes} min</Txt></Row>
+              <Row gap={5}><Flame size={14} color={c.muted} /><Txt v="caption" color={c.muted}>{kcal} kcal</Txt></Row>
+            </Row>
+          </View>
+        ) : null}
+        <View style={{ paddingHorizontal: s.lg, paddingBottom: s.lg, paddingTop: hero ? s.lg : 0 }}>
+          <View style={[st.tag, { alignSelf: 'flex-start', flexDirection: 'row', alignItems: 'center', gap: 5, backgroundColor: ready ? c.herbTint : c.blush }]}>
+            {ready ? <Check size={14} color={c.herbDeep} /> : <Plus size={14} color={c.raspberry} />}
+            <Txt v="labelS" color={ready ? c.herbDeep : c.raspberry}>{note}</Txt>
+          </View>
+        </View>
       </Pressable>
-    </Pressable>
+    </Animated.View>
   );
 }
 
@@ -129,7 +154,7 @@ const t = StyleSheet.create({
   lead: { fontFamily: f.serifItalic, fontSize: 17, lineHeight: 24 },
 });
 const st = StyleSheet.create({
-  stroke: { borderWidth: 1, borderColor: c.line, backgroundColor: c.surface },
+  stroke: { borderWidth: StyleSheet.hairlineWidth, borderColor: c.line, backgroundColor: c.surface },
   btn: { height: 56, borderRadius: r.pill, paddingHorizontal: s.xxl, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: s.sm },
   chip: { minHeight: 44, borderRadius: r.pill, paddingHorizontal: s.lg, justifyContent: 'center' },
   ing: { minHeight: 44, borderRadius: r.pill, borderWidth: 1, paddingStart: s.md, paddingEnd: s.lg, flexDirection: 'row', alignItems: 'center', gap: s.sm },
