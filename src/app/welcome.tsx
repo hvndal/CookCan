@@ -11,7 +11,7 @@ import { I18nManager, Pressable, StyleSheet, View } from 'react-native';
 import Animated, { Easing, FadeIn, FadeInDown, useReducedMotion, ZoomIn } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-import { Button, Headline, Txt } from '@/ui/kit';
+import { GlassButton, Headline, Txt } from '@/ui/kit';
 import { c, motion, s } from '@/ui/theme';
 
 const ease = Easing.out(Easing.cubic);
@@ -53,7 +53,7 @@ export default function Welcome() {
             <Animated.View entering={rise(0)}><Headline lead={t('welcome.lead')} poster={t('welcome.poster')} color={c.cream} leadColor={CREAM_SOFT} size={44} /></Animated.View>
             <Animated.View entering={rise(1)}><Txt color={CREAM_SOFT}>{t('welcome.body')}</Txt></Animated.View>
             <Animated.View entering={rise(2)} style={{ gap: s.md }}>
-              <Button label={t('welcome.start')} onPress={() => router.push('/sign-in')} right={<ArrowRight size={20} color={c.white} style={{ transform: [{ scaleX: I18nManager.isRTL ? -1 : 1 }] }} />} />
+              <GlassButton label={t('welcome.start')} onPress={() => router.push('/sign-in')} right={<ArrowRight size={20} color={c.white} style={{ transform: [{ scaleX: I18nManager.isRTL ? -1 : 1 }] }} />} />
               <Pressable accessibilityRole="link" onPress={() => router.push('/sign-in')} style={{ minHeight: 44, justifyContent: 'center' }}>
                 <Txt v="bodyM" center color={CREAM_SOFT}>{t('welcome.have')} <Txt v="bodyM" color={c.cream} style={{ fontWeight: '700', textDecorationLine: 'underline' }}>{t('welcome.signIn')}</Txt></Txt>
               </Pressable>

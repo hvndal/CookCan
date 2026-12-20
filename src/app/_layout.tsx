@@ -20,7 +20,7 @@ function Routes() {
     <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: c.cream } }}>
       <Stack.Protected guard={!signedIn}>
         <Stack.Screen name="welcome" />
-        <Stack.Screen name="sign-in" />
+        <Stack.Screen name="sign-in" options={{ presentation: 'formSheet', sheetAllowedDetents: [0.58, 0.94], sheetGrabberVisible: true, sheetCornerRadius: 32, contentStyle: { backgroundColor: c.cream } }} />
       </Stack.Protected>
       <Stack.Protected guard={signedIn}>
         <Stack.Screen name="(tabs)" />

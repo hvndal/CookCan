@@ -3,9 +3,9 @@ import { Sparkles } from 'lucide-react-native';
 import { useTranslation } from 'react-i18next';
 import { ScrollView, View } from 'react-native';
 
-import { CUISINES, DIETS, TIMES } from '@/lib/data';
+import { CUISINE_PHOTOS, CUISINES, DIETS, TIMES } from '@/lib/data';
 import { useStore } from '@/lib/store';
-import { Button, Chip, Headline, Row, Screen, Txt } from '@/ui/kit';
+import { Button, Chip, CuisineCard, Headline, Row, Screen, Segmented, Txt } from '@/ui/kit';
 import { Nav } from '@/ui/nav';
 import { c, s } from '@/ui/theme';
 
@@ -20,7 +20,9 @@ export default function Mood() {
         <Headline lead={t('mood.lead')} poster={t('mood.poster')} />
         <View style={{ gap: s.md }}>
           <Txt v="eyebrow" color={c.muted}>{t('mood.cuisine')}</Txt>
-          <Row wrap>{CUISINES.map((k) => <Chip key={k} label={t(`cuisine.${k}`)} selected={cuisine === k} onPress={() => set({ cuisine: k })} />)}</Row>
+          <ScrollView horizontal showsHorizontalScrollIndicator={false} snapToInterval={160} decelerationRate="fast" style={{ marginHorizontal: -s.xxl }} contentContainerStyle={{ paddingHorizontal: s.xxl, paddingVertical: s.sm, gap: 12 }}>
+            {CUISINES.map((k) => <CuisineCard key={k} label={t(`cuisine.${k}`)} image={CUISINE_PHOTOS[k]} selected={cuisine === k} onPress={() => set({ cuisine: k })} />)}
+          </ScrollView>
         </View>
         <View style={{ gap: s.md }}>
           <Txt v="eyebrow" color={c.muted}>{t('mood.diet')}</Txt>
@@ -28,7 +30,7 @@ export default function Mood() {
         </View>
         <View style={{ gap: s.md }}>
           <Txt v="eyebrow" color={c.muted}>{t('mood.time')}</Txt>
-          <Row wrap>{TIMES.map((k) => <Chip key={k} label={k === 'any' ? t('mood.any') : t('mood.min', { n: k })} selected={time === k} onPress={() => set({ time: k })} />)}</Row>
+          <Segmented value={time} onChange={(k) => set({ time: k })} options={TIMES.map((k) => ({ key: k, label: k === 'any' ? t('mood.any') : t('mood.min', { n: k }) }))} />
         </View>
       </ScrollView>
       <View style={{ padding: s.xxl, paddingTop: s.md }}>

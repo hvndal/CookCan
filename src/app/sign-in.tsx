@@ -1,14 +1,14 @@
 import * as AppleAuthentication from 'expo-apple-authentication';
-import { Image } from 'expo-image';
 import { Mail, Sparkles } from 'lucide-react-native';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Alert, KeyboardAvoidingView, Platform, TextInput, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Path } from 'react-native-svg';
 
 import { useStore } from '@/lib/store';
 import { supabase } from '@/lib/supabase';
-import { Button, Headline, Screen, Txt } from '@/ui/kit';
+import { Button, Headline, Txt } from '@/ui/kit';
 import { c, r, s } from '@/ui/theme';
 
 const Apple = () => (
@@ -18,6 +18,7 @@ const Apple = () => (
 export default function SignIn() {
   const { t } = useTranslation();
   const { set } = useStore();
+  const inset = useSafeAreaInsets();
   const [step, setStep] = useState<'choose' | 'email' | 'code'>('choose');
   const [email, setEmail] = useState('');
   const [code, setCode] = useState('');
@@ -46,12 +47,11 @@ export default function SignIn() {
   const verify = () => { if (code.length >= 6) run(() => supabase!.auth.verifyOtp({ email, token: code.trim(), type: 'email' })); };
   const field = { minHeight: 52, borderRadius: r.md, borderWidth: 1, borderColor: c.line, backgroundColor: c.surface, paddingHorizontal: s.lg, fontSize: 17, color: c.ink } as const;
   return (
-    <Screen>
-      <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1 }}>
-        <View style={{ flex: 1, gap: s.xxxl, paddingTop: s.lg }}>
-          <Image source={require('@/assets/brand/wordmark-raspberry.png')} style={{ width: 186, height: 34 }} contentFit="contain" accessibilityLabel="CookCan" />
+    <View style={{ flex: 1, backgroundColor: c.cream }}>
+      <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1, width: '100%', maxWidth: 560, alignSelf: 'center', paddingHorizontal: s.xxl, paddingTop: s.xxl, paddingBottom: Math.max(inset.bottom, s.lg) }}>
+        <View style={{ flex: 1, gap: s.xl }}>
           <View style={{ gap: s.md }}>
-            <Headline lead={t('auth.lead')} poster={t('auth.poster')} />
+            <Headline lead={t('auth.lead')} poster={t('auth.poster')} size={30} />
             <Txt color={c.muted}>{step === 'code' ? t('auth.sent', { email }) : t('auth.body')}</Txt>
           </View>
           {step === 'choose' ? (
@@ -67,7 +67,10 @@ export default function SignIn() {
         <View style={{ gap: s.md, paddingBottom: s.md }}>
           {step === 'choose' ? (
             <>
-              <Button kind="dark" label={t('auth.apple')} left={<Apple />} onPress={apple} disabled={busy} />
+              {Platform.OS === 'ios' ? (
+                <AppleAuthentication.AppleAuthenticationButton buttonType={AppleAuthentication.AppleAuthenticationButtonType.CONTINUE} buttonStyle={AppleAuthentication.AppleAuthenticationButtonStyle.BLACK}
+                  cornerRadius={28} style={{ height: 56, width: '100%' }} onPress={apple} />
+              ) : <Button kind="dark" label={t('auth.apple')} left={<Apple />} onPress={apple} disabled={busy} />}
               <Button kind="outline" label={t('auth.email')} left={<Mail size={20} color={c.ink} />} onPress={() => setStep('email')} disabled={busy} />
             </>
           ) : step === 'email' ? (
@@ -88,6 +91,6 @@ export default function SignIn() {
           <Txt v="caption" center color={c.muted}>{t('auth.legal')}</Txt>
         </View>
       </KeyboardAvoidingView>
-    </Screen>
+    </View>
   );
 }

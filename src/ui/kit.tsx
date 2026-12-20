@@ -1,4 +1,5 @@
 import * as Haptics from 'expo-haptics';
+import { GlassView, isLiquidGlassAvailable } from 'expo-glass-effect';
 import { Image } from 'expo-image';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Check, Clock, Flame, Heart, Plus } from 'lucide-react-native';
@@ -59,12 +60,57 @@ export function Button({ label, onPress, kind = 'primary', left, right, disabled
     </Pressable>
   );
 }
+/** Primary action in Liquid Glass (iOS 26+), tinted raspberry; older iOS and web get the solid button. */
+export function GlassButton({ label, onPress, right }: { label: string; onPress?: () => void; right?: ReactNode }) {
+  if (Platform.OS !== 'ios' || !isLiquidGlassAvailable()) return <Button label={label} onPress={onPress} right={right} />;
+  return (
+    <Pressable accessibilityRole="button" onPress={() => { tap(); onPress?.(); }}>
+      <GlassView glassEffectStyle="regular" tintColor="rgba(168,50,79,0.88)" isInteractive style={{ height: 58, borderRadius: r.pill, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: s.sm }}>
+        <Txt v="label" color={c.white}>{label}</Txt>
+        {right}
+      </GlassView>
+    </Pressable>
+  );
+}
 export function Chip({ label, selected, onPress }: { label: string; selected?: boolean; onPress?: () => void }) {
   return (
     <Pressable accessibilityRole="button" accessibilityState={{ selected }} onPress={() => { tap(); onPress?.(); }}
       style={[st.chip, selected ? { backgroundColor: c.raspberry } : st.stroke]}>
       <Txt v="labelM" color={selected ? c.white : c.ink}>{label}</Txt>
     </Pressable>
+  );
+}
+/** Photo card for the cuisine carousel: selected gets a raspberry ring and a check. */
+export function CuisineCard({ label, image, selected, onPress }: { label: string; image: number; selected?: boolean; onPress?: () => void }) {
+  const sc = useSharedValue(1);
+  const a = useAnimatedStyle(() => ({ transform: [{ scale: sc.value }] }));
+  return (
+    <Animated.View style={a}>
+      <Pressable accessibilityRole="button" accessibilityState={{ selected }} onPress={() => { tap(); onPress?.(); }}
+        onPressIn={() => { sc.set(withSpring(0.96, motion.spring)); }} onPressOut={() => { sc.set(withSpring(1, motion.spring)); }}
+        style={[{ width: 148, height: 196, borderRadius: 26, overflow: 'hidden', borderWidth: 3, borderColor: selected ? c.raspberry : 'transparent' }, selected ? shadow.lift : shadow.card]}>
+        <Image source={image} style={StyleSheet.absoluteFill} contentFit="cover" transition={200} />
+        <LinearGradient colors={['rgba(43,16,22,0)', 'rgba(43,16,22,0.82)']} locations={[0.4, 1]} style={StyleSheet.absoluteFill} />
+        {selected ? <View style={{ position: 'absolute', top: 10, end: 10, width: 28, height: 28, borderRadius: 14, backgroundColor: c.raspberry, alignItems: 'center', justifyContent: 'center' }}><Check size={16} color={c.white} strokeWidth={2.5} /></View> : null}
+        <View style={{ position: 'absolute', start: 14, end: 14, bottom: 14 }}><Txt v="title" color={c.cream}>{label}</Txt></View>
+      </Pressable>
+    </Animated.View>
+  );
+}
+/** iOS-style segmented control. */
+export function Segmented<T extends string>({ options, value, onChange }: { options: { key: T; label: string }[]; value: T; onChange: (k: T) => void }) {
+  return (
+    <View style={{ flexDirection: 'row', backgroundColor: c.sand, borderRadius: 16, padding: 3 }}>
+      {options.map((o) => {
+        const on = o.key === value;
+        return (
+          <Pressable key={o.key} accessibilityRole="button" accessibilityState={{ selected: on }} onPress={() => { tap(); onChange(o.key); }}
+            style={[{ flex: 1, minHeight: 40, borderRadius: 13, alignItems: 'center', justifyContent: 'center' }, on && [{ backgroundColor: c.surface }, shadow.card]]}>
+            <Txt v="labelM" color={on ? c.ink : c.muted} style={on ? { fontWeight: '600' } : undefined}>{o.label}</Txt>
+          </Pressable>
+        );
+      })}
+    </View>
   );
 }
 export function IngredientChip({ label, selected, onPress }: { label: string; selected?: boolean; onPress?: () => void }) {
