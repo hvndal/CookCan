@@ -66,7 +66,7 @@ export default function RecipeScreen() {
             <Txt v="eyebrow">{t('recipe.method')}</Txt>
             {x.steps.map((step, i) => (
               <Row key={step} gap={s.md} style={{ alignItems: 'flex-start' }}>
-                <Txt v="titleL" color={c.tomato} style={{ width: 28 }}>{i + 1}</Txt>
+                <Txt v="titleL" color={c.raspberry} style={{ width: 32 }}>{i + 1}</Txt>
                 <Txt style={{ flex: 1 }}>{step}</Txt>
               </Row>
             ))}

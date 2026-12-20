@@ -1,5 +1,4 @@
-import { Anton_400Regular } from '@expo-google-fonts/anton';
-import { CormorantGaramond_500Medium_Italic, CormorantGaramond_600SemiBold } from '@expo-google-fonts/cormorant-garamond';
+import { SourceSerif4_400Regular, SourceSerif4_400Regular_Italic, SourceSerif4_600SemiBold } from '@expo-google-fonts/source-serif-4';
 import { useFonts } from 'expo-font';
 import { Stack } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
@@ -14,7 +13,7 @@ SplashScreen.preventAutoHideAsync();
 
 function Routes() {
   const { ready, signedIn } = useStore();
-  const [fonts] = useFonts({ Anton_400Regular, CormorantGaramond_500Medium_Italic, CormorantGaramond_600SemiBold });
+  const [fonts] = useFonts({ SourceSerif4_400Regular, SourceSerif4_400Regular_Italic, SourceSerif4_600SemiBold });
   useEffect(() => { if (ready && fonts) SplashScreen.hideAsync(); }, [ready, fonts]);
   if (!ready || !fonts) return null;
   return (

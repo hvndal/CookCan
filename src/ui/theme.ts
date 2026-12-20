@@ -8,9 +8,9 @@ export const c = {
 export const s = { xs: 4, sm: 8, md: 12, lg: 16, xl: 20, xxl: 24, xxxl: 32 } as const;
 export const r = { sm: 12, md: 16, lg: 24, xl: 32, pill: 999 } as const;
 export const f = {
-  poster: 'Anton_400Regular',
-  serif: 'CormorantGaramond_600SemiBold',
-  serifItalic: 'CormorantGaramond_500Medium_Italic',
+  serif: 'SourceSerif4_600SemiBold',
+  serifRegular: 'SourceSerif4_400Regular',
+  serifItalic: 'SourceSerif4_400Regular_Italic',
 } as const;
-/** Slow and soft: nothing bounces. */
-export const motion = { base: 350, stagger: 90 } as const;
+/** Springs for touch and entrances; durations for fades. Reduce Motion is honoured by reanimated. */
+export const motion = { base: 350, stagger: 70, spring: { damping: 18, stiffness: 180, mass: 0.9 } } as const;

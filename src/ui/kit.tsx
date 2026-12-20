@@ -5,12 +5,12 @@ import type { ReactNode } from 'react';
 import { Dimensions, Platform, Pressable, StyleSheet, Text, type TextProps, View, type ViewStyle } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-import i18n, { upper } from '@/i18n';
+import i18n from '@/i18n';
 
 import { c, f, r, s } from './theme';
 
-/** Anton only covers Latin scripts; other scripts use the heaviest system face instead of a mismatched fallback. */
-const posterFont = () => !/^(ru|uk|el|ar|he|ja|ko|zh)/.test(i18n.language ?? 'en');
+/** Source Serif 4 covers Latin, Cyrillic, Greek and Vietnamese. Other scripts use the system face. */
+const serifOk = () => !/^(ar|he|ja|ko|zh|th)/.test(i18n.language ?? 'en');
 
 const width = Math.min(Dimensions.get('window').width, 560);
 
@@ -18,20 +18,21 @@ const tap = () => { if (Platform.OS === 'ios') Haptics.selectionAsync(); };
 
 type Variant = 'body' | 'bodyM' | 'label' | 'labelM' | 'labelS' | 'caption' | 'eyebrow' | 'title' | 'titleL' | 'lead';
 export function Txt({ v = 'body', color = c.ink, center, style, ...p }: TextProps & { v?: Variant; color?: string; center?: boolean }) {
-  return <Text {...p} style={[t[v], { color }, v === 'eyebrow' && /^ar/.test(i18n.language ?? '') && { letterSpacing: 0 }, center && { textAlign: 'center' }, style]} />;
+  const serif = v === 'title' || v === 'titleL' || v === 'lead';
+  const fallback = serif && !serifOk() ? { fontFamily: sys, fontWeight: '700' as const, fontStyle: 'normal' as const } : null;
+  return <Text {...p} style={[t[v], { color }, fallback, v === 'eyebrow' && /^ar/.test(i18n.language ?? '') && { letterSpacing: 0 }, center && { textAlign: 'center' }, style]} />;
 }
-/** Italic serif lead-in above a bold poster line. */
-export function Headline({ lead, poster, color = c.tomato, size = 46, center }: { lead?: string; poster: string; color?: string; size?: number; center?: boolean }) {
-  const text = upper(poster);
-  const anton = posterFont();
-  // Never break a word: shrink until the longest one fits the column (Anton is condensed, system faces are wide).
-  const longest = Math.max(...text.split(/\s+/).map(w => [...w].length));
+/** Sentence-case serif headline in ink. The optional lead is a quiet italic line above it. */
+export function Headline({ lead, poster, color = c.ink, size = 34, center }: { lead?: string; poster: string; color?: string; size?: number; center?: boolean }) {
+  const ok = serifOk();
   const cjk = /^(ja|ko|zh)/.test(i18n.language ?? '');
-  const fit = cjk ? Math.max(26, Math.min(size * 0.85, (width - 56) / [...text].length)) : Math.min(anton ? size : size * 0.8, (width - 56) / (longest * (anton ? 0.5 : 0.74)));
+  const longest = Math.max(...poster.split(/\s+/).map(w => [...w].length));
+  // Never break a word: shrink until the longest one fits the column.
+  const fit = cjk ? Math.min(size * 0.9, (width - 48) / [...poster].length) : Math.min(size, (width - 48) / (longest * 0.56));
   return (
-    <View style={{ gap: 2 }}>
-      {lead ? <Txt v="lead" center={center}>{lead}</Txt> : null}
-      <Text accessibilityRole="header" style={{ ...(anton ? { fontFamily: f.poster } : { fontWeight: '900' as const }), fontSize: fit, lineHeight: fit * (anton ? 1.02 : 1.12), color, textAlign: center ? 'center' : 'auto' }}>{text}</Text>
+    <View style={{ gap: 6 }}>
+      {lead ? <Txt v="lead" color={c.muted} center={center}>{lead}</Txt> : null}
+      <Text accessibilityRole="header" style={{ ...(ok ? { fontFamily: f.serif } : { fontFamily: sys, fontWeight: '700' as const }), fontSize: fit, lineHeight: fit * 1.14, letterSpacing: ok ? -0.4 : 0, color, textAlign: center ? 'center' : 'auto' }}>{poster}</Text>
     </View>
   );
 }
@@ -123,9 +124,9 @@ const t = StyleSheet.create({
   labelS: { fontFamily: sys, fontSize: 13, lineHeight: 18, fontWeight: '600' },
   caption: { fontFamily: sys, fontSize: 13, lineHeight: 18 },
   eyebrow: { fontFamily: sys, fontSize: 12, lineHeight: 16, fontWeight: '600', letterSpacing: 1.2, textTransform: 'uppercase' },
-  title: { fontFamily: f.serif, fontSize: 21, lineHeight: 25 },
-  titleL: { fontFamily: f.serif, fontSize: 26, lineHeight: 30 },
-  lead: { fontFamily: f.serifItalic, fontSize: 26, lineHeight: 32 },
+  title: { fontFamily: f.serif, fontSize: 20, lineHeight: 26, letterSpacing: -0.2 },
+  titleL: { fontFamily: f.serif, fontSize: 28, lineHeight: 34, letterSpacing: -0.3 },
+  lead: { fontFamily: f.serifItalic, fontSize: 17, lineHeight: 24 },
 });
 const st = StyleSheet.create({
   stroke: { borderWidth: 1, borderColor: c.line, backgroundColor: c.surface },
