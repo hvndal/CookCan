@@ -25,7 +25,7 @@ export function Txt({ v = 'body', color = c.ink, center, style, ...p }: TextProp
   return <Text {...p} style={[t[v], { color }, fallback, v === 'eyebrow' && /^ar/.test(i18n.language ?? '') && { letterSpacing: 0 }, center && { textAlign: 'center' }, style]} />;
 }
 /** Sentence-case serif headline in ink. The optional lead is a quiet italic line above it. */
-export function Headline({ lead, poster, color = c.ink, size = 34, center }: { lead?: string; poster: string; color?: string; size?: number; center?: boolean }) {
+export function Headline({ lead, poster, color = c.ink, leadColor = c.muted, size = 34, center }: { lead?: string; poster: string; color?: string; leadColor?: string; size?: number; center?: boolean }) {
   const ok = serifOk();
   const cjk = /^(ja|ko|zh)/.test(i18n.language ?? '');
   const longest = Math.max(...poster.split(/\s+/).map(w => [...w].length));
@@ -33,7 +33,7 @@ export function Headline({ lead, poster, color = c.ink, size = 34, center }: { l
   const fit = cjk ? Math.min(size * 0.9, (width - 48) / [...poster].length) : Math.min(size, (width - 48) / (longest * 0.56));
   return (
     <View style={{ gap: 6 }}>
-      {lead ? <Txt v="lead" color={c.muted} center={center}>{lead}</Txt> : null}
+      {lead ? <Txt v="lead" color={leadColor} center={center}>{lead}</Txt> : null}
       <Text accessibilityRole="header" style={{ ...(ok ? { fontFamily: f.serif } : { fontFamily: sys, fontWeight: '700' as const }), fontSize: fit, lineHeight: fit * 1.14, letterSpacing: ok ? -0.4 : 0, color, textAlign: center ? 'center' : 'auto' }}>{poster}</Text>
     </View>
   );

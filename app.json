@@ -96,7 +96,8 @@
           "enableBackgroundPlayback": false
         }
       ],
-      "expo-apple-authentication"
+      "expo-apple-authentication",
+      "expo-video"
     ],
     "experiments": {
       "typedRoutes": true,
