@@ -12,7 +12,7 @@ import Animated, { Easing, FadeIn, FadeInDown, useReducedMotion, ZoomIn } from '
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { Button, Headline, Txt } from '@/ui/kit';
-import { c, motion, s, shadow } from '@/ui/theme';
+import { c, motion, s } from '@/ui/theme';
 
 const ease = Easing.out(Easing.cubic);
 const CREAM_SOFT = 'rgba(250,243,232,0.82)';
@@ -38,13 +38,13 @@ export default function Welcome() {
       <StatusBar style="light" />
       <Image source={require('@/assets/video/welcome-poster.jpg')} style={StyleSheet.absoluteFill} contentFit="cover" />
       <VideoView player={player} style={StyleSheet.absoluteFill} contentFit="cover" nativeControls={false} allowsPictureInPicture={false} accessible={false} />
-      <LinearGradient colors={['rgba(43,16,22,0.55)', 'rgba(43,16,22,0.05)', 'rgba(43,16,22,0.55)', 'rgba(43,16,22,0.94)']} locations={[0, 0.25, 0.55, 1]} style={StyleSheet.absoluteFill} />
+      <LinearGradient colors={['rgba(43,16,22,0.72)', 'rgba(43,16,22,0.05)', 'rgba(43,16,22,0.55)', 'rgba(43,16,22,0.94)']} locations={[0, 0.25, 0.55, 1]} style={StyleSheet.absoluteFill} />
       <SafeAreaView style={{ flex: 1 }}>
         <View style={{ flex: 1, width: '100%', maxWidth: 560, alignSelf: 'center', paddingHorizontal: s.xxl }}>
           <View style={{ alignItems: 'center', paddingTop: s.lg }}>
-            <Animated.View entering={ZoomIn.duration(700).easing(ease)} style={[shadow.lift, { width: 92, height: 92, borderRadius: 26, overflow: 'hidden' }]}>
-              <Animated.View entering={FadeIn.delay(350).duration(700)} style={{ flex: 1 }}>
-                <Image source={require('@/assets/brand/logo-1024.png')} style={{ flex: 1 }} contentFit="cover" accessibilityLabel="CookCan. Scan. Select. Savor." />
+            <Animated.View entering={ZoomIn.duration(900).easing(ease)} style={{ width: 250, aspectRatio: 1000 / 623 }}>
+              <Animated.View entering={FadeIn.delay(300).duration(900)} style={{ flex: 1 }}>
+                <Image source={require('@/assets/brand/logo-lockup-trim.png')} style={{ flex: 1 }} contentFit="contain" accessibilityLabel="CookCan. Scan. Select. Savor." />
               </Animated.View>
             </Animated.View>
           </View>
