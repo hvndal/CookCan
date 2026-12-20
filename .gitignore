@@ -39,3 +39,7 @@ web-build/
 .expo/
 dist/
 expo-env.d.ts
+
+# design audit: contains other companies' App Store images
+docs/design-audit/.cache/
+docs/design-audit/*.pdf
