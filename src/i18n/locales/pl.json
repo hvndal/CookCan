@@ -71,7 +71,8 @@
     "found_few": "Znaleziono {{count}} składniki",
     "found_many": "Znaleziono {{count}} składników",
     "found_one": "Znaleziono {{count}} składnik",
-    "found_other": "Znaleziono {{count}} składnika"
+    "found_other": "Znaleziono {{count}} składnika",
+    "type": "Wpisz zamiast tego"
   },
   "pick": {
     "step": "Krok 2 z 3",

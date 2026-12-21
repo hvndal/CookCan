@@ -65,7 +65,8 @@
     "webBody": "Öffne CookCan auf deinem iPhone, um deinen Kühlschrank zu fotografieren. Hier kannst du einen Beispiel-Kühlschrank testen oder ein Foto auswählen.",
     "sample": "Beispiel-Kühlschrank testen",
     "found_one": "{{count}} Zutat gefunden",
-    "found_other": "{{count}} Zutaten gefunden"
+    "found_other": "{{count}} Zutaten gefunden",
+    "type": "Stattdessen tippen"
   },
   "pick": {
     "step": "Schritt 2 von 3",

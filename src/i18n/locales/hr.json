@@ -68,7 +68,8 @@
     "sample": "Isprobaj primjer hladnjaka",
     "found_few": "Pronađene {{count}} namirnice",
     "found_one": "Pronađena {{count}} namirnica",
-    "found_other": "Pronađeno {{count}} namirnica"
+    "found_other": "Pronađeno {{count}} namirnica",
+    "type": "Upiši umjesto toga"
   },
   "pick": {
     "step": "Korak 2 od 3",

@@ -36,7 +36,8 @@
     "title": "Fotografa o teu frigorífico",
     "looking": "A espreitar o teu frigorífico…",
     "allow": "Permitir câmara",
-    "allowBody": "O CookCan precisa da câmara para fotografar o teu frigorífico."
+    "allowBody": "O CookCan precisa da câmara para fotografar o teu frigorífico.",
+    "type": "Escrever em vez disso"
   },
   "pick": {
     "step": "Passo 2 de 3",

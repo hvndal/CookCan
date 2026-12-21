@@ -65,7 +65,8 @@
     "webBody": "Åbn CookCan på din iPhone for at fotografere dit køleskab. Her kan du prøve et eksempelkøleskab eller vælge et foto.",
     "sample": "Prøv et eksempelkøleskab",
     "found_one": "Fandt {{count}} ingrediens",
-    "found_other": "Fandt {{count}} ingredienser"
+    "found_other": "Fandt {{count}} ingredienser",
+    "type": "Skriv i stedet"
   },
   "pick": {
     "step": "Trin 2 af 3",

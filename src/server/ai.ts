@@ -5,8 +5,8 @@
 import Anthropic from '@anthropic-ai/sdk';
 import type { Ingredient, Recipe, Texture } from '@/lib/data';
 
-const MODEL = process.env.ANTHROPIC_MODEL ?? 'claude-opus-5-5';
-const FALLBACK = process.env.ANTHROPIC_FALLBACK_MODEL ?? 'claude-sonnet-5-5';
+const MODEL = process.env.ANTHROPIC_MODEL ?? 'claude-sonnet-5-5';
+const FALLBACK = process.env.ANTHROPIC_FALLBACK_MODEL ?? 'claude-opus-5-5';
 
 export class AiError extends Error {
   constructor(public status: number, message: string) { super(message); }

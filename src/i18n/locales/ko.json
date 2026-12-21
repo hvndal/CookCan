@@ -62,7 +62,8 @@
     "webTitle": "카메라는 iPhone에 있어요",
     "webBody": "iPhone에서 CookCan을 열어 냉장고를 촬영해 보세요. 여기서는 샘플 냉장고를 체험하거나 사진을 고를 수 있어요.",
     "sample": "샘플 냉장고 체험하기",
-    "found_other": "재료 {{count}}개를 찾았어요"
+    "found_other": "재료 {{count}}개를 찾았어요",
+    "type": "직접 입력"
   },
   "pick": {
     "step": "3단계 중 2단계",

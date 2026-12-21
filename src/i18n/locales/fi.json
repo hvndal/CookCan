@@ -65,7 +65,8 @@
     "webBody": "Avaa CookCan iPhonellasi kuvataksesi jääkaappisi. Täällä voit kokeilla esimerkkijääkaappia tai valita kuvan.",
     "sample": "Kokeile esimerkkijääkaappia",
     "found_one": "Löytyi {{count}} ainesosa",
-    "found_other": "Löytyi {{count}} ainesosaa"
+    "found_other": "Löytyi {{count}} ainesosaa",
+    "type": "Kirjoita sen sijaan"
   },
   "pick": {
     "step": "Vaihe 2/3",

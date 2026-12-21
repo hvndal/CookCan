@@ -71,7 +71,8 @@
     "found_few": "Nalezeny {{count}} suroviny",
     "found_many": "Nalezeno {{count}} suroviny",
     "found_one": "Nalezena {{count}} surovina",
-    "found_other": "Nalezeno {{count}} surovin"
+    "found_other": "Nalezeno {{count}} surovin",
+    "type": "Napsat místo toho"
   },
   "pick": {
     "step": "Krok 2 ze 3",

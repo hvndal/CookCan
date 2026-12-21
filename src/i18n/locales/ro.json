@@ -68,7 +68,8 @@
     "sample": "Încearcă un frigider de probă",
     "found_few": "S-au găsit {{count}} ingrediente",
     "found_one": "S-a găsit {{count}} ingredient",
-    "found_other": "S-au găsit {{count}} de ingrediente"
+    "found_other": "S-au găsit {{count}} de ingrediente",
+    "type": "Scrie în schimb"
   },
   "pick": {
     "step": "Pasul 2 din 3",

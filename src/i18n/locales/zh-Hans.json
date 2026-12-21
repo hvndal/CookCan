@@ -62,7 +62,8 @@
     "webTitle": "相机在你的 iPhone 上",
     "webBody": "请在 iPhone 上打开 CookCan 拍摄你的冰箱。在这里你可以试用示例冰箱，或选择一张照片。",
     "sample": "试用示例冰箱",
-    "found_other": "找到 {{count}} 种食材"
+    "found_other": "找到 {{count}} 种食材",
+    "type": "改为输入"
   },
   "pick": {
     "step": "第 2 步，共 3 步",

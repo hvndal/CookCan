@@ -62,7 +62,8 @@
     "webTitle": "カメラはiPhoneで使えます",
     "webBody": "iPhoneでCookCanを開いて、冷蔵庫を撮影してください。ここではサンプルの冷蔵庫を試したり、写真を選んだりできます。",
     "sample": "サンプルの冷蔵庫を試す",
-    "found_other": "食材を{{count}}個見つけました"
+    "found_other": "食材を{{count}}個見つけました",
+    "type": "入力する"
   },
   "pick": {
     "step": "ステップ2/3",

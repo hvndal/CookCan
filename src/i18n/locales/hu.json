@@ -65,7 +65,8 @@
     "webBody": "Nyisd meg a CookCant az iPhone-odon a hűtőd lefényképezéséhez. Itt kipróbálhatsz egy minta hűtőt, vagy választhatsz egy fotót.",
     "sample": "Próbáld ki a minta hűtőt",
     "found_one": "{{count}} hozzávaló található",
-    "found_other": "{{count}} hozzávaló található"
+    "found_other": "{{count}} hozzávaló található",
+    "type": "Inkább beírom"
   },
   "pick": {
     "step": "2/3. lépés",

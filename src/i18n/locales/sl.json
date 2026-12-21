@@ -71,7 +71,8 @@
     "found_few": "Najdene {{count}} sestavine",
     "found_one": "Najdena {{count}} sestavina",
     "found_two": "Najdeni {{count}} sestavini",
-    "found_other": "Najdenih {{count}} sestavin"
+    "found_other": "Najdenih {{count}} sestavin",
+    "type": "Raje vnesi"
   },
   "pick": {
     "step": "Korak 2 od 3",

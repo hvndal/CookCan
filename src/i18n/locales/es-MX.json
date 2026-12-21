@@ -15,7 +15,8 @@
   "scan": {
     "title": "Escanea tu refri",
     "looking": "Revisando tu refri…",
-    "allowBody": "CookCan necesita la cámara para tomar fotos de tu refri."
+    "allowBody": "CookCan necesita la cámara para tomar fotos de tu refri.",
+    "type": "Escribir en su lugar"
   },
   "pick": {
     "poster": "encontramos.",

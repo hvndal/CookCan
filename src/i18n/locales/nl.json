@@ -65,7 +65,8 @@
     "webBody": "Open CookCan op je iPhone om je koelkast te fotograferen. Hier kun je een voorbeeldkoelkast proberen of een foto kiezen.",
     "sample": "Probeer een voorbeeldkoelkast",
     "found_one": "{{count}} ingrediënt gevonden",
-    "found_other": "{{count}} ingrediënten gevonden"
+    "found_other": "{{count}} ingrediënten gevonden",
+    "type": "Typ in plaats daarvan"
   },
   "pick": {
     "step": "Stap 2 van 3",

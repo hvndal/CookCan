@@ -65,7 +65,8 @@
     "webBody": "Öppna CookCan på din iPhone för att fotografera kylskåpet. Här kan du prova ett exempelkylskåp eller välja ett foto.",
     "sample": "Prova ett exempelkylskåp",
     "found_one": "Hittade {{count}} ingrediens",
-    "found_other": "Hittade {{count}} ingredienser"
+    "found_other": "Hittade {{count}} ingredienser",
+    "type": "Skriv i stället"
   },
   "pick": {
     "step": "Steg 2 av 3",

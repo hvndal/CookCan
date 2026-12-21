@@ -65,7 +65,8 @@
     "webBody": "Buzdolabını fotoğraflamak için CookCan’i iPhone’unda aç. Burada örnek bir buzdolabını deneyebilir ya da bir fotoğraf seçebilirsin.",
     "sample": "Örnek buzdolabını dene",
     "found_one": "{{count}} malzeme bulundu",
-    "found_other": "{{count}} malzeme bulundu"
+    "found_other": "{{count}} malzeme bulundu",
+    "type": "Bunun yerine yaz"
   },
   "pick": {
     "step": "Adım 2/3",

@@ -68,7 +68,8 @@
     "sample": "Essayer un frigo d’exemple",
     "found_many": "{{count}} ingrédients trouvés",
     "found_one": "{{count}} ingrédient trouvé",
-    "found_other": "{{count}} ingrédients trouvés"
+    "found_other": "{{count}} ingrédients trouvés",
+    "type": "Saisir à la place"
   },
   "pick": {
     "step": "Étape 2 sur 3",

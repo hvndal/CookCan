@@ -4,7 +4,7 @@ import * as ImagePicker from 'expo-image-picker';
 import { LinearGradient } from 'expo-linear-gradient';
 import { router } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
-import { Image as ImageIcon, Sparkles, X, Zap } from 'lucide-react-native';
+import { Image as ImageIcon, Keyboard, Sparkles, X, Zap } from 'lucide-react-native';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { AccessibilityInfo, Alert, Linking, Platform, StyleSheet, View } from 'react-native';
@@ -77,6 +77,7 @@ export default function Scan() {
   const { t, i18n } = useTranslation();
   const { set, scansUsed, pro, signOut } = useStore();
   const reduced = useReducedMotion();
+  const typeIt = () => { set({ photo: null, ingredients: [], recipes: [] }); router.replace({ pathname: '/cook/fix', params: { from: 'scan' } }); };
   const cam = useRef<CameraView>(null);
   const alive = useRef(true);
   const nav = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -184,6 +185,7 @@ export default function Scan() {
                 ? <Button label={permission?.canAskAgain === false ? t('scan.settings') : t('scan.allow')} onPress={permission?.canAskAgain === false ? () => { Linking.openSettings().catch(() => {}); } : request} />
                 : <Button label={t('scan.sample')} onPress={() => analyse(null)} />}
               <Button kind="light" label={t('scan.photos')} onPress={pick} left={<ImageIcon size={20} color={c.raspberry} />} />
+              <Button kind="light" label={t('scan.type')} onPress={typeIt} left={<Keyboard size={20} color={c.raspberry} />} />
             </View>
           </View>
         </SafeAreaView>
@@ -229,7 +231,10 @@ export default function Scan() {
             <Txt v="labelS" color={c.white} accessibilityElementsHidden importantForAccessibility="no">{t('scan.photos')}</Txt>
           </View>
           <Shutter label={t('scan.shutter')} onPress={shoot} disabled={busy} />
-          <View style={{ width: 64 }} />
+          <View style={{ width: 64, alignItems: 'center', gap: s.sm }} pointerEvents={busy ? 'none' : 'auto'}>
+            <GlassCircle size={52} label={t('scan.type')} onPress={typeIt}><Keyboard size={24} color={c.white} /></GlassCircle>
+            <Txt v="labelS" color={c.white} accessibilityElementsHidden importantForAccessibility="no" numberOfLines={1} adjustsFontSizeToFit>{t('scan.type')}</Txt>
+          </View>
         </Row>
       </SafeAreaView>
     </View>

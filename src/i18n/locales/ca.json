@@ -68,7 +68,8 @@
     "sample": "Prova una nevera d’exemple",
     "found_many": "{{count}} ingredients trobats",
     "found_one": "{{count}} ingredient trobat",
-    "found_other": "{{count}} ingredients trobats"
+    "found_other": "{{count}} ingredients trobats",
+    "type": "Escriu-ho"
   },
   "pick": {
     "step": "Pas 2 de 3",

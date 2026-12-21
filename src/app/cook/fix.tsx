@@ -1,4 +1,4 @@
-import { router } from 'expo-router';
+import { router, useLocalSearchParams } from 'expo-router';
 import { Plus, Search } from 'lucide-react-native';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -9,9 +9,11 @@ import { IngredientTile, tileGap } from '@/ui/ingredients';
 import { Button, Headline, IconBtn, Row, Screen, Txt } from '@/ui/kit';
 import { c, r, s, shadow } from '@/ui/theme';
 
-/** Typing is the safety net for when the camera gets something wrong. */
+/** Typing fixes the camera's mistakes, and also works as a way in (from the scan screen) that skips the photo and costs no scan. */
 export default function Fix() {
   const { t } = useTranslation();
+  const { from } = useLocalSearchParams<{ from?: string }>();
+  const typed = from === 'scan';
   const { ingredients, toggleIngredient, addIngredient } = useStore();
   const [text, setText] = useState('');
   const add = () => { addIngredient(text); setText(''); };
@@ -39,7 +41,7 @@ export default function Fix() {
             </View>
           </View>
         </ScrollView>
-        <View style={{ padding: s.xxl, paddingTop: s.md }}><Button label={t('fix.done')} onPress={() => router.back()} /></View>
+        <View style={{ padding: s.xxl, paddingTop: s.md }}><Button label={t(typed ? 'pick.next' : 'fix.done')} disabled={typed && !ingredients.some((i) => i.selected)} onPress={() => (typed ? router.replace('/cook/pick') : router.back())} /></View>
       </KeyboardAvoidingView>
     </Screen>
   );

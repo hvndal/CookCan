@@ -68,7 +68,8 @@
     "sample": "Probar una nevera de ejemplo",
     "found_many": "{{count}} ingredientes encontrados",
     "found_one": "{{count}} ingrediente encontrado",
-    "found_other": "{{count}} ingredientes encontrados"
+    "found_other": "{{count}} ingredientes encontrados",
+    "type": "Escribir en su lugar"
   },
   "pick": {
     "step": "Paso 2 de 3",

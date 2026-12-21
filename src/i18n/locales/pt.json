@@ -68,7 +68,8 @@
     "sample": "Testar uma geladeira de exemplo",
     "found_many": "{{count}} ingredientes encontrados",
     "found_one": "{{count}} ingrediente encontrado",
-    "found_other": "{{count}} ingredientes encontrados"
+    "found_other": "{{count}} ingredientes encontrados",
+    "type": "Digitar em vez disso"
   },
   "pick": {
     "step": "Etapa 2 de 3",
