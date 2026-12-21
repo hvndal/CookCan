@@ -13,6 +13,14 @@
     "shortNote": "Ça vaut un saut à l’épicerie"
   },
   "unlock": {
-    "body": "Passe à Pro pour des scans et des recettes en illimité. Sans publicité."
+    "body": "Choisis la formule qui correspond à ta façon de cuisiner. Sans pub.",
+    "scansMonth": "{{n}} scans par mois",
+    "unlimitedScans": "Scans illimités",
+    "popular": "Le plus populaire",
+    "leadQuota": "Tu as utilisé les scans de ce mois-ci.",
+    "b1": "Saisir tes ingrédients ne consomme aucun scan"
+  },
+  "you": {
+    "monthLeft": "Scans restants ce mois-ci : {{n}}"
   }
 }

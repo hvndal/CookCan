@@ -173,8 +173,8 @@
   "unlock": {
     "lead": "Det var den siste gratis skanningen din.",
     "poster": "Fortsett å lage mat.",
-    "body": "Oppgrader til Pro for ubegrensede skanninger og oppskrifter. Ingen reklame.",
-    "b1": "Ubegrensede skanninger og oppskrifter",
+    "body": "Velg planen som passer for hvor ofte du lager mat. Ingen reklame.",
+    "b1": "Å skrive inn ingredienser bruker ikke skanninger",
     "b2": "Alle kjøkken og kosthold, på ditt språk",
     "b3": "Lagre favoritter og lag mat trinn for trinn",
     "restore": "Gjenopprett kjøp",
@@ -197,7 +197,11 @@
     "close": "Lukk",
     "plans": "Velg en plan",
     "notYetTitle": "Abonnementer åpner snart",
-    "notYetBody": "Kjøp er ikke tilgjengelige i denne versjonen ennå. Ingenting er belastet."
+    "notYetBody": "Kjøp er ikke tilgjengelige i denne versjonen ennå. Ingenting er belastet.",
+    "scansMonth": "{{n}} skanninger i måneden",
+    "unlimitedScans": "Ubegrenset skanning",
+    "popular": "Mest populær",
+    "leadQuota": "Du har brukt denne månedens skanninger."
   },
   "you": {
     "title": "Deg",
@@ -222,7 +226,8 @@
     "signedIn": "Logget inn",
     "dangerZone": "Kontohandlinger",
     "scansLeft_one": "{{count}} gratis skanning igjen",
-    "scansLeft_other": "{{count}} gratis skanninger igjen"
+    "scansLeft_other": "{{count}} gratis skanninger igjen",
+    "monthLeft": "Skanninger igjen denne måneden: {{n}}"
   },
   "common": {
     "failed": "Det gikk ikke. Prøv igjen.",

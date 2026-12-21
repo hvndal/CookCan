@@ -193,8 +193,8 @@
   "unlock": {
     "lead": "To bol tvoj posledný sken zadarmo.",
     "poster": "Var ďalej.",
-    "body": "Prejdi na Pro: neobmedzené skeny a recepty. Bez reklám.",
-    "b1": "Neobmedzené skeny a recepty",
+    "body": "Vyberte si plán podľa toho, ako často varíte. Bez reklám.",
+    "b1": "Ručné zadanie surovín skeny nespotrebuje",
     "b2": "Všetky kuchyne a diéty, v tvojom jazyku",
     "b3": "Ukladaj obľúbené a var krok za krokom",
     "restore": "Obnoviť nákupy",
@@ -217,7 +217,11 @@
     "close": "Zavrieť",
     "plans": "Vyber si plán",
     "notYetTitle": "Predplatné čoskoro spustíme",
-    "notYetBody": "Nákupy zatiaľ v tejto verzii nie sú dostupné. Nič sa neúčtovalo."
+    "notYetBody": "Nákupy zatiaľ v tejto verzii nie sú dostupné. Nič sa neúčtovalo.",
+    "scansMonth": "{{n}} skenov mesačne",
+    "unlimitedScans": "Neobmedzené skenovanie",
+    "popular": "Najobľúbenejšie",
+    "leadQuota": "Vyčerpali ste skeny na tento mesiac."
   },
   "you": {
     "title": "Profil",
@@ -244,7 +248,8 @@
     "scansLeft_few": "Zostávajú {{count}} skeny zadarmo",
     "scansLeft_many": "Zostáva {{count}} skenu zadarmo",
     "scansLeft_one": "Zostáva {{count}} sken zadarmo",
-    "scansLeft_other": "Zostáva {{count}} skenov zadarmo"
+    "scansLeft_other": "Zostáva {{count}} skenov zadarmo",
+    "monthLeft": "Zostávajúce skeny tento mesiac: {{n}}"
   },
   "common": {
     "failed": "Nepodarilo sa. Skús to znova.",

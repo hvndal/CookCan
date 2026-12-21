@@ -193,8 +193,8 @@
   "unlock": {
     "lead": "To był Twój ostatni darmowy skan.",
     "poster": "Gotuj dalej.",
-    "body": "Przejdź na Pro: skany i przepisy bez limitu. Bez reklam.",
-    "b1": "Skany i przepisy bez limitu",
+    "body": "Wybierz plan dopasowany do tego, jak często gotujesz. Bez reklam.",
+    "b1": "Wpisywanie składników nie zużywa skanów",
     "b2": "Każda kuchnia i dieta, w Twoim języku",
     "b3": "Zapisuj ulubione i gotuj krok po kroku",
     "restore": "Przywróć zakupy",
@@ -217,7 +217,11 @@
     "close": "Zamknij",
     "plans": "Wybierz plan",
     "notYetTitle": "Subskrypcje już wkrótce",
-    "notYetBody": "Zakupy nie są jeszcze dostępne w tej wersji. Nic nie zostało pobrane."
+    "notYetBody": "Zakupy nie są jeszcze dostępne w tej wersji. Nic nie zostało pobrane.",
+    "scansMonth": "{{n}} skanów miesięcznie",
+    "unlimitedScans": "Nielimitowane skanowanie",
+    "popular": "Najpopularniejszy",
+    "leadQuota": "Wykorzystano skany z tego miesiąca."
   },
   "you": {
     "title": "Profil",
@@ -244,7 +248,8 @@
     "scansLeft_few": "Zostały {{count}} darmowe skany",
     "scansLeft_many": "Zostało {{count}} darmowych skanów",
     "scansLeft_one": "Został {{count}} darmowy skan",
-    "scansLeft_other": "Zostało {{count}} darmowego skanu"
+    "scansLeft_other": "Zostało {{count}} darmowego skanu",
+    "monthLeft": "Pozostałe skany w tym miesiącu: {{n}}"
   },
   "common": {
     "failed": "Nie udało się. Spróbuj ponownie.",

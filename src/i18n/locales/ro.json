@@ -183,8 +183,8 @@
   "unlock": {
     "lead": "Aceasta a fost ultima ta scanare gratuită.",
     "poster": "Gătește mai departe.",
-    "body": "Treci la Pro pentru scanări și rețete nelimitate. Fără reclame.",
-    "b1": "Scanări și rețete nelimitate",
+    "body": "Alege planul potrivit cu cât gătești. Fără reclame.",
+    "b1": "Scrierea ingredientelor nu consumă scanări",
     "b2": "Toate bucătăriile și dietele, în limba ta",
     "b3": "Salvează favoritele și gătește pas cu pas",
     "restore": "Restabilește achizițiile",
@@ -207,7 +207,11 @@
     "close": "Închide",
     "plans": "Alege un plan",
     "notYetTitle": "Abonamentele se deschid în curând",
-    "notYetBody": "Achizițiile nu sunt încă disponibile în această versiune. Nu s-a perceput nicio sumă."
+    "notYetBody": "Achizițiile nu sunt încă disponibile în această versiune. Nu s-a perceput nicio sumă.",
+    "scansMonth": "{{n}} scanări pe lună",
+    "unlimitedScans": "Scanări nelimitate",
+    "popular": "Cel mai popular",
+    "leadQuota": "Ai folosit scanările din această lună."
   },
   "you": {
     "title": "Profil",
@@ -233,7 +237,8 @@
     "dangerZone": "Acțiuni cont",
     "scansLeft_few": "{{count}} scanări gratuite rămase",
     "scansLeft_one": "{{count}} scanare gratuită rămasă",
-    "scansLeft_other": "{{count}} de scanări gratuite rămase"
+    "scansLeft_other": "{{count}} de scanări gratuite rămase",
+    "monthLeft": "Scanări rămase luna aceasta: {{n}}"
   },
   "common": {
     "failed": "Nu a mers. Încearcă din nou.",

@@ -183,8 +183,8 @@
   "unlock": {
     "lead": "Ese era tu último escaneo gratis.",
     "poster": "Sigue cocinando.",
-    "body": "Hazte Pro y consigue escaneos y recetas sin límite. Sin anuncios.",
-    "b1": "Escaneos y recetas sin límite",
+    "body": "Elige el plan que encaje con lo que cocinas. Sin anuncios.",
+    "b1": "Escribir los ingredientes no gasta ningún escaneo",
     "b2": "Todas las cocinas y dietas, en tu idioma",
     "b3": "Guarda tus favoritas y cocina paso a paso",
     "restore": "Restaurar compras",
@@ -207,7 +207,11 @@
     "close": "Cerrar",
     "plans": "Elige un plan",
     "notYetTitle": "Las suscripciones abrirán pronto",
-    "notYetBody": "Las compras aún no están disponibles en esta versión. No se ha cobrado nada."
+    "notYetBody": "Las compras aún no están disponibles en esta versión. No se ha cobrado nada.",
+    "scansMonth": "{{n}} escaneos al mes",
+    "unlimitedScans": "Escaneos ilimitados",
+    "popular": "El más popular",
+    "leadQuota": "Has usado los escaneos de este mes."
   },
   "you": {
     "title": "Perfil",
@@ -233,7 +237,8 @@
     "dangerZone": "Acciones de la cuenta",
     "scansLeft_many": "Te quedan {{count}} escaneos gratis",
     "scansLeft_one": "Te queda {{count}} escaneo gratis",
-    "scansLeft_other": "Te quedan {{count}} escaneos gratis"
+    "scansLeft_other": "Te quedan {{count}} escaneos gratis",
+    "monthLeft": "Escaneos restantes este mes: {{n}}"
   },
   "common": {
     "failed": "No ha funcionado. Inténtalo de nuevo.",

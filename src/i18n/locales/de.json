@@ -173,8 +173,8 @@
   "unlock": {
     "lead": "Das war dein letzter Gratis-Scan.",
     "poster": "Koch weiter.",
-    "body": "Hol dir Pro für unbegrenzte Scans und Rezepte. Ohne Werbung.",
-    "b1": "Unbegrenzt Scans und Rezepte",
+    "body": "Wähle den Plan, der zu deinem Kochrhythmus passt. Keine Werbung.",
+    "b1": "Zutaten einzutippen verbraucht keinen Scan",
     "b2": "Alle Länderküchen und Ernährungsweisen, in deiner Sprache",
     "b3": "Favoriten speichern und Schritt für Schritt kochen",
     "restore": "Käufe wiederherstellen",
@@ -197,7 +197,11 @@
     "close": "Schließen",
     "plans": "Wähle einen Tarif",
     "notYetTitle": "Abos starten bald",
-    "notYetBody": "Käufe sind in dieser Version noch nicht verfügbar. Es wurde nichts abgebucht."
+    "notYetBody": "Käufe sind in dieser Version noch nicht verfügbar. Es wurde nichts abgebucht.",
+    "scansMonth": "{{n}} Scans pro Monat",
+    "unlimitedScans": "Unbegrenzt scannen",
+    "popular": "Am beliebtesten",
+    "leadQuota": "Du hast die Scans dieses Monats verbraucht."
   },
   "you": {
     "title": "Profil",
@@ -222,7 +226,8 @@
     "signedIn": "Angemeldet",
     "dangerZone": "Kontoaktionen",
     "scansLeft_one": "Noch {{count}} Gratis-Scan",
-    "scansLeft_other": "Noch {{count}} Gratis-Scans"
+    "scansLeft_other": "Noch {{count}} Gratis-Scans",
+    "monthLeft": "Verbleibende Scans in diesem Monat: {{n}}"
   },
   "common": {
     "failed": "Das hat nicht geklappt. Versuch es noch einmal.",

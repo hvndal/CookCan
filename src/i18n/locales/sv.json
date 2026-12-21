@@ -173,8 +173,8 @@
   "unlock": {
     "lead": "Det var din sista gratisskanning.",
     "poster": "Fortsätt laga.",
-    "body": "Skaffa Pro för obegränsat med skanningar och recept. Ingen reklam.",
-    "b1": "Obegränsat med skanningar och recept",
+    "body": "Välj planen som passar hur ofta du lagar mat. Inga annonser.",
+    "b1": "Att skriva in ingredienser använder inga skanningar",
     "b2": "Alla kök och koster, på ditt språk",
     "b3": "Spara favoriter och laga steg för steg",
     "restore": "Återställ köp",
@@ -197,7 +197,11 @@
     "close": "Stäng",
     "plans": "Välj en plan",
     "notYetTitle": "Prenumerationer öppnar snart",
-    "notYetBody": "Köp är inte tillgängliga i den här versionen än. Inget har debiterats."
+    "notYetBody": "Köp är inte tillgängliga i den här versionen än. Inget har debiterats.",
+    "scansMonth": "{{n}} skanningar i månaden",
+    "unlimitedScans": "Obegränsad skanning",
+    "popular": "Mest populär",
+    "leadQuota": "Du har använt månadens skanningar."
   },
   "you": {
     "title": "Du",
@@ -222,7 +226,8 @@
     "signedIn": "Inloggad",
     "dangerZone": "Kontoåtgärder",
     "scansLeft_one": "{{count}} gratis skanning kvar",
-    "scansLeft_other": "{{count}} gratis skanningar kvar"
+    "scansLeft_other": "{{count}} gratis skanningar kvar",
+    "monthLeft": "Skanningar kvar den här månaden: {{n}}"
   },
   "common": {
     "failed": "Det gick inte. Försök igen.",

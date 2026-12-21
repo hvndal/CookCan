@@ -1,10 +1,10 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { createContext, type ReactNode, use, useEffect, useMemo, useState } from 'react';
 
-import { FREE_SCANS, type Ingredient, type Recipe } from './data';
+import { FREE_SCANS, type Ingredient, monthKey, type Recipe, type TierKey, TIERS } from './data';
 import { supabase } from './supabase';
 
-type Persisted = { signedIn: boolean; pro: boolean; scansUsed: number; saved: string[]; savedRecipes: Recipe[] };
+type Persisted = { signedIn: boolean; pro: boolean; tier: TierKey | null; month: string; scansUsed: number; saved: string[]; savedRecipes: Recipe[] };
 type Cook = { photo: string | null; ingredients: Ingredient[]; basics: boolean; cuisine: string; diets: string[]; time: string; recipes: Recipe[] };
 type Store = Persisted & Cook & {
   ready: boolean; canScan: boolean; scansLeft: number;
@@ -17,7 +17,7 @@ type Store = Persisted & Cook & {
   signOut: () => void;
 };
 const KEY = 'cookcan.v1';
-const base: Persisted & Cook = { signedIn: false, pro: false, scansUsed: 0, saved: [], savedRecipes: [], photo: null, ingredients: [], basics: true, cuisine: 'mediterranean', diets: [], time: '30', recipes: [] };
+const base: Persisted & Cook = { signedIn: false, pro: false, tier: null, month: monthKey(), scansUsed: 0, saved: [], savedRecipes: [], photo: null, ingredients: [], basics: true, cuisine: 'mediterranean', diets: [], time: '30', recipes: [] };
 /** Sign-out clears the session and the cook in progress, never the saved dishes, Pro flag or scan count. */
 const endSession = (s: Persisted & Cook): Persisted & Cook => ({ ...s, signedIn: false, photo: null, ingredients: [], recipes: [] });
 const Ctx = createContext<Store | null>(null);
@@ -38,14 +38,19 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   }, []);
   useEffect(() => {
     if (!ready) return;
-    const { signedIn, pro, scansUsed, saved, savedRecipes } = state;
-    AsyncStorage.setItem(KEY, JSON.stringify({ signedIn, pro, scansUsed, saved, savedRecipes })).catch(() => {});
+    const { signedIn, pro, tier, month, scansUsed, saved, savedRecipes } = state;
+    AsyncStorage.setItem(KEY, JSON.stringify({ signedIn, pro, tier, month, scansUsed, saved, savedRecipes })).catch(() => {});
   }, [ready, state]);
-  const value = useMemo<Store>(() => ({
-    ...state, ready,
+  const value = useMemo<Store>(() => {
+    // Paid plans count scans per calendar month: a new month starts the count again.
+    const used = state.pro && state.month !== monthKey() ? 0 : state.scansUsed;
+    const cap = !state.pro ? FREE_SCANS : state.tier ? TIERS[state.tier].scans : null; // null = unlimited
+    const scansLeft = cap === null ? Infinity : Math.max(0, cap - used);
+    return {
+    ...state, ready, scansUsed: used,
     allRecipes: [...state.recipes, ...state.savedRecipes.filter((q) => !state.recipes.some((x) => x.id === q.id))],
-    canScan: state.pro || state.scansUsed < FREE_SCANS,
-    scansLeft: Math.max(0, FREE_SCANS - state.scansUsed),
+    canScan: scansLeft > 0,
+    scansLeft,
     set: (p) => setState((s) => ({ ...s, ...p })),
     toggleIngredient: (id) => setState((s) => ({ ...s, ingredients: s.ingredients.map((i) => (i.id === id ? { ...i, selected: !i.selected } : i)) })),
     addIngredient: (name) => setState((s) => {
@@ -61,7 +66,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       return { ...s, saved: [...s.saved, id], savedRecipes: recipe ? [...s.savedRecipes.filter((q) => q.id !== id), recipe] : s.savedRecipes };
     }),
     signOut: () => { supabase?.auth.signOut().catch(() => {}); setState(endSession); },
-  }), [state, ready]);
+  }; }, [state, ready]);
   return <Ctx value={value}>{children}</Ctx>;
 }
 export function useStore() {

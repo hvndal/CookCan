@@ -87,16 +87,22 @@
   "unlock": {
     "lead": "Este foi o teu último scan grátis.",
     "poster": "Não pares agora.",
-    "body": "Passa a Pro e tem scans e receitas ilimitados. Sem anúncios.",
+    "body": "Escolha o plano que se adapta à frequência com que cozinha. Sem anúncios.",
     "b2": "Todas as cozinhas e dietas, na tua língua",
     "b3": "Guarda favoritas e cozinha passo a passo",
     "notYetTitle": "As subscrições abrem em breve",
-    "notYetBody": "As compras ainda não estão disponíveis nesta versão. Não foi cobrado nada."
+    "notYetBody": "As compras ainda não estão disponíveis nesta versão. Não foi cobrado nada.",
+    "scansMonth": "{{n}} digitalizações por mês",
+    "unlimitedScans": "Digitalizações ilimitadas",
+    "popular": "O mais popular",
+    "leadQuota": "Já usou as digitalizações deste mês.",
+    "b1": "Escrever os ingredientes não gasta digitalizações"
   },
   "you": {
     "languageNote": "Altera nas Definições do iPhone",
     "signOut": "Terminar sessão",
-    "delete": "Eliminar conta"
+    "delete": "Eliminar conta",
+    "monthLeft": "Digitalizações restantes este mês: {{n}}"
   },
   "common": {
     "failed": "Não funcionou. Tenta outra vez.",

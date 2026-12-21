@@ -183,8 +183,8 @@
   "unlock": {
     "lead": "C’était ton dernier scan gratuit.",
     "poster": "Reste en cuisine.",
-    "body": "Passe à Pro pour des scans et des recettes en illimité. Sans pub.",
-    "b1": "Scans et recettes illimités",
+    "body": "Choisis la formule qui correspond à ta façon de cuisiner. Sans pub.",
+    "b1": "Saisir tes ingrédients ne consomme aucun scan",
     "b2": "Toutes les cuisines et tous les régimes, dans ta langue",
     "b3": "Enregistre tes favoris et cuisine pas à pas",
     "restore": "Restaurer les achats",
@@ -207,7 +207,11 @@
     "close": "Fermer",
     "plans": "Choisis une formule",
     "notYetTitle": "Les abonnements arrivent bientôt",
-    "notYetBody": "Les achats ne sont pas encore disponibles dans cette version. Rien n’a été débité."
+    "notYetBody": "Les achats ne sont pas encore disponibles dans cette version. Rien n’a été débité.",
+    "scansMonth": "{{n}} scans par mois",
+    "unlimitedScans": "Scans illimités",
+    "popular": "Le plus populaire",
+    "leadQuota": "Tu as utilisé les scans de ce mois-ci."
   },
   "you": {
     "title": "Profil",
@@ -233,7 +237,8 @@
     "dangerZone": "Actions du compte",
     "scansLeft_many": "{{count}} scans gratuits restants",
     "scansLeft_one": "{{count}} scan gratuit restant",
-    "scansLeft_other": "{{count}} scans gratuits restants"
+    "scansLeft_other": "{{count}} scans gratuits restants",
+    "monthLeft": "Scans restants ce mois-ci : {{n}}"
   },
   "common": {
     "failed": "Ça n’a pas fonctionné. Réessaie.",

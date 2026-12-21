@@ -173,8 +173,8 @@
   "unlock": {
     "lead": "Det var din sidste gratis scanning.",
     "poster": "Lav mad videre.",
-    "body": "Opgrader til Pro, og få ubegrænsede scanninger og opskrifter. Ingen reklamer.",
-    "b1": "Ubegrænsede scanninger og opskrifter",
+    "body": "Vælg den plan, der passer til, hvor ofte du laver mad. Ingen reklamer.",
+    "b1": "At skrive ingredienser bruger ingen scanninger",
     "b2": "Alle køkkener og kostformer – på dit sprog",
     "b3": "Gem favoritter, og lav mad trin for trin",
     "restore": "Gendan køb",
@@ -197,7 +197,11 @@
     "close": "Luk",
     "plans": "Vælg en plan",
     "notYetTitle": "Abonnementer åbner snart",
-    "notYetBody": "Køb er ikke tilgængelige i denne version endnu. Der er ikke trukket noget."
+    "notYetBody": "Køb er ikke tilgængelige i denne version endnu. Der er ikke trukket noget.",
+    "scansMonth": "{{n}} scanninger om måneden",
+    "unlimitedScans": "Ubegrænset scanning",
+    "popular": "Mest populær",
+    "leadQuota": "Du har brugt denne måneds scanninger."
   },
   "you": {
     "title": "Dig",
@@ -222,7 +226,8 @@
     "signedIn": "Logget ind",
     "dangerZone": "Kontohandlinger",
     "scansLeft_one": "{{count}} gratis scanning tilbage",
-    "scansLeft_other": "{{count}} gratis scanninger tilbage"
+    "scansLeft_other": "{{count}} gratis scanninger tilbage",
+    "monthLeft": "Scanninger tilbage denne måned: {{n}}"
   },
   "common": {
     "failed": "Det lykkedes ikke. Prøv igen.",

@@ -193,8 +193,8 @@
   "unlock": {
     "lead": "To je bilo tvoje zadnje brezplačno skeniranje.",
     "poster": "Kuhaj naprej.",
-    "body": "Preklopi na Pro za neomejeno skeniranje in recepte. Brez oglasov.",
-    "b1": "Neomejeno skeniranje in recepti",
+    "body": "Izberite paket, ki ustreza vašemu kuhanju. Brez oglasov.",
+    "b1": "Vnos sestavin ne porabi skeniranj",
     "b2": "Vse kuhinje in načini prehrane, v tvojem jeziku",
     "b3": "Shrani priljubljene in kuhaj korak za korakom",
     "restore": "Obnovi nakupe",
@@ -217,7 +217,11 @@
     "close": "Zapri",
     "plans": "Izberi paket",
     "notYetTitle": "Naročnine kmalu",
-    "notYetBody": "Nakupi v tej različici še niso na voljo. Nič ni bilo zaračunano."
+    "notYetBody": "Nakupi v tej različici še niso na voljo. Nič ni bilo zaračunano.",
+    "scansMonth": "{{n}} skeniranj na mesec",
+    "unlimitedScans": "Neomejeno skeniranje",
+    "popular": "Najbolj priljubljeno",
+    "leadQuota": "Skeniranja za ta mesec ste porabili."
   },
   "you": {
     "title": "Profil",
@@ -244,7 +248,8 @@
     "scansLeft_few": "Še {{count}} brezplačna skeniranja",
     "scansLeft_one": "Še {{count}} brezplačno skeniranje",
     "scansLeft_two": "Še {{count}} brezplačni skeniranji",
-    "scansLeft_other": "Še {{count}} brezplačnih skeniranj"
+    "scansLeft_other": "Še {{count}} brezplačnih skeniranj",
+    "monthLeft": "Preostala skeniranja ta mesec: {{n}}"
   },
   "common": {
     "failed": "Ni uspelo. Poskusi znova.",

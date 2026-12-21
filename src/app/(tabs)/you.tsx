@@ -5,7 +5,7 @@ import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Alert, type ColorValue, I18nManager, Linking, Platform, Pressable, ScrollView, View } from 'react-native';
 
-import { FREE_SCANS, LEGAL, PLANS } from '@/lib/data';
+import { FREE_SCANS, LEGAL, PRICES, TIERS } from '@/lib/data';
 import { useStore } from '@/lib/store';
 import { supabase } from '@/lib/supabase';
 import { Button, Headline, Screen, Txt } from '@/ui/kit';
@@ -57,7 +57,7 @@ function Item({ Icon, tone = 'sand', label, note, value, onPress, last, danger, 
 
 export default function You() {
   const { t, i18n } = useTranslation();
-  const { pro, signedIn, scansLeft, signOut } = useStore();
+  const { pro, tier, signedIn, scansLeft, signOut } = useStore();
   /** The language's own name ("Deutsch"), not its tag; falls back to the tag where Intl.DisplayNames is missing. */
   const langName = (() => {
     try { const n = new Intl.DisplayNames([i18n.language], { type: 'language' }).of(i18n.language); return n ? n.charAt(0).toLocaleUpperCase(i18n.language) + n.slice(1) : i18n.language; }
@@ -80,7 +80,7 @@ export default function You() {
 
         <Group title={t('you.subscription')}>
           {pro ? (
-            <Item Icon={Sparkles} tone="herb" label={t('you.proActive')} note={t('you.proNote')} last
+            <Item Icon={Sparkles} tone="herb" label={tier ? `CookCan ${TIERS[tier].name}` : t('you.proActive')} note={tier && TIERS[tier].scans !== null ? t('you.monthLeft', { n: scansLeft }) : t('unlock.unlimitedScans')} last
               value={undefined} chevron={false} />
           ) : (
             <View style={{ padding: s.lg, gap: s.md }}>
@@ -95,7 +95,7 @@ export default function You() {
                 style={{ height: 8, borderRadius: 4, backgroundColor: c.sand, overflow: 'hidden' }}>
                 <View style={{ width: `${(used / FREE_SCANS) * 100}%`, height: 8, borderRadius: 4, backgroundColor: c.raspberry }} />
               </View>
-              <Txt v="caption" color={c.muted}>{t('you.upgradeNote', { price: PLANS.yearly.perMonth })}</Txt>
+              <Txt v="caption" color={c.muted}>{t('you.upgradeNote', { price: PRICES.cook.yearly.perMonth })}</Txt>
               <Button label={t('you.upgrade')} onPress={() => router.push('/unlock')} />
             </View>
           )}

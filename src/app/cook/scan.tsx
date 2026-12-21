@@ -13,6 +13,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { detectIngredients, ServerRefusal } from '@/lib/ai';
 import type { Ingredient } from '@/lib/data';
+import { monthKey } from '@/lib/data';
 import { useStore } from '@/lib/store';
 import { CornerBrackets, GlassCircle, Shutter } from '@/ui/camera-bits';
 import { Button, Row, Txt } from '@/ui/kit';
@@ -75,7 +76,7 @@ function Sweep({ reduced }: { reduced: boolean }) {
 
 export default function Scan() {
   const { t, i18n } = useTranslation();
-  const { set, scansUsed, pro, signOut } = useStore();
+  const { set, scansUsed, signOut } = useStore();
   const reduced = useReducedMotion();
   const typeIt = () => { set({ photo: null, ingredients: [], recipes: [] }); router.replace({ pathname: '/cook/fix', params: { from: 'scan' } }); };
   const cam = useRef<CameraView>(null);
@@ -114,7 +115,7 @@ export default function Scan() {
     try {
       const { ingredients, usage } = await detectIngredients(uri, i18n.language);
       // The server's count is the truth when there is one; otherwise count on the phone.
-      set({ photo: uri, ingredients, ...(usage ?? { scansUsed: pro ? scansUsed : scansUsed + 1 }) });
+      set({ photo: uri, ingredients, ...(usage ?? { scansUsed: scansUsed + 1 }), month: monthKey() });
       if (!alive.current) return;
       setFound(ingredients.slice(0, 8));
       setPhase('found');

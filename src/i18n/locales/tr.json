@@ -173,8 +173,8 @@
   "unlock": {
     "lead": "Bu, son ücretsiz taramandı.",
     "poster": "Pişirmeye devam.",
-    "body": "Sınırsız tarama ve tarif için Pro’ya geç. Reklam yok.",
-    "b1": "Sınırsız tarama ve tarif",
+    "body": "Ne sıklıkla yemek yaptığına uygun planı seç. Reklamsız.",
+    "b1": "Malzemeleri yazmak tarama hakkı harcamaz",
     "b2": "Her mutfak ve beslenme tarzı, kendi dilinde",
     "b3": "Favorilerini kaydet, adım adım pişir",
     "restore": "Satın alımları geri yükle",
@@ -197,7 +197,11 @@
     "close": "Kapat",
     "plans": "Bir plan seç",
     "notYetTitle": "Abonelikler yakında açılıyor",
-    "notYetBody": "Satın alma bu sürümde henüz kullanılamıyor. Hiçbir ücret alınmadı."
+    "notYetBody": "Satın alma bu sürümde henüz kullanılamıyor. Hiçbir ücret alınmadı.",
+    "scansMonth": "Ayda {{n}} tarama",
+    "unlimitedScans": "Sınırsız tarama",
+    "popular": "En popüler",
+    "leadQuota": "Bu ayki taramalarını kullandın."
   },
   "you": {
     "title": "Profil",
@@ -222,7 +226,8 @@
     "signedIn": "Giriş yapıldı",
     "dangerZone": "Hesap işlemleri",
     "scansLeft_one": "{{count}} ücretsiz tarama kaldı",
-    "scansLeft_other": "{{count}} ücretsiz tarama kaldı"
+    "scansLeft_other": "{{count}} ücretsiz tarama kaldı",
+    "monthLeft": "Bu ay kalan tarama: {{n}}"
   },
   "common": {
     "failed": "Bu olmadı. Lütfen tekrar dene.",

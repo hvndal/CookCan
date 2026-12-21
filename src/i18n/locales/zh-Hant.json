@@ -163,8 +163,8 @@
   "unlock": {
     "lead": "免費掃描已用完。",
     "poster": "繼續下廚吧。",
-    "body": "升級 Pro，掃描和食譜無限使用，沒有廣告。",
-    "b1": "無限次掃描與食譜",
+    "body": "選擇適合你下廚頻率的方案。無廣告。",
+    "b1": "手動輸入食材不會消耗掃描次數",
     "b2": "各種料理風格與飲食偏好，以你的語言呈現",
     "b3": "收藏喜愛的食譜，一步步跟著做",
     "restore": "回復購買項目",
@@ -187,7 +187,11 @@
     "close": "關閉",
     "plans": "選擇方案",
     "notYetTitle": "訂閱即將開放",
-    "notYetBody": "此版本尚未開放購買，未產生任何扣款。"
+    "notYetBody": "此版本尚未開放購買，未產生任何扣款。",
+    "scansMonth": "每月 {{n}} 次掃描",
+    "unlimitedScans": "無限次掃描",
+    "popular": "最受歡迎",
+    "leadQuota": "本月的掃描次數已用完。"
   },
   "you": {
     "title": "我的",
@@ -211,7 +215,8 @@
     "legal": "關於",
     "signedIn": "已登入",
     "dangerZone": "帳號操作",
-    "scansLeft_other": "還剩 {{count}} 次免費掃描"
+    "scansLeft_other": "還剩 {{count}} 次免費掃描",
+    "monthLeft": "本月剩餘掃描次數：{{n}}"
   },
   "common": {
     "failed": "出了點問題，請再試一次。",

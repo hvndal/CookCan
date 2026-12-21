@@ -183,8 +183,8 @@
   "unlock": {
     "lead": "Esse foi seu último scan grátis.",
     "poster": "Siga cozinhando.",
-    "body": "Vire Pro e tenha scans e receitas ilimitados. Sem anúncios.",
-    "b1": "Scans e receitas ilimitados",
+    "body": "Escolha o plano que combina com a frequência com que você cozinha. Sem anúncios.",
+    "b1": "Digitar os ingredientes não gasta escaneamentos",
     "b2": "Todas as culinárias e dietas, no seu idioma",
     "b3": "Salve favoritas e cozinhe passo a passo",
     "restore": "Restaurar compras",
@@ -207,7 +207,11 @@
     "close": "Fechar",
     "plans": "Escolha um plano",
     "notYetTitle": "As assinaturas abrem em breve",
-    "notYetBody": "As compras ainda não estão disponíveis nesta versão. Nada foi cobrado."
+    "notYetBody": "As compras ainda não estão disponíveis nesta versão. Nada foi cobrado.",
+    "scansMonth": "{{n}} escaneamentos por mês",
+    "unlimitedScans": "Escaneamentos ilimitados",
+    "popular": "Mais popular",
+    "leadQuota": "Você usou os escaneamentos deste mês."
   },
   "you": {
     "title": "Perfil",
@@ -233,7 +237,8 @@
     "dangerZone": "Ações da conta",
     "scansLeft_many": "{{count}} scans grátis restantes",
     "scansLeft_one": "{{count}} scan grátis restante",
-    "scansLeft_other": "{{count}} scans grátis restantes"
+    "scansLeft_other": "{{count}} scans grátis restantes",
+    "monthLeft": "Escaneamentos restantes neste mês: {{n}}"
   },
   "common": {
     "failed": "Não deu certo. Tente de novo.",

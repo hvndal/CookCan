@@ -183,8 +183,8 @@
   "unlock": {
     "lead": "Aquest era l’últim escaneig gratis.",
     "poster": "Continua cuinant.",
-    "body": "Fes-te Pro i tindràs escanejos i receptes il·limitats. Sense anuncis.",
-    "b1": "Escanejos i receptes il·limitats",
+    "body": "Tria el pla que s’ajusti a com cuines. Sense anuncis.",
+    "b1": "Escriure els ingredients no gasta cap escaneig",
     "b2": "Totes les cuines i dietes, en la teva llengua",
     "b3": "Desa les preferides i cuina pas a pas",
     "restore": "Restaura les compres",
@@ -207,7 +207,11 @@
     "close": "Tanca",
     "plans": "Tria un pla",
     "notYetTitle": "Les subscripcions s’obriran aviat",
-    "notYetBody": "Les compres encara no estan disponibles en aquesta versió. No s’ha cobrat res."
+    "notYetBody": "Les compres encara no estan disponibles en aquesta versió. No s’ha cobrat res.",
+    "scansMonth": "{{n}} escanejos al mes",
+    "unlimitedScans": "Escanejos il·limitats",
+    "popular": "El més popular",
+    "leadQuota": "Has fet servir els escanejos d’aquest mes."
   },
   "you": {
     "title": "Perfil",
@@ -233,7 +237,8 @@
     "dangerZone": "Accions del compte",
     "scansLeft_many": "Et queden {{count}} escaneigs gratis",
     "scansLeft_one": "Et queda {{count}} escaneig gratis",
-    "scansLeft_other": "Et queden {{count}} escaneigs gratis"
+    "scansLeft_other": "Et queden {{count}} escaneigs gratis",
+    "monthLeft": "Escanejos que et queden aquest mes: {{n}}"
   },
   "common": {
     "failed": "No ha funcionat. Torna-ho a provar.",

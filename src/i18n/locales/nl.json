@@ -173,8 +173,8 @@
   "unlock": {
     "lead": "Dat was je laatste gratis scan.",
     "poster": "Blijf koken.",
-    "body": "Ga voor Pro: onbeperkt scans en recepten. Geen advertenties.",
-    "b1": "Onbeperkt scans en recepten",
+    "body": "Kies het abonnement dat past bij hoe vaak je kookt. Geen advertenties.",
+    "b1": "Ingrediënten typen kost geen scan",
     "b2": "Elke keuken en elk dieet, in jouw taal",
     "b3": "Bewaar favorieten en kook stap voor stap",
     "restore": "Aankopen herstellen",
@@ -197,7 +197,11 @@
     "close": "Sluiten",
     "plans": "Kies een abonnement",
     "notYetTitle": "Abonnementen openen binnenkort",
-    "notYetBody": "Aankopen zijn in deze versie nog niet beschikbaar. Er is niets afgeschreven."
+    "notYetBody": "Aankopen zijn in deze versie nog niet beschikbaar. Er is niets afgeschreven.",
+    "scansMonth": "{{n}} scans per maand",
+    "unlimitedScans": "Onbeperkt scannen",
+    "popular": "Meest gekozen",
+    "leadQuota": "Je hebt de scans van deze maand gebruikt."
   },
   "you": {
     "title": "Profiel",
@@ -222,7 +226,8 @@
     "signedIn": "Ingelogd",
     "dangerZone": "Accountacties",
     "scansLeft_one": "Nog {{count}} gratis scan",
-    "scansLeft_other": "Nog {{count}} gratis scans"
+    "scansLeft_other": "Nog {{count}} gratis scans",
+    "monthLeft": "Resterende scans deze maand: {{n}}"
   },
   "common": {
     "failed": "Dat is niet gelukt. Probeer het opnieuw.",

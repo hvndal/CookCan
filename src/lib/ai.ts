@@ -1,6 +1,6 @@
 import { Platform } from 'react-native';
 
-import type { Ingredient, Recipe } from './data';
+import type { Ingredient, Recipe, TierKey } from './data';
 import { accessToken } from './supabase';
 
 /**
@@ -13,7 +13,7 @@ const API = process.env.EXPO_PUBLIC_API_URL ?? (Platform.OS === 'web' ? '' : nul
 export class ServerRefusal extends Error {
   constructor(public status: number, public usage?: Usage) { super(`Server answered ${status}`); }
 }
-export type Usage = { scansUsed: number; pro: boolean };
+export type Usage = { scansUsed: number; pro: boolean; tier: TierKey | null };
 
 /** A stuck model call must not hold the "looking" and "thinking" screens forever: give up after 45 s (AbortController, as Hermes may lack AbortSignal.timeout). */
 const TIMEOUT_MS = 45000;

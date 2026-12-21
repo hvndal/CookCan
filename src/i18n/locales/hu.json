@@ -173,8 +173,8 @@
   "unlock": {
     "lead": "Ez volt az utolsó ingyenes szkennelésed.",
     "poster": "Főzz tovább.",
-    "body": "Válts Pro-ra a korlátlan szkennelésért és receptekért. Reklámok nélkül.",
-    "b1": "Korlátlan szkennelés és recept",
+    "body": "Válaszd azt a csomagot, amelyik illik a főzési szokásaidhoz. Reklámok nélkül.",
+    "b1": "A hozzávalók beírása nem fogyaszt szkennelést",
     "b2": "Minden konyha és étrend, a saját nyelveden",
     "b3": "Mentsd el a kedvenceidet, és főzz lépésről lépésre",
     "restore": "Vásárlások visszaállítása",
@@ -197,7 +197,11 @@
     "close": "Bezárás",
     "plans": "Válassz csomagot",
     "notYetTitle": "Hamarosan indulnak az előfizetések",
-    "notYetBody": "A vásárlás ebben a verzióban még nem érhető el. Nem történt terhelés."
+    "notYetBody": "A vásárlás ebben a verzióban még nem érhető el. Nem történt terhelés.",
+    "scansMonth": "{{n}} szkennelés havonta",
+    "unlimitedScans": "Korlátlan szkennelés",
+    "popular": "Legnépszerűbb",
+    "leadQuota": "Elhasználtad a havi szkenneléseidet."
   },
   "you": {
     "title": "Profil",
@@ -222,7 +226,8 @@
     "signedIn": "Bejelentkezve",
     "dangerZone": "Fiókműveletek",
     "scansLeft_one": "Még {{count}} ingyenes szkennelés",
-    "scansLeft_other": "Még {{count}} ingyenes szkennelés"
+    "scansLeft_other": "Még {{count}} ingyenes szkennelés",
+    "monthLeft": "Hátralévő szkennelések ebben a hónapban: {{n}}"
   },
   "common": {
     "failed": "Ez nem sikerült. Próbáld újra.",

@@ -163,8 +163,8 @@
   "unlock": {
     "lead": "免费扫描已用完。",
     "poster": "继续下厨吧。",
-    "body": "升级 Pro，扫描和食谱无限畅享，没有广告。",
-    "b1": "无限次扫描与食谱",
+    "body": "选择适合你下厨频率的方案。无广告。",
+    "b1": "手动输入食材不会消耗扫描次数",
     "b2": "各种菜系和饮食偏好，用你的语言呈现",
     "b3": "收藏喜欢的食谱，一步步跟着做",
     "restore": "恢复购买",
@@ -187,7 +187,11 @@
     "close": "关闭",
     "plans": "选择方案",
     "notYetTitle": "订阅即将开放",
-    "notYetBody": "此版本暂不支持购买，未产生任何扣款。"
+    "notYetBody": "此版本暂不支持购买，未产生任何扣款。",
+    "scansMonth": "每月 {{n}} 次扫描",
+    "unlimitedScans": "无限次扫描",
+    "popular": "最受欢迎",
+    "leadQuota": "本月的扫描次数已用完。"
   },
   "you": {
     "title": "我的",
@@ -211,7 +215,8 @@
     "legal": "关于",
     "signedIn": "已登录",
     "dangerZone": "账户操作",
-    "scansLeft_other": "还剩 {{count}} 次免费扫描"
+    "scansLeft_other": "还剩 {{count}} 次免费扫描",
+    "monthLeft": "本月剩余扫描次数：{{n}}"
   },
   "common": {
     "failed": "出了点问题，请再试一次。",

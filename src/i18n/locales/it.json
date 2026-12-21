@@ -183,8 +183,8 @@
   "unlock": {
     "lead": "Era la tua ultima scansione gratuita.",
     "poster": "Resta ai fornelli.",
-    "body": "Passa a Pro per scansioni e ricette illimitate. Senza pubblicità.",
-    "b1": "Scansioni e ricette illimitate",
+    "body": "Scegli il piano più adatto a quanto cucini. Senza pubblicità.",
+    "b1": "Scrivere gli ingredienti non consuma scansioni",
     "b2": "Tutte le cucine e le diete, nella tua lingua",
     "b3": "Salva i preferiti e cucina passo dopo passo",
     "restore": "Ripristina acquisti",
@@ -207,7 +207,11 @@
     "close": "Chiudi",
     "plans": "Scegli un piano",
     "notYetTitle": "Gli abbonamenti arrivano presto",
-    "notYetBody": "Gli acquisti non sono ancora disponibili in questa versione. Non è stato addebitato nulla."
+    "notYetBody": "Gli acquisti non sono ancora disponibili in questa versione. Non è stato addebitato nulla.",
+    "scansMonth": "{{n}} scansioni al mese",
+    "unlimitedScans": "Scansioni illimitate",
+    "popular": "Il più popolare",
+    "leadQuota": "Hai usato le scansioni di questo mese."
   },
   "you": {
     "title": "Profilo",
@@ -233,7 +237,8 @@
     "dangerZone": "Azioni dell’account",
     "scansLeft_many": "{{count}} scansioni gratuite rimaste",
     "scansLeft_one": "{{count}} scansione gratuita rimasta",
-    "scansLeft_other": "{{count}} scansioni gratuite rimaste"
+    "scansLeft_other": "{{count}} scansioni gratuite rimaste",
+    "monthLeft": "Scansioni rimaste questo mese: {{n}}"
   },
   "common": {
     "failed": "Non ha funzionato. Riprova.",

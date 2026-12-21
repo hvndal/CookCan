@@ -173,8 +173,8 @@
   "unlock": {
     "lead": "Se oli viimeinen ilmainen skannauksesi.",
     "poster": "Jatka kokkaamista.",
-    "body": "Hanki Pro, niin saat rajattomasti skannauksia ja reseptejä. Ei mainoksia.",
-    "b1": "Rajattomasti skannauksia ja reseptejä",
+    "body": "Valitse suunnitelma, joka sopii ruoanlaittotahtiisi. Ei mainoksia.",
+    "b1": "Ainesosien kirjoittaminen ei kuluta skannauksia",
     "b2": "Kaikki keittiöt ja ruokavaliot omalla kielelläsi",
     "b3": "Tallenna suosikit ja kokkaa vaihe vaiheelta",
     "restore": "Palauta ostot",
@@ -197,7 +197,11 @@
     "close": "Sulje",
     "plans": "Valitse tilaus",
     "notYetTitle": "Tilaukset avautuvat pian",
-    "notYetBody": "Ostokset eivät ole vielä käytettävissä tässä versiossa. Mitään ei veloitettu."
+    "notYetBody": "Ostokset eivät ole vielä käytettävissä tässä versiossa. Mitään ei veloitettu.",
+    "scansMonth": "{{n}} skannausta kuukaudessa",
+    "unlimitedScans": "Rajattomat skannaukset",
+    "popular": "Suosituin",
+    "leadQuota": "Tämän kuun skannaukset on käytetty."
   },
   "you": {
     "title": "Profiili",
@@ -222,7 +226,8 @@
     "signedIn": "Kirjautunut sisään",
     "dangerZone": "Tilin toiminnot",
     "scansLeft_one": "{{count}} ilmainen skannaus jäljellä",
-    "scansLeft_other": "{{count}} ilmaista skannausta jäljellä"
+    "scansLeft_other": "{{count}} ilmaista skannausta jäljellä",
+    "monthLeft": "Skannauksia jäljellä tässä kuussa: {{n}}"
   },
   "common": {
     "failed": "Se ei onnistunut. Yritä uudelleen.",
