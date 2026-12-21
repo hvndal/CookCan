@@ -201,7 +201,8 @@
     "scansMonth": "{{n}} skanningar i månaden",
     "unlimitedScans": "Obegränsad skanning",
     "popular": "Mest populär",
-    "leadQuota": "Du har använt månadens skanningar."
+    "leadQuota": "Du har använt månadens skanningar.",
+    "done": "Klart"
   },
   "you": {
     "title": "Du",
@@ -234,7 +235,8 @@
     "back": "Tillbaka",
     "close": "Stäng",
     "save": "Spara",
-    "share": "Dela"
+    "share": "Dela",
+    "loading": "Laddar"
   },
   "saved": {
     "emptyTitle": "Inget sparat än",

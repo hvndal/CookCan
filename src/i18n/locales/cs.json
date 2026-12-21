@@ -221,7 +221,8 @@
     "scansMonth": "{{n}} skenů měsíčně",
     "unlimitedScans": "Neomezené skenování",
     "popular": "Nejoblíbenější",
-    "leadQuota": "Vyčerpali jste skeny na tento měsíc."
+    "leadQuota": "Vyčerpali jste skeny na tento měsíc.",
+    "done": "Hotovo"
   },
   "you": {
     "title": "Profil",
@@ -256,7 +257,8 @@
     "back": "Zpět",
     "close": "Zavřít",
     "save": "Uložit",
-    "share": "Sdílet"
+    "share": "Sdílet",
+    "loading": "Načítání"
   },
   "saved": {
     "emptyTitle": "Zatím nic uloženo",

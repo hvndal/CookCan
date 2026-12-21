@@ -13,15 +13,16 @@ export const dyn = (light: string, dark: string): ColorValue => (Platform.OS ===
 export const c = {
   // Brand (identical in both appearances)
   pink: '#F17D95', wine: '#5E1229', white: '#FFFFFF',
-  butter: '#F3C969', tomato: '#D4382C', cobalt: '#2747B5',
+  butter: '#EDB63A', tomato: '#D4382C', cobalt: '#2747B5',
   // Accent for text, icons and thin strokes. Lifts in dark for contrast (>= 5:1 on page, surface and blush).
   raspberry: dyn('#A8324F', '#EE7C98'),
   // Accent for filled shapes that carry white content. White on it is 6.5:1 light, 4.75:1 dark.
   raspberryFill: dyn('#A8324F', '#C8416A'),
   blush: dyn('#FCE4E9', '#43202B'),
   herb: dyn('#55633F', '#A9BC86'), herbDeep: dyn('#3F4B2D', '#C5D6A4'), herbTint: dyn('#E4EAD6', '#2A3322'),
-  butterTint: dyn('#FBEBC8', '#3D3017'), butterDeep: dyn('#74540F', '#E8C170'),
-  cream: dyn('#FAF3E8', '#1A1012'), sand: dyn('#F1E6D4', '#2F2024'), surface: dyn('#FFFBF5', '#26191C'), line: dyn('#EADFCC', '#3A292D'),
+  butterTint: dyn('#F7DC8A', '#3D3017'), butterDeep: dyn('#6B4C0B', '#E8C170'),
+  // Warm butter-and-saffron page tones (think egg yolk, honey, a pat of butter), lifted from the old oat.
+  cream: dyn('#FBEFCB', '#1A1012'), sand: dyn('#F4E1AA', '#2F2024'), surface: dyn('#FFF9E6', '#26191C'), line: dyn('#E8D59B', '#3A292D'),
   ink: dyn('#2B1E20', '#F6ECDD'), muted: dyn('#6B5557', '#B9A3A6'),
 } as const;
 
@@ -31,7 +32,7 @@ export const fixed = {
   onPhotoSoft: 'rgba(250,243,232,0.86)',
   inkOnLight: '#2B1E20',     // ink on a pill that stays light
   raspberryOnLight: '#A8324F',
-  pageLight: '#FAF3E8', pageDark: '#1A1012',
+  pageLight: '#FBEFCB', pageDark: '#1A1012',
 } as const;
 export const s = { xs: 4, sm: 8, md: 12, lg: 16, xl: 20, xxl: 24, xxxl: 32 } as const;
 export const r = { sm: 12, md: 16, lg: 24, xl: 32, pill: 999 } as const;

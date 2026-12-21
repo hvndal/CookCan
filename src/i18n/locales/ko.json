@@ -191,7 +191,8 @@
     "scansMonth": "월 {{n}}회 스캔",
     "unlimitedScans": "무제한 스캔",
     "popular": "가장 인기",
-    "leadQuota": "이번 달 스캔을 모두 사용했어요."
+    "leadQuota": "이번 달 스캔을 모두 사용했어요.",
+    "done": "완료"
   },
   "you": {
     "title": "마이",
@@ -223,7 +224,8 @@
     "back": "뒤로",
     "close": "닫기",
     "save": "저장",
-    "share": "공유"
+    "share": "공유",
+    "loading": "불러오는 중"
   },
   "saved": {
     "emptyTitle": "아직 저장한 게 없어요",

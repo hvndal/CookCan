@@ -201,7 +201,8 @@
     "scansMonth": "{{n}} scans per maand",
     "unlimitedScans": "Onbeperkt scannen",
     "popular": "Meest gekozen",
-    "leadQuota": "Je hebt de scans van deze maand gebruikt."
+    "leadQuota": "Je hebt de scans van deze maand gebruikt.",
+    "done": "Klaar"
   },
   "you": {
     "title": "Profiel",
@@ -234,7 +235,8 @@
     "back": "Terug",
     "close": "Sluiten",
     "save": "Bewaren",
-    "share": "Delen"
+    "share": "Delen",
+    "loading": "Laden"
   },
   "saved": {
     "emptyTitle": "Nog niets bewaard",

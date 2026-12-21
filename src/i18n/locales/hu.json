@@ -201,7 +201,8 @@
     "scansMonth": "{{n}} szkennelés havonta",
     "unlimitedScans": "Korlátlan szkennelés",
     "popular": "Legnépszerűbb",
-    "leadQuota": "Elhasználtad a havi szkenneléseidet."
+    "leadQuota": "Elhasználtad a havi szkenneléseidet.",
+    "done": "Kész"
   },
   "you": {
     "title": "Profil",
@@ -234,7 +235,8 @@
     "back": "Vissza",
     "close": "Bezárás",
     "save": "Mentés",
-    "share": "Megosztás"
+    "share": "Megosztás",
+    "loading": "Betöltés"
   },
   "saved": {
     "emptyTitle": "Még nincs mentett recept",

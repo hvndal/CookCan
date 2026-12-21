@@ -8,6 +8,7 @@ import { useStore } from '@/lib/store';
 import { estimateDishes, IngredientTile, tileGap } from '@/ui/ingredients';
 import { Button, Headline, Row, Screen, Txt } from '@/ui/kit';
 import { Nav } from '@/ui/nav';
+import { PickSkeleton, useSettled } from '@/ui/skeleton';
 import { c, f, motion, r, s, shadow } from '@/ui/theme';
 
 export default function Pick() {
@@ -16,6 +17,7 @@ export default function Pick() {
   const { ingredients, toggleIngredient, basics, set } = useStore();
   const count = ingredients.filter((i) => i.selected).length;
   const dishes = estimateDishes(count);
+  const settled = useSettled(350);
   let n = 0;
   const group = (g: 'fresh' | 'fridge' | 'added', title: string) => {
     const items = ingredients.filter((i) => i.group === g);
@@ -31,6 +33,7 @@ export default function Pick() {
       </View>
     );
   };
+  if (!settled) return (<Screen pad={false}><ScrollView scrollEnabled={false} contentContainerStyle={{ padding: s.xxl, paddingTop: s.sm, gap: s.xl }}><Nav step={t('pick.step')} back={t('common.back')} /><PickSkeleton /></ScrollView></Screen>);
   return (
     <Screen pad={false}>
       <ScrollView contentContainerStyle={{ padding: s.xxl, paddingTop: s.sm, gap: s.xl }}>

@@ -191,7 +191,8 @@
     "scansMonth": "每月 {{n}} 次扫描",
     "unlimitedScans": "无限次扫描",
     "popular": "最受欢迎",
-    "leadQuota": "本月的扫描次数已用完。"
+    "leadQuota": "本月的扫描次数已用完。",
+    "done": "完成"
   },
   "you": {
     "title": "我的",
@@ -223,7 +224,8 @@
     "back": "返回",
     "close": "关闭",
     "save": "保存",
-    "share": "分享"
+    "share": "分享",
+    "loading": "加载中"
   },
   "saved": {
     "emptyTitle": "还没有收藏",

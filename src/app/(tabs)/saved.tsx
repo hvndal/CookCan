@@ -9,6 +9,7 @@ import Animated, { FadeInDown } from 'react-native-reanimated';
 
 import { TEXTURES } from '@/lib/data';
 import { useStore } from '@/lib/store';
+import { GridSkeleton, useSettled } from '@/ui/skeleton';
 import { Button, Headline, Row, Screen, Txt } from '@/ui/kit';
 import { c, fixed, motion, r, s, shadow } from '@/ui/theme';
 
@@ -20,6 +21,8 @@ export default function Saved() {
   const { width } = useWindowDimensions();
   const list = allRecipes.filter((x) => saved.includes(x.id));
   const cell = (Math.min(width, 560) - s.xxl * 2 - GAP) / 2;
+  const settled = useSettled();
+  if (!settled) return (<Screen pad={false}><ScrollView scrollEnabled={false} contentContainerStyle={{ padding: s.xxl }}><GridSkeleton /></ScrollView></Screen>);
   return (
     <Screen pad={false}>
       <ScrollView contentInsetAdjustmentBehavior="automatic" contentContainerStyle={{ flexGrow: 1, padding: s.xxl, paddingTop: s.xxl, gap: s.xl }}>

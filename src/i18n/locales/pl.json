@@ -221,7 +221,8 @@
     "scansMonth": "{{n}} skanów miesięcznie",
     "unlimitedScans": "Nielimitowane skanowanie",
     "popular": "Najpopularniejszy",
-    "leadQuota": "Wykorzystano skany z tego miesiąca."
+    "leadQuota": "Wykorzystano skany z tego miesiąca.",
+    "done": "Gotowe"
   },
   "you": {
     "title": "Profil",
@@ -256,7 +257,8 @@
     "back": "Wstecz",
     "close": "Zamknij",
     "save": "Zapisz",
-    "share": "Udostępnij"
+    "share": "Udostępnij",
+    "loading": "Ładowanie"
   },
   "saved": {
     "emptyTitle": "Nic jeszcze nie zapisano",

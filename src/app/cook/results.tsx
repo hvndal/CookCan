@@ -4,7 +4,7 @@ import { Plus, RotateCcw, SlidersHorizontal } from 'lucide-react-native';
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Pressable, ScrollView, View } from 'react-native';
-import Animated, { cancelAnimation, useAnimatedStyle, useReducedMotion, useSharedValue, withRepeat, withSequence, withTiming } from 'react-native-reanimated';
+import Animated from 'react-native-reanimated';
 
 import { usesMetric } from '@/i18n';
 import { ServerRefusal, suggestRecipes } from '@/lib/ai';
@@ -13,6 +13,7 @@ import { useStore } from '@/lib/store';
 import { Button, Headline, IconBtn, RecipeCard, Row, Screen, Tag, Txt } from '@/ui/kit';
 import { useCountUp, usePress, useRise } from '@/ui/motion';
 import { Nav } from '@/ui/nav';
+import { ListSkeleton } from '@/ui/skeleton';
 import { c, s, shadow } from '@/ui/theme';
 
 /** Lowercase, accent-free, singular words, so "Tomatoes" meets "cherry tomato". */
@@ -72,7 +73,7 @@ export default function Results() {
         {loading ? (
           <View style={{ gap: s.lg }}>
             <Txt v="lead" color={c.muted}>{t('results.thinking')}</Txt>
-            {[0, 1, 2].map((i) => <Skeleton key={i} />)}
+            <ListSkeleton />
           </View>
         ) : failed ? (
           <View style={{ paddingVertical: 72, alignItems: 'center', gap: s.xl }}>
@@ -134,22 +135,3 @@ function Unlock({ label, onPress }: { count: number; label: string; onPress: () 
 }
 
 /** Placeholder card that breathes while the recipes are being written (still when Reduce Motion is on). */
-function Skeleton() {
-  const calm = useReducedMotion();
-  const o = useSharedValue(calm ? 0.75 : 0.5);
-  useEffect(() => {
-    if (calm) return;
-    o.set(withRepeat(withSequence(withTiming(1, { duration: 800 }), withTiming(0.5, { duration: 800 })), -1));
-    return () => cancelAnimation(o);
-  }, [o, calm]);
-  const a = useAnimatedStyle(() => ({ opacity: o.get() }));
-  return (
-    <Animated.View style={[{ flexDirection: 'row', gap: s.md, padding: s.md, borderRadius: 24, backgroundColor: c.sand }, a]}>
-      <View style={{ width: 92, height: 92, borderRadius: 16, backgroundColor: c.line }} />
-      <View style={{ flex: 1, gap: s.sm, paddingTop: 4 }}>
-        <View style={{ height: 18, width: '80%', borderRadius: 9, backgroundColor: c.line }} />
-        <View style={{ height: 14, width: '45%', borderRadius: 7, backgroundColor: c.line }} />
-      </View>
-    </Animated.View>
-  );
-}

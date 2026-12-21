@@ -7,6 +7,7 @@ import { Alert, type ColorValue, I18nManager, Linking, Platform, Pressable, Scro
 
 import { FREE_SCANS, LEGAL, PRICES, TIERS } from '@/lib/data';
 import { useStore } from '@/lib/store';
+import { useSettled, YouSkeleton } from '@/ui/skeleton';
 import { supabase } from '@/lib/supabase';
 import { Button, Headline, Screen, Txt } from '@/ui/kit';
 import { c, s, shadow } from '@/ui/theme';
@@ -64,6 +65,7 @@ export default function You() {
     catch { return i18n.language; }
   })();
   const used = Math.min(FREE_SCANS, FREE_SCANS - scansLeft);
+  const settled = useSettled();
   const erase = () => Alert.alert(t('you.delete'), undefined, [
     { text: t('common.back'), style: 'cancel' },
     { text: t('you.delete'), style: 'destructive', onPress: async () => {
@@ -73,6 +75,7 @@ export default function You() {
       } catch { Alert.alert(t('common.failed')); }
     } },
   ]);
+  if (!settled) return (<Screen pad={false}><ScrollView scrollEnabled={false} contentContainerStyle={{ padding: s.xxl }}><YouSkeleton /></ScrollView></Screen>);
   return (
     <Screen pad={false}>
       <ScrollView contentInsetAdjustmentBehavior="automatic" showsVerticalScrollIndicator={false} contentContainerStyle={{ padding: s.xxl, gap: s.xl }}>

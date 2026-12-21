@@ -201,7 +201,8 @@
     "scansMonth": "{{n}} skannausta kuukaudessa",
     "unlimitedScans": "Rajattomat skannaukset",
     "popular": "Suosituin",
-    "leadQuota": "Tämän kuun skannaukset on käytetty."
+    "leadQuota": "Tämän kuun skannaukset on käytetty.",
+    "done": "Valmis"
   },
   "you": {
     "title": "Profiili",
@@ -234,7 +235,8 @@
     "back": "Takaisin",
     "close": "Sulje",
     "save": "Tallenna",
-    "share": "Jaa"
+    "share": "Jaa",
+    "loading": "Ladataan"
   },
   "saved": {
     "emptyTitle": "Ei vielä tallennettuja",

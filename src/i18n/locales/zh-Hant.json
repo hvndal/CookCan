@@ -191,7 +191,8 @@
     "scansMonth": "每月 {{n}} 次掃描",
     "unlimitedScans": "無限次掃描",
     "popular": "最受歡迎",
-    "leadQuota": "本月的掃描次數已用完。"
+    "leadQuota": "本月的掃描次數已用完。",
+    "done": "完成"
   },
   "you": {
     "title": "我的",
@@ -223,7 +224,8 @@
     "back": "返回",
     "close": "關閉",
     "save": "儲存",
-    "share": "分享"
+    "share": "分享",
+    "loading": "載入中"
   },
   "saved": {
     "emptyTitle": "還沒有收藏",

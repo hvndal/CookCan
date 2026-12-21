@@ -201,7 +201,8 @@
     "scansMonth": "{{n}} Scans pro Monat",
     "unlimitedScans": "Unbegrenzt scannen",
     "popular": "Am beliebtesten",
-    "leadQuota": "Du hast die Scans dieses Monats verbraucht."
+    "leadQuota": "Du hast die Scans dieses Monats verbraucht.",
+    "done": "Fertig"
   },
   "you": {
     "title": "Profil",
@@ -234,7 +235,8 @@
     "back": "Zurück",
     "close": "Schließen",
     "save": "Speichern",
-    "share": "Teilen"
+    "share": "Teilen",
+    "loading": "Lädt"
   },
   "saved": {
     "emptyTitle": "Noch nichts gespeichert",

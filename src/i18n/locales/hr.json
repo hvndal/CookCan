@@ -211,7 +211,8 @@
     "scansMonth": "{{n}} skeniranja mjesečno",
     "unlimitedScans": "Neograničeno skeniranje",
     "popular": "Najpopularnije",
-    "leadQuota": "Iskoristio si skeniranja za ovaj mjesec."
+    "leadQuota": "Iskoristio si skeniranja za ovaj mjesec.",
+    "done": "Gotovo"
   },
   "you": {
     "title": "Profil",
@@ -245,7 +246,8 @@
     "back": "Natrag",
     "close": "Zatvori",
     "save": "Spremi",
-    "share": "Podijeli"
+    "share": "Podijeli",
+    "loading": "Učitavanje"
   },
   "saved": {
     "emptyTitle": "Još ništa nije spremljeno",

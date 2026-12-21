@@ -18,7 +18,8 @@
     "unlimitedScans": "Scans illimités",
     "popular": "Le plus populaire",
     "leadQuota": "Tu as utilisé les scans de ce mois-ci.",
-    "b1": "Saisir tes ingrédients ne consomme aucun scan"
+    "b1": "Saisir tes ingrédients ne consomme aucun scan",
+    "done": "Terminé"
   },
   "you": {
     "monthLeft": "Scans restants ce mois-ci : {{n}}"

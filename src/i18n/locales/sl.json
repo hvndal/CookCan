@@ -221,7 +221,8 @@
     "scansMonth": "{{n}} skeniranj na mesec",
     "unlimitedScans": "Neomejeno skeniranje",
     "popular": "Najbolj priljubljeno",
-    "leadQuota": "Skeniranja za ta mesec ste porabili."
+    "leadQuota": "Skeniranja za ta mesec ste porabili.",
+    "done": "Končano"
   },
   "you": {
     "title": "Profil",
@@ -256,7 +257,8 @@
     "back": "Nazaj",
     "close": "Zapri",
     "save": "Shrani",
-    "share": "Deli"
+    "share": "Deli",
+    "loading": "Nalaganje"
   },
   "saved": {
     "emptyTitle": "Še nič ni shranjeno",

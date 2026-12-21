@@ -211,7 +211,8 @@
     "scansMonth": "{{n}} escaneos al mes",
     "unlimitedScans": "Escaneos ilimitados",
     "popular": "El más popular",
-    "leadQuota": "Has usado los escaneos de este mes."
+    "leadQuota": "Has usado los escaneos de este mes.",
+    "done": "Listo"
   },
   "you": {
     "title": "Perfil",
@@ -245,7 +246,8 @@
     "back": "Atrás",
     "close": "Cerrar",
     "save": "Guardar",
-    "share": "Compartir"
+    "share": "Compartir",
+    "loading": "Cargando"
   },
   "saved": {
     "emptyTitle": "Aún no has guardado nada",

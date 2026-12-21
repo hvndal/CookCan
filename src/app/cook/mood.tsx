@@ -17,7 +17,7 @@ export default function Mood() {
   const compact = height < 700;
   const dark = useColorScheme() === 'dark';
   const fade = dark ? fixed.pageDark : fixed.pageLight;
-  const clear = dark ? 'rgba(26,16,18,0)' : 'rgba(250,243,232,0)';
+  const clear = dark ? 'rgba(26,16,18,0)' : 'rgba(251,239,203,0)';
   const rtl = I18nManager.isRTL;
   const toggleDiet = (d: string) => set({ diets: diets.includes(d) ? diets.filter((x) => x !== d) : [...diets, d] });
   // 'Italian · Keto, Vegan · 30 min', built from the same labels as the controls above.

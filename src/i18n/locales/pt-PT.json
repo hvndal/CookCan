@@ -96,7 +96,8 @@
     "unlimitedScans": "Digitalizações ilimitadas",
     "popular": "O mais popular",
     "leadQuota": "Já usou as digitalizações deste mês.",
-    "b1": "Escrever os ingredientes não gasta digitalizações"
+    "b1": "Escrever os ingredientes não gasta digitalizações",
+    "done": "Concluído"
   },
   "you": {
     "languageNote": "Altera nas Definições do iPhone",
@@ -107,6 +108,7 @@
   "common": {
     "failed": "Não funcionou. Tenta outra vez.",
     "save": "Guardar",
-    "share": "Partilhar"
+    "share": "Partilhar",
+    "loading": "A carregar"
   }
 }

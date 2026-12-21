@@ -201,7 +201,8 @@
     "scansMonth": "{{n}} skanninger i måneden",
     "unlimitedScans": "Ubegrenset skanning",
     "popular": "Mest populær",
-    "leadQuota": "Du har brukt denne månedens skanninger."
+    "leadQuota": "Du har brukt denne månedens skanninger.",
+    "done": "Ferdig"
   },
   "you": {
     "title": "Deg",
@@ -234,7 +235,8 @@
     "back": "Tilbake",
     "close": "Lukk",
     "save": "Lagre",
-    "share": "Del"
+    "share": "Del",
+    "loading": "Laster"
   },
   "saved": {
     "emptyTitle": "Ingenting lagret ennå",

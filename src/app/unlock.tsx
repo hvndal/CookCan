@@ -12,6 +12,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { LEGAL, monthKey, PERIODS, PLAN_ORDER, type PlanKey, PRICES, productId, type TierKey, TIER_ORDER, TIERS } from '@/lib/data';
 import { useStore } from '@/lib/store';
 import { GlassButton, Headline, Row, Segmented, Tag, Txt } from '@/ui/kit';
+import { PurchaseDone } from '@/ui/purchase-done';
 import { c, fixed, motion, r, s, shadow } from '@/ui/theme';
 
 const PLAN_NAME: Record<PlanKey, string> = { yearly: 'unlock.planYearly', sixMonth: 'unlock.planSixMonth', monthly: 'unlock.planMonthly' };
@@ -67,10 +68,11 @@ export default function Unlock() {
   const heroH = (short ? 190 : Math.min(300, Math.round(winH * 0.3))) + insets.top * 0.3;
   const [plan, setPlan] = useState<PlanKey>('yearly');
   const [tier, setTier] = useState<TierKey>('chef');
+  const [done, setDone] = useState(false);
   // Pro is granted only from a verified StoreKit entitlement (product ids in PRODUCT_IDS), which is not wired yet.
   // Until it is, a release build must never self-grant: only a development build unlocks locally, to test the flow.
   const notYet = () => Alert.alert(t('unlock.notYetTitle'), t('unlock.notYetBody'));
-  const buy = () => { void productId(tier, plan); if (__DEV__) { set({ pro: true, tier, scansUsed: 0, month: monthKey() }); router.back(); } else notYet(); };
+  const buy = () => { void productId(tier, plan); if (__DEV__) { set({ pro: true, tier, scansUsed: 0, month: monthKey() }); setDone(true); } else notYet(); };
   const benefit = (Icon: typeof Globe, label: string) => (
     <Row gap={s.md} style={{ alignItems: 'center' }}>
       <View style={{ width: 40, height: 40, borderRadius: 14, backgroundColor: c.blush, alignItems: 'center', justifyContent: 'center' }}><Icon size={20} color={c.raspberry} strokeWidth={1.75} /></View>
@@ -79,6 +81,7 @@ export default function Unlock() {
   );
   return (
     <View style={{ flex: 1, backgroundColor: c.cream }}>
+      {done ? <PurchaseDone onDone={() => router.back()} /> : null}
       <View style={{ flex: 1, width: '100%', maxWidth: 560, alignSelf: 'center' }}>
         <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingBottom: s.xl }}>
           <View style={{ height: heroH, borderBottomLeftRadius: r.xl, borderBottomRightRadius: r.xl, overflow: 'hidden', backgroundColor: c.wine }}>

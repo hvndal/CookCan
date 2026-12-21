@@ -4,13 +4,14 @@ import { router, useLocalSearchParams } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { ArrowLeft, ArrowRight, Check, ChevronLeft, Clock, Flame, Heart, Plus, Users } from 'lucide-react-native';
 import { useTranslation } from 'react-i18next';
-import { I18nManager, Text, useColorScheme, View } from 'react-native';
+import { I18nManager, ScrollView, Text, useColorScheme, View } from 'react-native';
 import Animated, { interpolate, useAnimatedScrollHandler, useAnimatedStyle, useSharedValue } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { TEXTURES } from '@/lib/data';
 import { useStore } from '@/lib/store';
 import { GlassButton, Headline, IconBtn, Row, Tag, Txt } from '@/ui/kit';
+import { RecipeSkeleton, useSettled } from '@/ui/skeleton';
 import { splitStep } from '@/ui/step-timer';
 import { c, fixed, r, s } from '@/ui/theme';
 
@@ -36,7 +37,9 @@ export default function RecipeScreen() {
   // Stretchy hero: pulls taller when overscrolled, drifts slower than the page when scrolled.
   const heroStyle = useAnimatedStyle(() => ({ transform: [{ translateY: interpolate(y.value, [-200, 0, 400], [-100, 0, 160], 'clamp') }, { scale: interpolate(y.value, [-200, 0], [1.5, 1], 'clamp') }] }));
   const x = recipes.find((q) => q.id === id);
+  const settled = useSettled(350);
   if (!x) return null;
+  if (!settled) return (<View style={{ flex: 1, backgroundColor: c.cream }}><ScrollView scrollEnabled={false}><RecipeSkeleton /></ScrollView></View>);
   const isSaved = saved.includes(x.id);
   const Next = I18nManager.isRTL ? ArrowLeft : ArrowRight;
   const stat = (Icon: typeof Clock, value: string, label: string) => (
@@ -101,7 +104,7 @@ export default function RecipeScreen() {
       </Animated.ScrollView>
       {/* Sticky action: the page fades into it so the button never looks pasted on. */}
       <View pointerEvents="box-none" style={{ position: 'absolute', start: 0, end: 0, bottom: 0 }}>
-        <LinearGradient pointerEvents="none" colors={dark ? ['rgba(26,16,18,0)', fixed.pageDark] : ['rgba(250,243,232,0)', fixed.pageLight]} locations={[0, 0.55]} style={{ position: 'absolute', top: 0, bottom: 0, start: 0, end: 0 }} />
+        <LinearGradient pointerEvents="none" colors={dark ? ['rgba(26,16,18,0)', fixed.pageDark] : ['rgba(251,239,203,0)', fixed.pageLight]} locations={[0, 0.55]} style={{ position: 'absolute', top: 0, bottom: 0, start: 0, end: 0 }} />
         <View style={{ width: '100%', maxWidth: 560, alignSelf: 'center', paddingHorizontal: s.xxl, paddingTop: s.xxl, paddingBottom: Math.max(inset.bottom, s.lg) }}>
           <GlassButton label={t('recipe.start')} right={<Next size={20} color={c.white} />} onPress={() => router.push({ pathname: '/cook/cooking', params: { id: x.id } })} />
         </View>

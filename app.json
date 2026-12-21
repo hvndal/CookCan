@@ -70,7 +70,7 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#FBF6EE",
+          "backgroundColor": "#FBEFCB",
           "image": "./assets/brand/mark.png",
           "imageWidth": 140
         }

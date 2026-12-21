@@ -201,7 +201,8 @@
     "scansMonth": "{{n}} scanninger om måneden",
     "unlimitedScans": "Ubegrænset scanning",
     "popular": "Mest populær",
-    "leadQuota": "Du har brugt denne måneds scanninger."
+    "leadQuota": "Du har brugt denne måneds scanninger.",
+    "done": "Færdig"
   },
   "you": {
     "title": "Dig",
@@ -234,7 +235,8 @@
     "back": "Tilbage",
     "close": "Luk",
     "save": "Gem",
-    "share": "Del"
+    "share": "Del",
+    "loading": "Indlæser"
   },
   "saved": {
     "emptyTitle": "Intet gemt endnu",

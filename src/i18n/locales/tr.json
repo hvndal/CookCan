@@ -201,7 +201,8 @@
     "scansMonth": "Ayda {{n}} tarama",
     "unlimitedScans": "Sınırsız tarama",
     "popular": "En popüler",
-    "leadQuota": "Bu ayki taramalarını kullandın."
+    "leadQuota": "Bu ayki taramalarını kullandın.",
+    "done": "Tamam"
   },
   "you": {
     "title": "Profil",
@@ -234,7 +235,8 @@
     "back": "Geri",
     "close": "Kapat",
     "save": "Kaydet",
-    "share": "Paylaş"
+    "share": "Paylaş",
+    "loading": "Yükleniyor"
   },
   "saved": {
     "emptyTitle": "Henüz kaydedilen yok",

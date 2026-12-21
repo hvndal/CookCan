@@ -60,7 +60,8 @@
     "monthLeft": "Escaneos restantes este mes: {{n}}"
   },
   "common": {
-    "failed": "No funcionó. Inténtalo de nuevo."
+    "failed": "No funcionó. Inténtalo de nuevo.",
+    "loading": "Cargando"
   },
   "unlock": {
     "notYetBody": "Las compras aún no están disponibles en esta versión. No se te cobró nada.",
@@ -69,6 +70,7 @@
     "popular": "El más popular",
     "leadQuota": "Has usado los escaneos de este mes.",
     "body": "Elige el plan que encaje con lo que cocinas. Sin anuncios.",
-    "b1": "Escribir los ingredientes no gasta ningún escaneo"
+    "b1": "Escribir los ingredientes no gasta ningún escaneo",
+    "done": "Listo"
   }
 }

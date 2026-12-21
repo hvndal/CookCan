@@ -3,9 +3,9 @@ import { GlassView, isLiquidGlassAvailable } from 'expo-glass-effect';
 import { Image } from 'expo-image';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Check, Clock, Flame, Heart, Plus } from 'lucide-react-native';
-import type { ReactNode } from 'react';
+import { type ReactNode, useEffect, useState } from 'react';
 import { type ColorValue, Dimensions, PixelRatio, Platform, Pressable, StyleSheet, Text, type TextProps, View, type ViewStyle } from 'react-native';
-import Animated from 'react-native-reanimated';
+import Animated, { cancelAnimation, Easing, interpolate, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withRepeat, withSequence, withTiming } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import i18n from '@/i18n';
@@ -52,6 +52,26 @@ export function Screen({ children, bg = c.cream, pad = true, style }: { children
   );
 }
 type BtnKind = 'primary' | 'light' | 'outline' | 'dark';
+/** A slow band of light that glides across a primary button every few seconds, so the call to action feels alive. */
+function Shine() {
+  const calm = useReducedMotion();
+  const p = useSharedValue(0);
+  const [w, setW] = useState(300);
+  useEffect(() => {
+    if (calm) return;
+    p.set(withDelay(1200, withRepeat(withSequence(withTiming(1, { duration: 1100, easing: Easing.inOut(Easing.ease) }), withTiming(1, { duration: 3600 }), withTiming(0, { duration: 0 })), -1)));
+    return () => cancelAnimation(p);
+  }, [calm, p]);
+  const a = useAnimatedStyle(() => ({ transform: [{ translateX: interpolate(p.get(), [0, 1], [-w * 0.6, w * 1.2]) }, { skewX: '-20deg' }] }));
+  if (calm) return null;
+  return (
+    <View pointerEvents="none" onLayout={(e) => setW(e.nativeEvent.layout.width || 300)} style={[StyleSheet.absoluteFill, { borderRadius: r.pill, overflow: 'hidden' }]}>
+      <Animated.View style={[{ position: 'absolute', top: 0, bottom: 0, width: 70 }, a]}>
+        <LinearGradient colors={['rgba(255,236,170,0)', 'rgba(255,236,170,0.38)', 'rgba(255,236,170,0)']} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }} style={StyleSheet.absoluteFill} />
+      </Animated.View>
+    </View>
+  );
+}
 export function Button({ label, onPress, kind = 'primary', left, right, disabled, accessibilityLabel }: { label: string; onPress?: () => void; kind?: BtnKind; left?: ReactNode; right?: ReactNode; disabled?: boolean; accessibilityLabel?: string }) {
   const p = usePress(0.97);
   const bg = { primary: c.raspberryFill, light: c.surface, outline: c.surface, dark: '#000000' }[kind];
@@ -64,6 +84,7 @@ export function Button({ label, onPress, kind = 'primary', left, right, disabled
         {left}
         {label ? <Txt v="label" color={fg}>{label}</Txt> : null}
         {right}
+        {kind === 'primary' && !disabled ? <Shine /> : null}
       </Pressable>
     </Animated.View>
   );

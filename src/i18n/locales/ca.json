@@ -211,7 +211,8 @@
     "scansMonth": "{{n}} escanejos al mes",
     "unlimitedScans": "Escanejos il·limitats",
     "popular": "El més popular",
-    "leadQuota": "Has fet servir els escanejos d’aquest mes."
+    "leadQuota": "Has fet servir els escanejos d’aquest mes.",
+    "done": "Fet"
   },
   "you": {
     "title": "Perfil",
@@ -245,7 +246,8 @@
     "back": "Enrere",
     "close": "Tanca",
     "save": "Desa",
-    "share": "Comparteix"
+    "share": "Comparteix",
+    "loading": "S’està carregant"
   },
   "saved": {
     "emptyTitle": "Encara no has desat res",
