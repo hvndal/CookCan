@@ -4,7 +4,7 @@ import { Image } from 'expo-image';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Check, Clock, Flame, Heart, Plus } from 'lucide-react-native';
 import { type ReactNode, useEffect, useState } from 'react';
-import { type ColorValue, Dimensions, PixelRatio, Platform, Pressable, StyleSheet, Text, type TextProps, View, type ViewStyle } from 'react-native';
+import { type ColorValue, Dimensions, PixelRatio, Platform, Pressable, StyleSheet, Text, type TextProps, useColorScheme, View, type ViewStyle } from 'react-native';
 import Animated, { cancelAnimation, Easing, interpolate, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withRepeat, withSequence, withTiming } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
@@ -74,13 +74,22 @@ function Shine() {
 }
 export function Button({ label, onPress, kind = 'primary', left, right, disabled, accessibilityLabel }: { label: string; onPress?: () => void; kind?: BtnKind; left?: ReactNode; right?: ReactNode; disabled?: boolean; accessibilityLabel?: string }) {
   const p = usePress(0.97);
-  const bg = { primary: c.raspberryFill, light: c.surface, outline: c.surface, dark: '#000000' }[kind];
+  const dark = useColorScheme() === 'dark';
   const fg = { primary: c.white, light: c.raspberry, outline: c.ink, dark: c.white }[kind];
-  const lift = kind === 'primary' ? shadow.lift : kind === 'dark' ? null : shadow.card;
+  const lift = kind === 'primary' ? shadow.lift : kind === 'dark' ? shadow.soft : shadow.card;
+  // Filled buttons get a gentle top-to-bottom gradient and a thin light edge, so they read as a lit, pressable surface.
+  const fill: readonly [string, string] | null = kind === 'primary' ? (dark ? ['#D44E78', '#B23A62'] : ['#BF3D61', '#9A2A46']) : kind === 'dark' ? ['#2B2B2E', '#050506'] : null;
+  const plain = kind === 'light' ? { backgroundColor: c.surface, borderWidth: StyleSheet.hairlineWidth, borderColor: c.line } : kind === 'outline' ? { backgroundColor: c.surface, borderWidth: 1.5, borderColor: c.line } : null;
   return (
-    <Animated.View style={[p.style, lift, { borderRadius: r.pill, backgroundColor: bg, opacity: disabled ? 0.5 : 1 }]}>
+    <Animated.View style={[p.style, lift, { borderRadius: r.pill, opacity: disabled ? 0.5 : 1 }, plain]}>
       <Pressable accessibilityRole="button" accessibilityLabel={accessibilityLabel ?? (label || undefined)} accessibilityState={{ disabled: !!disabled }} disabled={disabled}
         onPress={() => { tap(); onPress?.(); }} onPressIn={p.onPressIn} onPressOut={p.onPressOut} style={st.btn}>
+        {fill ? (
+          <View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: r.pill, overflow: 'hidden' }]}>
+            <LinearGradient colors={fill} style={StyleSheet.absoluteFill} />
+            <View style={{ position: 'absolute', top: 0, start: 12, end: 12, height: 1, backgroundColor: 'rgba(255,255,255,0.32)' }} />
+          </View>
+        ) : null}
         {left}
         {label ? <Txt v="label" color={fg}>{label}</Txt> : null}
         {right}

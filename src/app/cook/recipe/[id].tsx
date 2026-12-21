@@ -104,7 +104,7 @@ export default function RecipeScreen() {
       </Animated.ScrollView>
       {/* Sticky action: the page fades into it so the button never looks pasted on. */}
       <View pointerEvents="box-none" style={{ position: 'absolute', start: 0, end: 0, bottom: 0 }}>
-        <LinearGradient pointerEvents="none" colors={dark ? ['rgba(26,16,18,0)', fixed.pageDark] : ['rgba(251,239,203,0)', fixed.pageLight]} locations={[0, 0.55]} style={{ position: 'absolute', top: 0, bottom: 0, start: 0, end: 0 }} />
+        <LinearGradient pointerEvents="none" colors={dark ? ['rgba(26,16,18,0)', fixed.pageDark] : ['rgba(252,251,249,0)', fixed.pageLight]} locations={[0, 0.55]} style={{ position: 'absolute', top: 0, bottom: 0, start: 0, end: 0 }} />
         <View style={{ width: '100%', maxWidth: 560, alignSelf: 'center', paddingHorizontal: s.xxl, paddingTop: s.xxl, paddingBottom: Math.max(inset.bottom, s.lg) }}>
           <GlassButton label={t('recipe.start')} right={<Next size={20} color={c.white} />} onPress={() => router.push({ pathname: '/cook/cooking', params: { id: x.id } })} />
         </View>

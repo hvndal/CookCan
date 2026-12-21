@@ -21,8 +21,8 @@ export const c = {
   blush: dyn('#FCE4E9', '#43202B'),
   herb: dyn('#55633F', '#A9BC86'), herbDeep: dyn('#3F4B2D', '#C5D6A4'), herbTint: dyn('#E4EAD6', '#2A3322'),
   butterTint: dyn('#F7DC8A', '#3D3017'), butterDeep: dyn('#6B4C0B', '#E8C170'),
-  // Warm butter-and-saffron page tones (think egg yolk, honey, a pat of butter), lifted from the old oat.
-  cream: dyn('#FBEFCB', '#1A1012'), sand: dyn('#F4E1AA', '#2F2024'), surface: dyn('#FFF9E6', '#26191C'), line: dyn('#E8D59B', '#3A292D'),
+  // Silky white: a barely-warm page, pure white cards, soft pearl for chips and dividers. Saffron lives in c.butter accents only.
+  cream: dyn('#FCFBF9', '#1A1012'), sand: dyn('#F1EEE8', '#2F2024'), surface: dyn('#FFFFFF', '#26191C'), line: dyn('#E8E4DC', '#3A292D'),
   ink: dyn('#2B1E20', '#F6ECDD'), muted: dyn('#6B5557', '#B9A3A6'),
 } as const;
 
@@ -32,7 +32,7 @@ export const fixed = {
   onPhotoSoft: 'rgba(250,243,232,0.86)',
   inkOnLight: '#2B1E20',     // ink on a pill that stays light
   raspberryOnLight: '#A8324F',
-  pageLight: '#FBEFCB', pageDark: '#1A1012',
+  pageLight: '#FCFBF9', pageDark: '#1A1012',
 } as const;
 export const s = { xs: 4, sm: 8, md: 12, lg: 16, xl: 20, xxl: 24, xxxl: 32 } as const;
 export const r = { sm: 12, md: 16, lg: 24, xl: 32, pill: 999 } as const;
