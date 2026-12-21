@@ -5,7 +5,8 @@
     "body": "Tire uma foto do que você tem. A gente encontra os pratos escondidos ali.",
     "start": "Começar",
     "have": "Já tem uma conta?",
-    "signIn": "Entrar"
+    "signIn": "Entrar",
+    "logoLabel": "CookCan. Escaneie. Escolha. Saboreie."
   },
   "auth": {
     "lead": "Entre e",
@@ -20,7 +21,9 @@
     "emailHint": "Seu endereço de e-mail",
     "send": "Enviar código por e-mail",
     "sent": "Digite o código de 6 dígitos que enviamos para {{email}}.",
-    "verify": "Verificar"
+    "verify": "Verificar",
+    "emailInvalid": "Digite um e-mail válido, como nome@example.com.",
+    "codeLabel": "Código de login"
   },
   "home": {
     "lead": "O que tem hoje",
@@ -36,7 +39,13 @@
     "savedCount_other": "{{count}} favoritas",
     "savedCount_many": "{{count}} favoritas",
     "again": "Fazer de novo",
-    "empty": "Suas receitas salvas vão aparecer aqui."
+    "empty": "Suas receitas salvas vão aparecer aqui.",
+    "goodMorning": "Bom dia",
+    "goodAfternoon": "Boa tarde",
+    "goodEvening": "Boa noite",
+    "savedDishes": "Seus pratos salvos",
+    "inspiration": "Inspiração para esta noite",
+    "inspirationNote": "Toque em uma culinária para começar pela sua geladeira"
   },
   "tabs": {
     "cook": "Cozinhar",
@@ -49,7 +58,17 @@
     "photos": "Fotos",
     "looking": "Dando uma olhada na sua geladeira…",
     "allow": "Permitir câmera",
-    "allowBody": "O CookCan precisa da câmera para fotografar sua geladeira."
+    "allowBody": "O CookCan precisa da câmera para fotografar sua geladeira.",
+    "flash": "Flash",
+    "shutter": "Tirar foto",
+    "deniedTitle": "Deixe a gente ver sua geladeira",
+    "settings": "Abrir Ajustes",
+    "webTitle": "A câmera mora no seu iPhone",
+    "webBody": "Abra o CookCan no seu iPhone para fotografar sua geladeira. Aqui você pode testar uma geladeira de exemplo ou escolher uma foto.",
+    "sample": "Testar uma geladeira de exemplo",
+    "found_many": "{{count}} ingredientes encontrados",
+    "found_one": "{{count}} ingrediente encontrado",
+    "found_other": "{{count}} ingredientes encontrados"
   },
   "pick": {
     "step": "Etapa 2 de 3",
@@ -66,7 +85,17 @@
     "selected_many": "{{count}} selecionados",
     "more": "Escolha três ou mais para ter as melhores ideias.",
     "next": "Escolher a culinária",
-    "rescan": "Escanear de novo"
+    "rescan": "Escanear de novo",
+    "basicsHint": "Itens básicos da despensa que presumimos que você tem",
+    "dishes_many": "pratos que você pode fazer",
+    "dishes_one": "prato que você pode fazer",
+    "dishes_other": "pratos que você pode fazer",
+    "addMore_many": "Adicione mais {{count}} para começar",
+    "addMore_one": "Adicione mais {{count}} para começar",
+    "addMore_other": "Adicione mais {{count}} para começar",
+    "ideas_one": "ideia para experimentar",
+    "ideas_many": "ideias para experimentar",
+    "ideas_other": "ideias para experimentar"
   },
   "fix": {
     "lead": "Faltou",
@@ -74,7 +103,9 @@
     "body": "A câmera pode se enganar. Adicione o que faltou e toque no que estiver errado para remover.",
     "placeholder": "Digite um ingrediente",
     "yours": "Seus ingredientes",
-    "done": "Pronto"
+    "done": "Pronto",
+    "remove": "Remover {{name}}",
+    "restore": "Adicionar {{name}} de volta"
   },
   "mood": {
     "step": "Etapa 3 de 3",
@@ -85,7 +116,8 @@
     "time": "Tempo",
     "go": "Mostrar o que dá para fazer",
     "min": "{{n}} min",
-    "any": "Tanto faz"
+    "any": "Tanto faz",
+    "summaryHint": "Sua seleção: {{summary}}"
   },
   "cuisine": {
     "surprise": "Me surpreenda",
@@ -121,7 +153,19 @@
     "short": "Falta só uma coisa",
     "shortNote": "Vale uma passadinha no mercado",
     "addItem": "Adicione {{item}}",
-    "thinking": "Procurando seus pratos…"
+    "thinking": "Procurando seus pratos…",
+    "emptyTitle": "Nada por enquanto.",
+    "emptyBody": "Tente afrouxar um filtro.",
+    "emptyCta": "Mudar filtros",
+    "retry": "Tentar de novo",
+    "uses_many": "Usa {{count}} dos seus ingredientes",
+    "uses_one": "Usa {{count}} dos seus ingredientes",
+    "uses_other": "Usa {{count}} dos seus ingredientes",
+    "unlock_many": "Adicione um ingrediente e desbloqueie mais {{count}} pratos",
+    "unlock_one": "Adicione um ingrediente e desbloqueie mais {{count}} prato",
+    "unlock_other": "Adicione um ingrediente e desbloqueie mais {{count}} pratos",
+    "refine": "Alterar preferências",
+    "limit": "Você atingiu o limite de hoje. Tente novamente amanhã."
   },
   "recipe": {
     "total": "Tempo total",
@@ -131,7 +175,9 @@
     "ingredients": "Ingredientes",
     "method": "Modo de preparo",
     "start": "Começar a cozinhar",
-    "disclaimer": "As informações nutricionais são estimativas. Se você tem alergia, confira os rótulos."
+    "disclaimer": "As informações nutricionais são estimativas. Se você tem alergia, confira os rótulos.",
+    "have": "Você tem",
+    "need": "Você precisa comprar"
   },
   "unlock": {
     "lead": "Esse foi seu último scan grátis.",
@@ -140,19 +186,27 @@
     "b1": "Scans e receitas ilimitados",
     "b2": "Todas as culinárias e dietas, no seu idioma",
     "b3": "Salve favoritas e cozinhe passo a passo",
-    "once": "Pagamento único",
-    "onceNote": "Pague uma vez. Cozinhe para sempre.",
-    "oncePer": "uma única vez",
-    "best": "Melhor custo-benefício",
-    "monthly": "Pro mensal",
-    "monthlyNote": "Cancele quando quiser",
-    "monthlyPer": "por mês",
-    "cta": "Desbloquear por {{price}}",
-    "ctaMonthly": "Começar o Pro por {{price}} por mês",
     "restore": "Restaurar compras",
     "terms": "Termos",
     "privacy": "Privacidade",
-    "later": "Agora não"
+    "later": "Agora não",
+    "planYearly": "Anual",
+    "planSixMonth": "6 meses",
+    "planMonthly": "Mensal",
+    "perMonth": "{{price}} / mês",
+    "billedYearly": "Cobrança de {{price}} a cada ano",
+    "billedSixMonth": "Cobrança de {{price}} a cada 6 meses",
+    "billedMonthly": "Cobrança mensal",
+    "save": "Economize {{percent}}%",
+    "bestValue": "Melhor custo-benefício",
+    "ctaYearly": "Continuar · {{price}} por ano",
+    "ctaSixMonth": "Continuar · {{price}} a cada 6 meses",
+    "ctaMonthly2": "Continuar · {{price}} por mês",
+    "disclosure": "Renova automaticamente. Cancele quando quiser em Ajustes.",
+    "close": "Fechar",
+    "plans": "Escolha um plano",
+    "notYetTitle": "As assinaturas abrem em breve",
+    "notYetBody": "As compras ainda não estão disponíveis nesta versão. Nada foi cobrado."
   },
   "you": {
     "title": "Perfil",
@@ -162,7 +216,23 @@
     "language": "Idioma",
     "languageNote": "Altere nos Ajustes do iPhone",
     "signOut": "Sair",
-    "delete": "Excluir conta"
+    "delete": "Excluir conta",
+    "account": "Conta",
+    "subscription": "Assinatura",
+    "proActive": "CookCan Pro",
+    "proNote": "Scans e receitas ilimitados",
+    "scansUsed": "{{used}} de {{total}} scans grátis usados",
+    "upgrade": "Assinar o Pro",
+    "upgradeNote": "A partir de {{price}} por mês, cobrado anualmente",
+    "preferences": "Preferências",
+    "privacyRow": "Política de privacidade",
+    "termsRow": "Termos de uso",
+    "legal": "Sobre",
+    "signedIn": "Conectado",
+    "dangerZone": "Ações da conta",
+    "scansLeft_many": "{{count}} scans grátis restantes",
+    "scansLeft_one": "{{count}} scan grátis restante",
+    "scansLeft_other": "{{count}} scans grátis restantes"
   },
   "common": {
     "failed": "Não deu certo. Tente de novo.",
@@ -170,5 +240,26 @@
     "close": "Fechar",
     "save": "Salvar",
     "share": "Compartilhar"
+  },
+  "saved": {
+    "emptyTitle": "Nada salvo ainda",
+    "emptyBody": "Toque no coração em qualquer receita e ela vai esperar por você aqui.",
+    "emptyCta": "Começar a cozinhar",
+    "unsave": "Remover dos salvos",
+    "count_many": "{{count}} receitas",
+    "count_one": "{{count}} receita",
+    "count_other": "{{count}} receitas"
+  },
+  "cook": {
+    "step": "Passo {{n}} de {{total}}",
+    "next": "Próximo",
+    "exit": "Sair do modo cozinha",
+    "done": "Bom apetite!",
+    "doneBody": "Seu prato está pronto. Respire fundo e aproveite.",
+    "toRecipe": "Voltar à receita",
+    "timerStart": "Iniciar um timer de {{time}}",
+    "timerRunning": "Faltam {{time}}. Toque para cancelar",
+    "timerDone": "Timer encerrado. Toque para reiniciar",
+    "timesUp": "O tempo acabou"
   }
 }

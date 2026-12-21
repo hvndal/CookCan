@@ -5,7 +5,8 @@
     "body": "Fotózd le, amid van. Megkeressük a benne rejlő fogásokat.",
     "start": "Kezdjük",
     "have": "Már van fiókod?",
-    "signIn": "Bejelentkezés"
+    "signIn": "Bejelentkezés",
+    "logoLabel": "CookCan. Szkennelj. Válassz. Élvezd."
   },
   "auth": {
     "lead": "Jelentkezz be, és",
@@ -20,7 +21,9 @@
     "emailHint": "Az e-mail-címed",
     "send": "Kód küldése e-mailben",
     "sent": "Írd be a 6 számjegyű kódot, amelyet a(z) {{email}} címre küldtünk.",
-    "verify": "Ellenőrzés"
+    "verify": "Ellenőrzés",
+    "emailInvalid": "Adj meg egy érvényes e-mail-címet, például nev@example.com.",
+    "codeLabel": "Bejelentkezési kód"
   },
   "home": {
     "lead": "Mi van ma",
@@ -34,7 +37,13 @@
     "savedCount_one": "{{count}} kedvenc",
     "savedCount_other": "{{count}} kedvenc",
     "again": "Főzd meg újra",
-    "empty": "Itt jelennek meg a mentett receptjeid."
+    "empty": "Itt jelennek meg a mentett receptjeid.",
+    "goodMorning": "Jó reggelt",
+    "goodAfternoon": "Jó napot",
+    "goodEvening": "Jó estét",
+    "savedDishes": "Mentett ételeid",
+    "inspiration": "Mai esti inspiráció",
+    "inspirationNote": "Koppints egy konyhára, és indulj a hűtőd tartalmából"
   },
   "tabs": {
     "cook": "Főzés",
@@ -47,7 +56,16 @@
     "photos": "Fotók",
     "looking": "Körülnézünk a hűtődben…",
     "allow": "Kamera engedélyezése",
-    "allowBody": "A CookCannek szüksége van a kamerára, hogy lefotózhasd a hűtődet."
+    "allowBody": "A CookCannek szüksége van a kamerára, hogy lefotózhasd a hűtődet.",
+    "flash": "Vaku",
+    "shutter": "Fotó készítése",
+    "deniedTitle": "Mutasd meg a hűtődet",
+    "settings": "Beállítások megnyitása",
+    "webTitle": "A kamera az iPhone-odon van",
+    "webBody": "Nyisd meg a CookCant az iPhone-odon a hűtőd lefényképezéséhez. Itt kipróbálhatsz egy minta hűtőt, vagy választhatsz egy fotót.",
+    "sample": "Próbáld ki a minta hűtőt",
+    "found_one": "{{count}} hozzávaló található",
+    "found_other": "{{count}} hozzávaló található"
   },
   "pick": {
     "step": "2/3. lépés",
@@ -63,7 +81,14 @@
     "selected_other": "{{count}} kiválasztva",
     "more": "Válassz legalább hármat a legjobb ötletekért.",
     "next": "Válassz konyhát",
-    "rescan": "Újraszkennelés"
+    "rescan": "Újraszkennelés",
+    "basicsHint": "Éléskamra-alapok, amelyekről feltételezzük, hogy megvannak",
+    "dishes_one": "étel, amit elkészíthetsz",
+    "dishes_other": "étel, amit elkészíthetsz",
+    "addMore_one": "Adj hozzá még {{count}} hozzávalót az induláshoz",
+    "addMore_other": "Adj hozzá még {{count}} hozzávalót az induláshoz",
+    "ideas_one": "kipróbálható ötlet",
+    "ideas_other": "kipróbálható ötlet"
   },
   "fix": {
     "lead": "Kimaradt",
@@ -71,7 +96,9 @@
     "body": "A kamera néha téved. Add hozzá, ami kimaradt, és koppints arra, amit rosszul ismert fel, hogy eltávolítsd.",
     "placeholder": "Írj be egy hozzávalót",
     "yours": "A hozzávalóid",
-    "done": "Kész"
+    "done": "Kész",
+    "remove": "{{name}} eltávolítása",
+    "restore": "{{name}} visszaadása"
   },
   "mood": {
     "step": "3/3. lépés",
@@ -82,7 +109,8 @@
     "time": "Idő",
     "go": "Mutasd, mit főzhetek",
     "min": "{{n}} perc",
-    "any": "Mindegy"
+    "any": "Mindegy",
+    "summaryHint": "A választásod: {{summary}}"
   },
   "cuisine": {
     "surprise": "Lepj meg",
@@ -117,7 +145,17 @@
     "short": "Egy dolog hiányzik",
     "shortNote": "Megér egy gyors bevásárlást",
     "addItem": "Hozzáadás: {{item}}",
-    "thinking": "Keressük a fogásaidat…"
+    "thinking": "Keressük a fogásaidat…",
+    "emptyTitle": "Még semmi.",
+    "emptyBody": "Próbálj lazítani az egyik szűrőn.",
+    "emptyCta": "Szűrők módosítása",
+    "retry": "Próbáld újra",
+    "uses_one": "{{count}} hozzávalódat használja",
+    "uses_other": "{{count}} hozzávalódat használja",
+    "unlock_one": "Adj hozzá egy hozzávalót, és még {{count}} étel nyílik meg",
+    "unlock_other": "Adj hozzá egy hozzávalót, és még {{count}} étel nyílik meg",
+    "refine": "Preferenciák módosítása",
+    "limit": "Elérted a mai korlátot. Próbáld újra holnap."
   },
   "recipe": {
     "total": "Teljes idő",
@@ -127,7 +165,9 @@
     "ingredients": "Hozzávalók",
     "method": "Elkészítés",
     "start": "Kezdjünk főzni",
-    "disclaimer": "A tápértékek becsült adatok. Allergia esetén ellenőrizd a címkéket."
+    "disclaimer": "A tápértékek becsült adatok. Allergia esetén ellenőrizd a címkéket.",
+    "have": "Megvan",
+    "need": "Meg kell venned"
   },
   "unlock": {
     "lead": "Ez volt az utolsó ingyenes szkennelésed.",
@@ -136,19 +176,27 @@
     "b1": "Korlátlan szkennelés és recept",
     "b2": "Minden konyha és étrend, a saját nyelveden",
     "b3": "Mentsd el a kedvenceidet, és főzz lépésről lépésre",
-    "once": "Egyszeri",
-    "onceNote": "Egyszer fizetsz. Örökké főzhetsz.",
-    "oncePer": "egyszeri díj",
-    "best": "Legjobb ajánlat",
-    "monthly": "Pro havonta",
-    "monthlyNote": "Bármikor lemondható",
-    "monthlyPer": "havonta",
-    "cta": "Feloldás: {{price}}",
-    "ctaMonthly": "Pro indítása: {{price}}/hó",
     "restore": "Vásárlások visszaállítása",
     "terms": "Feltételek",
     "privacy": "Adatvédelem",
-    "later": "Most nem"
+    "later": "Most nem",
+    "planYearly": "Éves",
+    "planSixMonth": "6 hónap",
+    "planMonthly": "Havi",
+    "perMonth": "{{price}} / hó",
+    "billedYearly": "Évente {{price}} kerül elszámolásra",
+    "billedSixMonth": "6 havonta {{price}} kerül elszámolásra",
+    "billedMonthly": "Havonta kerül elszámolásra",
+    "save": "Spórolj {{percent}}%-ot",
+    "bestValue": "Legjobb ár",
+    "ctaYearly": "Tovább · {{price}} évente",
+    "ctaSixMonth": "Tovább · {{price}} 6 havonta",
+    "ctaMonthly2": "Tovább · {{price}} havonta",
+    "disclosure": "Automatikusan megújul. A Beállításokban bármikor lemondhatod.",
+    "close": "Bezárás",
+    "plans": "Válassz csomagot",
+    "notYetTitle": "Hamarosan indulnak az előfizetések",
+    "notYetBody": "A vásárlás ebben a verzióban még nem érhető el. Nem történt terhelés."
   },
   "you": {
     "title": "Profil",
@@ -158,7 +206,22 @@
     "language": "Nyelv",
     "languageNote": "Az iPhone Beállításokban módosíthatod",
     "signOut": "Kijelentkezés",
-    "delete": "Fiók törlése"
+    "delete": "Fiók törlése",
+    "account": "Fiók",
+    "subscription": "Előfizetés",
+    "proActive": "CookCan Pro",
+    "proNote": "Korlátlan szkennelés és recept",
+    "scansUsed": "{{total}} ingyenes szkennelésből {{used}} felhasználva",
+    "upgrade": "Válts Pro-ra",
+    "upgradeNote": "{{price}}/hó összegtől, évente számlázva",
+    "preferences": "Beállítások",
+    "privacyRow": "Adatvédelmi irányelvek",
+    "termsRow": "Felhasználási feltételek",
+    "legal": "Névjegy",
+    "signedIn": "Bejelentkezve",
+    "dangerZone": "Fiókműveletek",
+    "scansLeft_one": "Még {{count}} ingyenes szkennelés",
+    "scansLeft_other": "Még {{count}} ingyenes szkennelés"
   },
   "common": {
     "failed": "Ez nem sikerült. Próbáld újra.",
@@ -166,5 +229,25 @@
     "close": "Bezárás",
     "save": "Mentés",
     "share": "Megosztás"
+  },
+  "saved": {
+    "emptyTitle": "Még nincs mentett recept",
+    "emptyBody": "Koppints a szívre egy recepten, és itt vár majd rád.",
+    "emptyCta": "Kezdjünk főzni",
+    "unsave": "Eltávolítás a mentettek közül",
+    "count_one": "{{count}} recept",
+    "count_other": "{{count}} recept"
+  },
+  "cook": {
+    "step": "{{n}}. lépés / {{total}}",
+    "next": "Tovább",
+    "exit": "Kilépés a főzésből",
+    "done": "Jó étvágyat!",
+    "doneBody": "Az ételed elkészült. Végy egy mély levegőt, aztán falatozz.",
+    "toRecipe": "Vissza a recepthez",
+    "timerStart": "{{time}} időzítő indítása",
+    "timerRunning": "Még {{time}}. Koppints a megszakításhoz",
+    "timerDone": "Az időzítő lejárt. Koppints a visszaállításhoz",
+    "timesUp": "Lejárt az idő"
   }
 }

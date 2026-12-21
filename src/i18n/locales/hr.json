@@ -5,7 +5,8 @@
     "body": "Fotografiraj što imaš. Pronaći ćemo jela koja se u tome kriju.",
     "start": "Kreni",
     "have": "Već imaš račun?",
-    "signIn": "Prijavi se"
+    "signIn": "Prijavi se",
+    "logoLabel": "CookCan. Skeniraj. Odaberi. Uživaj."
   },
   "auth": {
     "lead": "Prijavi se",
@@ -20,7 +21,9 @@
     "emailHint": "Tvoja adresa e-pošte",
     "send": "Pošalji mi kod",
     "sent": "Unesi 6-znamenkasti kod koji smo poslali na {{email}}.",
-    "verify": "Potvrdi"
+    "verify": "Potvrdi",
+    "emailInvalid": "Unesi važeću adresu e-pošte, na primjer ime@example.com.",
+    "codeLabel": "Kôd za prijavu"
   },
   "home": {
     "lead": "Što danas imaš",
@@ -36,7 +39,13 @@
     "savedCount_few": "{{count}} omiljena",
     "savedCount_other": "{{count}} omiljenih",
     "again": "Skuhaj ponovno",
-    "empty": "Ovdje će se pojaviti tvoji spremljeni recepti."
+    "empty": "Ovdje će se pojaviti tvoji spremljeni recepti.",
+    "goodMorning": "Dobro jutro",
+    "goodAfternoon": "Dobar dan",
+    "goodEvening": "Dobra večer",
+    "savedDishes": "Tvoja spremljena jela",
+    "inspiration": "Inspiracija za večeras",
+    "inspirationNote": "Dodirni kuhinju i kreni od sadržaja hladnjaka"
   },
   "tabs": {
     "cook": "Kuhaj",
@@ -49,7 +58,17 @@
     "photos": "Fotografije",
     "looking": "Zavirujemo u tvoj hladnjak…",
     "allow": "Dopusti kameru",
-    "allowBody": "CookCan treba kameru da fotografira tvoj hladnjak."
+    "allowBody": "CookCan treba kameru da fotografira tvoj hladnjak.",
+    "flash": "Bljesak",
+    "shutter": "Snimi fotografiju",
+    "deniedTitle": "Pokaži nam svoj hladnjak",
+    "settings": "Otvori Postavke",
+    "webTitle": "Kamera je na tvom iPhoneu",
+    "webBody": "Otvori CookCan na iPhoneu da fotografiraš hladnjak. Ovdje možeš isprobati primjer hladnjaka ili odabrati fotografiju.",
+    "sample": "Isprobaj primjer hladnjaka",
+    "found_few": "Pronađene {{count}} namirnice",
+    "found_one": "Pronađena {{count}} namirnica",
+    "found_other": "Pronađeno {{count}} namirnica"
   },
   "pick": {
     "step": "Korak 2 od 3",
@@ -66,7 +85,17 @@
     "selected_other": "Odabrano: {{count}}",
     "more": "Odaberi barem tri za najbolje ideje.",
     "next": "Odaberi kuhinju",
-    "rescan": "Skeniraj ponovno"
+    "rescan": "Skeniraj ponovno",
+    "basicsHint": "Osnovne namirnice iz smočnice za koje pretpostavljamo da ih imaš",
+    "dishes_few": "jela koja možeš skuhati",
+    "dishes_one": "jelo koje možeš skuhati",
+    "dishes_other": "jela koja možeš skuhati",
+    "addMore_few": "Dodaj još {{count}} za početak",
+    "addMore_one": "Dodaj još {{count}} za početak",
+    "addMore_other": "Dodaj još {{count}} za početak",
+    "ideas_one": "ideja za isprobati",
+    "ideas_few": "ideje za isprobati",
+    "ideas_other": "ideja za isprobati"
   },
   "fix": {
     "lead": "Nešto nam je",
@@ -74,7 +103,9 @@
     "body": "Kamera zna pogriješiti. Dodaj što je propustila, a dodirni ono što je krivo prepoznala da to ukloniš.",
     "placeholder": "Upiši sastojak",
     "yours": "Tvoji sastojci",
-    "done": "Gotovo"
+    "done": "Gotovo",
+    "remove": "Ukloni: {{name}}",
+    "restore": "Vrati: {{name}}"
   },
   "mood": {
     "step": "Korak 3 od 3",
@@ -85,7 +116,8 @@
     "time": "Vrijeme",
     "go": "Pokaži što mogu skuhati",
     "min": "{{n}} min",
-    "any": "Svejedno"
+    "any": "Svejedno",
+    "summaryHint": "Tvoj odabir: {{summary}}"
   },
   "cuisine": {
     "surprise": "Iznenadi me",
@@ -121,7 +153,19 @@
     "short": "Nedostaje jedna stvar",
     "shortNote": "Vrijedi skoknuti do dućana",
     "addItem": "Dodaj: {{item}}",
-    "thinking": "Tražimo jela za tebe…"
+    "thinking": "Tražimo jela za tebe…",
+    "emptyTitle": "Zasad ništa.",
+    "emptyBody": "Pokušaj ublažiti neki filtar.",
+    "emptyCta": "Promijeni filtre",
+    "retry": "Pokušaj ponovno",
+    "uses_few": "Koristi {{count}} tvoje namirnice",
+    "uses_one": "Koristi {{count}} tvoju namirnicu",
+    "uses_other": "Koristi {{count}} tvojih namirnica",
+    "unlock_few": "Dodaj jednu namirnicu i otključaj još {{count}} jela",
+    "unlock_one": "Dodaj jednu namirnicu i otključaj još {{count}} jelo",
+    "unlock_other": "Dodaj jednu namirnicu i otključaj još {{count}} jela",
+    "refine": "Promijeni preferencije",
+    "limit": "Današnje ograničenje je iskorišteno. Pokušaj ponovno sutra."
   },
   "recipe": {
     "total": "Ukupno vrijeme",
@@ -131,7 +175,9 @@
     "ingredients": "Sastojci",
     "method": "Priprema",
     "start": "Počni kuhati",
-    "disclaimer": "Nutritivne vrijednosti su procjena. Ako imaš alergiju, provjeri deklaracije."
+    "disclaimer": "Nutritivne vrijednosti su procjena. Ako imaš alergiju, provjeri deklaracije.",
+    "have": "Imaš",
+    "need": "Moraš kupiti"
   },
   "unlock": {
     "lead": "To je bilo tvoje zadnje besplatno skeniranje.",
@@ -140,19 +186,27 @@
     "b1": "Neograničena skeniranja i recepti",
     "b2": "Sve kuhinje i načini prehrane, na tvom jeziku",
     "b3": "Spremi omiljene i kuhaj korak po korak",
-    "once": "Jednokratno",
-    "onceNote": "Plati jednom. Kuhaj zauvijek.",
-    "oncePer": "jednokratno",
-    "best": "Najisplativije",
-    "monthly": "Pro mjesečno",
-    "monthlyNote": "Otkaži kad god želiš",
-    "monthlyPer": "mjesečno",
-    "cta": "Otključaj za {{price}}",
-    "ctaMonthly": "Kreni s Pro za {{price}} mjesečno",
     "restore": "Vrati kupnje",
     "terms": "Uvjeti",
     "privacy": "Privatnost",
-    "later": "Ne sada"
+    "later": "Ne sada",
+    "planYearly": "Godišnje",
+    "planSixMonth": "6 mjeseci",
+    "planMonthly": "Mjesečno",
+    "perMonth": "{{price}} / mj.",
+    "billedYearly": "Naplaćuje se {{price}} svake godine",
+    "billedSixMonth": "Naplaćuje se {{price}} svakih 6 mjeseci",
+    "billedMonthly": "Naplata mjesečno",
+    "save": "Uštedi {{percent}} %",
+    "bestValue": "Najbolja vrijednost",
+    "ctaYearly": "Nastavi · {{price}} godišnje",
+    "ctaSixMonth": "Nastavi · {{price}} za 6 mjeseci",
+    "ctaMonthly2": "Nastavi · {{price}} mjesečno",
+    "disclosure": "Obnavlja se automatski. Otkaži bilo kada u Postavkama.",
+    "close": "Zatvori",
+    "plans": "Odaberi paket",
+    "notYetTitle": "Pretplate stižu uskoro",
+    "notYetBody": "Kupnje još nisu dostupne u ovoj verziji. Ništa nije naplaćeno."
   },
   "you": {
     "title": "Profil",
@@ -162,7 +216,23 @@
     "language": "Jezik",
     "languageNote": "Promijeni ga u Postavkama iPhonea",
     "signOut": "Odjavi se",
-    "delete": "Izbriši račun"
+    "delete": "Izbriši račun",
+    "account": "Račun",
+    "subscription": "Pretplata",
+    "proActive": "CookCan Pro",
+    "proNote": "Neograničeno skeniranje i recepti",
+    "scansUsed": "Iskorišteno {{used}} od {{total}} besplatnih skeniranja",
+    "upgrade": "Prijeđi na Pro",
+    "upgradeNote": "Od {{price}} mjesečno, naplata godišnje",
+    "preferences": "Postavke",
+    "privacyRow": "Pravila privatnosti",
+    "termsRow": "Uvjeti korištenja",
+    "legal": "O aplikaciji",
+    "signedIn": "Prijavljen",
+    "dangerZone": "Radnje s računom",
+    "scansLeft_few": "Još {{count}} besplatna skeniranja",
+    "scansLeft_one": "Još {{count}} besplatno skeniranje",
+    "scansLeft_other": "Još {{count}} besplatnih skeniranja"
   },
   "common": {
     "failed": "Nije uspjelo. Pokušaj ponovno.",
@@ -170,5 +240,26 @@
     "close": "Zatvori",
     "save": "Spremi",
     "share": "Podijeli"
+  },
+  "saved": {
+    "emptyTitle": "Još ništa nije spremljeno",
+    "emptyBody": "Dodirni srce na bilo kojem receptu i čekat će te ovdje.",
+    "emptyCta": "Počni kuhati",
+    "unsave": "Ukloni iz spremljenih",
+    "count_few": "{{count}} recepta",
+    "count_one": "{{count}} recept",
+    "count_other": "{{count}} recepata"
+  },
+  "cook": {
+    "step": "Korak {{n}} od {{total}}",
+    "next": "Dalje",
+    "exit": "Izađi iz kuhanja",
+    "done": "Dobar tek!",
+    "doneBody": "Jelo je gotovo. Udahni i prepusti se uživanju.",
+    "toRecipe": "Natrag na recept",
+    "timerStart": "Pokreni mjerač vremena od {{time}}",
+    "timerRunning": "Preostalo: {{time}}. Dodirni za otkazivanje",
+    "timerDone": "Mjerač vremena je završio. Dodirni za ponovno postavljanje",
+    "timesUp": "Vrijeme je isteklo"
   }
 }

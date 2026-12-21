@@ -5,7 +5,8 @@
     "body": "Fă o poză cu ce ai. Găsim noi preparatele care se ascund acolo.",
     "start": "Începe",
     "have": "Ai deja un cont?",
-    "signIn": "Conectează-te"
+    "signIn": "Conectează-te",
+    "logoLabel": "CookCan. Scanează. Alege. Savurează."
   },
   "auth": {
     "lead": "Conectează-te și",
@@ -20,7 +21,9 @@
     "emailHint": "Adresa ta de e-mail",
     "send": "Trimite-mi un cod pe e-mail",
     "sent": "Introdu codul din 6 cifre pe care l-am trimis la {{email}}.",
-    "verify": "Verifică"
+    "verify": "Verifică",
+    "emailInvalid": "Introdu o adresă de e-mail validă, de exemplu nume@example.com.",
+    "codeLabel": "Cod de conectare"
   },
   "home": {
     "lead": "Ce ai azi",
@@ -36,7 +39,13 @@
     "savedCount_few": "{{count}} favorite",
     "savedCount_other": "{{count}} de favorite",
     "again": "Gătește din nou",
-    "empty": "Rețetele salvate vor apărea aici."
+    "empty": "Rețetele salvate vor apărea aici.",
+    "goodMorning": "Bună dimineața",
+    "goodAfternoon": "Bună ziua",
+    "goodEvening": "Bună seara",
+    "savedDishes": "Preparatele tale salvate",
+    "inspiration": "Inspirație pentru diseară",
+    "inspirationNote": "Atinge o bucătărie și pornește de la conținutul frigiderului"
   },
   "tabs": {
     "cook": "Gătește",
@@ -49,7 +58,17 @@
     "photos": "Poze",
     "looking": "Ne uităm prin frigiderul tău…",
     "allow": "Permite accesul la cameră",
-    "allowBody": "CookCan are nevoie de cameră ca să-ți fotografieze frigiderul."
+    "allowBody": "CookCan are nevoie de cameră ca să-ți fotografieze frigiderul.",
+    "flash": "Blitz",
+    "shutter": "Fă o fotografie",
+    "deniedTitle": "Lasă-ne să-ți vedem frigiderul",
+    "settings": "Deschide Setările",
+    "webTitle": "Camera este pe iPhone-ul tău",
+    "webBody": "Deschide CookCan pe iPhone ca să-ți fotografiezi frigiderul. Aici poți încerca un frigider de probă sau poți alege o fotografie.",
+    "sample": "Încearcă un frigider de probă",
+    "found_few": "S-au găsit {{count}} ingrediente",
+    "found_one": "S-a găsit {{count}} ingredient",
+    "found_other": "S-au găsit {{count}} de ingrediente"
   },
   "pick": {
     "step": "Pasul 2 din 3",
@@ -66,7 +85,17 @@
     "selected_other": "{{count}} selectate",
     "more": "Alege cel puțin trei pentru cele mai bune idei.",
     "next": "Alege bucătăria",
-    "rescan": "Scanează din nou"
+    "rescan": "Scanează din nou",
+    "basicsHint": "Ingredientele de bază din cămară pe care presupunem că le ai",
+    "dishes_few": "preparate pe care le poți găti",
+    "dishes_one": "preparat pe care îl poți găti",
+    "dishes_other": "de preparate pe care le poți găti",
+    "addMore_few": "Mai adaugă {{count}} ca să începi",
+    "addMore_one": "Mai adaugă {{count}} ca să începi",
+    "addMore_other": "Mai adaugă {{count}} ca să începi",
+    "ideas_one": "idee de încercat",
+    "ideas_few": "idei de încercat",
+    "ideas_other": "de idei de încercat"
   },
   "fix": {
     "lead": "Ne-a scăpat",
@@ -74,7 +103,9 @@
     "body": "Camera mai greșește. Adaugă ce i-a scăpat și atinge ce a recunoscut greșit ca să elimini.",
     "placeholder": "Scrie un ingredient",
     "yours": "Ingredientele tale",
-    "done": "Gata"
+    "done": "Gata",
+    "remove": "Elimină {{name}}",
+    "restore": "Adaugă la loc {{name}}"
   },
   "mood": {
     "step": "Pasul 3 din 3",
@@ -85,7 +116,8 @@
     "time": "Timp",
     "go": "Arată-mi ce pot găti",
     "min": "{{n}} min",
-    "any": "Oricare"
+    "any": "Oricare",
+    "summaryHint": "Selecția ta: {{summary}}"
   },
   "cuisine": {
     "surprise": "Surprinde-mă",
@@ -121,7 +153,19 @@
     "short": "Lipsește un ingredient",
     "shortNote": "Merită un drum scurt la magazin",
     "addItem": "Adaugă {{item}}",
-    "thinking": "Îți căutăm preparatele…"
+    "thinking": "Îți căutăm preparatele…",
+    "emptyTitle": "Încă nimic.",
+    "emptyBody": "Încearcă să relaxezi un filtru.",
+    "emptyCta": "Schimbă filtrele",
+    "retry": "Încearcă din nou",
+    "uses_few": "Folosește {{count}} dintre ingredientele tale",
+    "uses_one": "Folosește {{count}} dintre ingredientele tale",
+    "uses_other": "Folosește {{count}} dintre ingredientele tale",
+    "unlock_few": "Adaugă un ingredient și deblochezi încă {{count}} preparate",
+    "unlock_one": "Adaugă un ingredient și deblochezi încă {{count}} preparat",
+    "unlock_other": "Adaugă un ingredient și deblochezi încă {{count}} de preparate",
+    "refine": "Schimbă preferințele",
+    "limit": "Ai atins limita de azi. Încearcă din nou mâine."
   },
   "recipe": {
     "total": "Timp total",
@@ -131,7 +175,9 @@
     "ingredients": "Ingrediente",
     "method": "Mod de preparare",
     "start": "Începe să gătești",
-    "disclaimer": "Valorile nutriționale sunt estimative. Verifică etichetele dacă ai alergii."
+    "disclaimer": "Valorile nutriționale sunt estimative. Verifică etichetele dacă ai alergii.",
+    "have": "Ai deja",
+    "need": "Trebuie să cumperi"
   },
   "unlock": {
     "lead": "Aceasta a fost ultima ta scanare gratuită.",
@@ -140,19 +186,27 @@
     "b1": "Scanări și rețete nelimitate",
     "b2": "Toate bucătăriile și dietele, în limba ta",
     "b3": "Salvează favoritele și gătește pas cu pas",
-    "once": "Plată unică",
-    "onceNote": "Plătești o dată. Gătești pentru totdeauna.",
-    "oncePer": "o singură dată",
-    "best": "Cea mai bună ofertă",
-    "monthly": "Pro lunar",
-    "monthlyNote": "Anulezi oricând",
-    "monthlyPer": "pe lună",
-    "cta": "Deblochează cu {{price}}",
-    "ctaMonthly": "Începe Pro cu {{price}} pe lună",
     "restore": "Restabilește achizițiile",
     "terms": "Termeni",
     "privacy": "Confidențialitate",
-    "later": "Nu acum"
+    "later": "Nu acum",
+    "planYearly": "Anual",
+    "planSixMonth": "6 luni",
+    "planMonthly": "Lunar",
+    "perMonth": "{{price}} / lună",
+    "billedYearly": "Facturat {{price}} în fiecare an",
+    "billedSixMonth": "Facturat {{price}} la fiecare 6 luni",
+    "billedMonthly": "Facturat lunar",
+    "save": "Economisești {{percent}}%",
+    "bestValue": "Cea mai bună ofertă",
+    "ctaYearly": "Continuă · {{price}} pe an",
+    "ctaSixMonth": "Continuă · {{price}} la 6 luni",
+    "ctaMonthly2": "Continuă · {{price}} pe lună",
+    "disclosure": "Se reînnoiește automat. Anulezi oricând din Setări.",
+    "close": "Închide",
+    "plans": "Alege un plan",
+    "notYetTitle": "Abonamentele se deschid în curând",
+    "notYetBody": "Achizițiile nu sunt încă disponibile în această versiune. Nu s-a perceput nicio sumă."
   },
   "you": {
     "title": "Profil",
@@ -162,7 +216,23 @@
     "language": "Limbă",
     "languageNote": "Schimb-o din Configurări, pe iPhone",
     "signOut": "Deconectează-te",
-    "delete": "Șterge contul"
+    "delete": "Șterge contul",
+    "account": "Cont",
+    "subscription": "Abonament",
+    "proActive": "CookCan Pro",
+    "proNote": "Scanări și rețete nelimitate",
+    "scansUsed": "{{used}} din {{total}} scanări gratuite folosite",
+    "upgrade": "Treci la Pro",
+    "upgradeNote": "De la {{price}} pe lună, facturat anual",
+    "preferences": "Preferințe",
+    "privacyRow": "Politica de confidențialitate",
+    "termsRow": "Termeni de utilizare",
+    "legal": "Despre",
+    "signedIn": "Autentificat",
+    "dangerZone": "Acțiuni cont",
+    "scansLeft_few": "{{count}} scanări gratuite rămase",
+    "scansLeft_one": "{{count}} scanare gratuită rămasă",
+    "scansLeft_other": "{{count}} de scanări gratuite rămase"
   },
   "common": {
     "failed": "Nu a mers. Încearcă din nou.",
@@ -170,5 +240,26 @@
     "close": "Închide",
     "save": "Salvează",
     "share": "Distribuie"
+  },
+  "saved": {
+    "emptyTitle": "Nimic salvat încă",
+    "emptyBody": "Atinge inima la orice rețetă și te va aștepta aici.",
+    "emptyCta": "Începe să gătești",
+    "unsave": "Elimină din salvate",
+    "count_few": "{{count}} rețete",
+    "count_one": "{{count}} rețetă",
+    "count_other": "{{count}} de rețete"
+  },
+  "cook": {
+    "step": "Pasul {{n}} din {{total}}",
+    "next": "Înainte",
+    "exit": "Ieși din gătit",
+    "done": "Poftă bună!",
+    "doneBody": "Preparatul tău e gata. Respiră adânc, apoi savurează.",
+    "toRecipe": "Înapoi la rețetă",
+    "timerStart": "Pornește un cronometru de {{time}}",
+    "timerRunning": "Mai ai {{time}}. Atinge pentru a anula",
+    "timerDone": "Cronometrul s-a încheiat. Atinge pentru a reseta",
+    "timesUp": "S-a terminat timpul"
   }
 }

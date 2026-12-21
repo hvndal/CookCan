@@ -15,11 +15,17 @@ export class ServerRefusal extends Error {
 }
 export type Usage = { scansUsed: number; pro: boolean };
 
+/** A stuck model call must not hold the "looking" and "thinking" screens forever: give up after 45 s (AbortController, as Hermes may lack AbortSignal.timeout). */
+const TIMEOUT_MS = 45000;
 async function post<T>(path: string, body: unknown): Promise<T> {
   const token = await accessToken();
-  const res = await fetch(`${API}${path}`, { method: 'POST', headers: { 'content-type': 'application/json', ...(token ? { authorization: `Bearer ${token}` } : {}) }, body: JSON.stringify(body) });
-  if (!res.ok) throw new ServerRefusal(res.status, (await res.json().catch(() => null))?.usage);
-  return res.json();
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), TIMEOUT_MS);
+  try {
+    const res = await fetch(`${API}${path}`, { method: 'POST', signal: ctl.signal, headers: { 'content-type': 'application/json', ...(token ? { authorization: `Bearer ${token}` } : {}) }, body: JSON.stringify(body) });
+    if (!res.ok) throw new ServerRefusal(res.status, (await res.json().catch(() => null))?.usage);
+    return await res.json();
+  } finally { clearTimeout(timer); }
 }
 async function toBase64(uri: string): Promise<{ image: string; mimeType: string }> {
   const blob = await (await fetch(uri)).blob();

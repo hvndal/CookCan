@@ -30,6 +30,7 @@ function Routes() {
         <Stack.Screen name="cook/mood" />
         <Stack.Screen name="cook/results" />
         <Stack.Screen name="cook/recipe/[id]" />
+        <Stack.Screen name="cook/cooking" options={{ presentation: 'fullScreenModal', animation: 'fade' }} />
         <Stack.Screen name="unlock" options={{ presentation: 'modal' }} />
       </Stack.Protected>
     </Stack>
@@ -38,7 +39,7 @@ function Routes() {
 export default function RootLayout() {
   return (
     <StoreProvider>
-      <StatusBar style="dark" />
+      <StatusBar style="auto" />
       <Routes />
     </StoreProvider>
   );

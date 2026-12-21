@@ -5,7 +5,8 @@
     "body": "Fes una foto del que tens. Trobarem els plats que s’hi amaguen.",
     "start": "Comença",
     "have": "Ja tens un compte?",
-    "signIn": "Inicia la sessió"
+    "signIn": "Inicia la sessió",
+    "logoLabel": "CookCan. Escaneja. Tria. Gaudeix."
   },
   "auth": {
     "lead": "Inicia la sessió i",
@@ -20,7 +21,9 @@
     "emailHint": "La teva adreça electrònica",
     "send": "Envia’m un codi",
     "sent": "Introdueix el codi de 6 dígits que hem enviat a {{email}}.",
-    "verify": "Verifica"
+    "verify": "Verifica",
+    "emailInvalid": "Introdueix una adreça electrònica vàlida, com ara nom@example.com.",
+    "codeLabel": "Codi d’inici de sessió"
   },
   "home": {
     "lead": "Què hi ha avui",
@@ -36,7 +39,13 @@
     "savedCount_other": "{{count}} preferides",
     "savedCount_many": "{{count}} preferides",
     "again": "Torna a cuinar",
-    "empty": "Les receptes que desis apareixeran aquí."
+    "empty": "Les receptes que desis apareixeran aquí.",
+    "goodMorning": "Bon dia",
+    "goodAfternoon": "Bona tarda",
+    "goodEvening": "Bon vespre",
+    "savedDishes": "Els teus plats desats",
+    "inspiration": "La inspiració d’aquesta nit",
+    "inspirationNote": "Toca una cuina per començar amb la teva nevera"
   },
   "tabs": {
     "cook": "Cuina",
@@ -49,7 +58,17 @@
     "photos": "Fotos",
     "looking": "Estem donant un cop d’ull a la nevera…",
     "allow": "Permet la càmera",
-    "allowBody": "CookCan necessita la càmera per fotografiar la teva nevera."
+    "allowBody": "CookCan necessita la càmera per fotografiar la teva nevera.",
+    "flash": "Flaix",
+    "shutter": "Fes una foto",
+    "deniedTitle": "Deixa’ns veure la teva nevera",
+    "settings": "Obre Configuració",
+    "webTitle": "La càmera és al teu iPhone",
+    "webBody": "Obre CookCan al teu iPhone per fotografiar la nevera. Aquí pots provar una nevera d’exemple o triar una foto.",
+    "sample": "Prova una nevera d’exemple",
+    "found_many": "{{count}} ingredients trobats",
+    "found_one": "{{count}} ingredient trobat",
+    "found_other": "{{count}} ingredients trobats"
   },
   "pick": {
     "step": "Pas 2 de 3",
@@ -66,7 +85,17 @@
     "selected_many": "{{count}} seleccionats",
     "more": "Tria’n tres o més per tenir les millors idees.",
     "next": "Tria una cuina",
-    "rescan": "Torna a escanejar"
+    "rescan": "Torna a escanejar",
+    "basicsHint": "Bàsics de rebost que donem per fets",
+    "dishes_many": "plats que pots cuinar",
+    "dishes_one": "plat que pots cuinar",
+    "dishes_other": "plats que pots cuinar",
+    "addMore_many": "Afegeix-ne {{count}} més per començar",
+    "addMore_one": "Afegeix-ne {{count}} més per començar",
+    "addMore_other": "Afegeix-ne {{count}} més per començar",
+    "ideas_one": "idea per provar",
+    "ideas_many": "idees per provar",
+    "ideas_other": "idees per provar"
   },
   "fix": {
     "lead": "Se’ns ha escapat",
@@ -74,7 +103,9 @@
     "body": "La càmera es pot equivocar. Afegeix el que falti i toca el que no sigui correcte per treure-ho.",
     "placeholder": "Escriu un ingredient",
     "yours": "Els teus ingredients",
-    "done": "Fet"
+    "done": "Fet",
+    "remove": "Treu {{name}}",
+    "restore": "Torna a afegir {{name}}"
   },
   "mood": {
     "step": "Pas 3 de 3",
@@ -85,7 +116,8 @@
     "time": "Temps",
     "go": "Ensenya’m què puc preparar",
     "min": "{{n}} min",
-    "any": "Qualsevol"
+    "any": "Qualsevol",
+    "summaryHint": "La teva selecció: {{summary}}"
   },
   "cuisine": {
     "surprise": "Sorprèn-me",
@@ -121,7 +153,19 @@
     "short": "Et falta una cosa",
     "shortNote": "Val la pena una compra ràpida",
     "addItem": "Afegeix {{item}}",
-    "thinking": "Estem buscant els teus plats…"
+    "thinking": "Estem buscant els teus plats…",
+    "emptyTitle": "Encara res.",
+    "emptyBody": "Prova de relaxar algun filtre.",
+    "emptyCta": "Canvia els filtres",
+    "retry": "Torna-ho a provar",
+    "uses_many": "Fa servir {{count}} dels teus ingredients",
+    "uses_one": "Fa servir {{count}} dels teus ingredients",
+    "uses_other": "Fa servir {{count}} dels teus ingredients",
+    "unlock_many": "Afegeix un ingredient i desbloqueja {{count}} plats més",
+    "unlock_one": "Afegeix un ingredient i desbloqueja {{count}} plat més",
+    "unlock_other": "Afegeix un ingredient i desbloqueja {{count}} plats més",
+    "refine": "Canvia les preferències",
+    "limit": "Has arribat al límit d’avui. Torna-ho a provar demà."
   },
   "recipe": {
     "total": "Temps total",
@@ -131,7 +175,9 @@
     "ingredients": "Ingredients",
     "method": "Elaboració",
     "start": "Comença a cuinar",
-    "disclaimer": "Els valors nutricionals són aproximats. Si tens alguna al·lèrgia, revisa les etiquetes."
+    "disclaimer": "Els valors nutricionals són aproximats. Si tens alguna al·lèrgia, revisa les etiquetes.",
+    "have": "El tens",
+    "need": "Has de comprar-ho"
   },
   "unlock": {
     "lead": "Aquest era l’últim escaneig gratis.",
@@ -140,19 +186,27 @@
     "b1": "Escanejos i receptes il·limitats",
     "b2": "Totes les cuines i dietes, en la teva llengua",
     "b3": "Desa les preferides i cuina pas a pas",
-    "once": "Pagament únic",
-    "onceNote": "Paga un cop. Cuina per sempre.",
-    "oncePer": "un sol cop",
-    "best": "La millor opció",
-    "monthly": "Pro mensual",
-    "monthlyNote": "Cancel·la quan vulguis",
-    "monthlyPer": "al mes",
-    "cta": "Desbloqueja per {{price}}",
-    "ctaMonthly": "Comença Pro per {{price}} al mes",
     "restore": "Restaura les compres",
     "terms": "Termes",
     "privacy": "Privadesa",
-    "later": "Ara no"
+    "later": "Ara no",
+    "planYearly": "Anual",
+    "planSixMonth": "6 mesos",
+    "planMonthly": "Mensual",
+    "perMonth": "{{price}} / mes",
+    "billedYearly": "Es cobren {{price}} cada any",
+    "billedSixMonth": "Es cobren {{price}} cada 6 mesos",
+    "billedMonthly": "Cobrament mensual",
+    "save": "Estalvia un {{percent}} %",
+    "bestValue": "Millor preu",
+    "ctaYearly": "Continua · {{price}} l’any",
+    "ctaSixMonth": "Continua · {{price}} cada 6 mesos",
+    "ctaMonthly2": "Continua · {{price}} al mes",
+    "disclosure": "Es renova automàticament. Cancel·la quan vulguis a Configuració.",
+    "close": "Tanca",
+    "plans": "Tria un pla",
+    "notYetTitle": "Les subscripcions s’obriran aviat",
+    "notYetBody": "Les compres encara no estan disponibles en aquesta versió. No s’ha cobrat res."
   },
   "you": {
     "title": "Perfil",
@@ -162,7 +216,23 @@
     "language": "Idioma",
     "languageNote": "Canvia’l a la Configuració de l’iPhone",
     "signOut": "Tanca la sessió",
-    "delete": "Elimina el compte"
+    "delete": "Elimina el compte",
+    "account": "Compte",
+    "subscription": "Subscripció",
+    "proActive": "CookCan Pro",
+    "proNote": "Escaneigs i receptes il·limitats",
+    "scansUsed": "{{used}} de {{total}} escaneigs gratis fets servir",
+    "upgrade": "Passa’t a Pro",
+    "upgradeNote": "Des de {{price}} al mes, facturat anualment",
+    "preferences": "Preferències",
+    "privacyRow": "Política de privacitat",
+    "termsRow": "Condicions d’ús",
+    "legal": "Quant a",
+    "signedIn": "Sessió iniciada",
+    "dangerZone": "Accions del compte",
+    "scansLeft_many": "Et queden {{count}} escaneigs gratis",
+    "scansLeft_one": "Et queda {{count}} escaneig gratis",
+    "scansLeft_other": "Et queden {{count}} escaneigs gratis"
   },
   "common": {
     "failed": "No ha funcionat. Torna-ho a provar.",
@@ -170,5 +240,26 @@
     "close": "Tanca",
     "save": "Desa",
     "share": "Comparteix"
+  },
+  "saved": {
+    "emptyTitle": "Encara no has desat res",
+    "emptyBody": "Toca el cor en qualsevol recepta i t’esperarà aquí.",
+    "emptyCta": "Comença a cuinar",
+    "unsave": "Treu dels desats",
+    "count_many": "{{count}} receptes",
+    "count_one": "{{count}} recepta",
+    "count_other": "{{count}} receptes"
+  },
+  "cook": {
+    "step": "Pas {{n}} de {{total}}",
+    "next": "Següent",
+    "exit": "Surt de la cuina",
+    "done": "Bon profit!",
+    "doneBody": "El teu plat és a punt. Respira fondo i gaudeix-ne.",
+    "toRecipe": "Torna a la recepta",
+    "timerStart": "Inicia un temporitzador de {{time}}",
+    "timerRunning": "Queden {{time}}. Toca per cancel·lar",
+    "timerDone": "Temporitzador acabat. Toca per reiniciar",
+    "timesUp": "S’ha acabat el temps"
   }
 }

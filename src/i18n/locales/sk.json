@@ -5,7 +5,8 @@
     "body": "Odfoť, čo máš doma. Nájdeme jedlá, ktoré sa v tom skrývajú.",
     "start": "Začať",
     "have": "Už máš účet?",
-    "signIn": "Prihlásiť sa"
+    "signIn": "Prihlásiť sa",
+    "logoLabel": "CookCan. Naskenuj. Vyber. Vychutnaj."
   },
   "auth": {
     "lead": "Prihlás sa",
@@ -20,7 +21,9 @@
     "emailHint": "Tvoj e-mail",
     "send": "Poslať kód e-mailom",
     "sent": "Zadaj 6-miestny kód, ktorý sme ti poslali na {{email}}.",
-    "verify": "Overiť"
+    "verify": "Overiť",
+    "emailInvalid": "Zadaj platnú e-mailovú adresu, napríklad meno@example.com.",
+    "codeLabel": "Prihlasovací kód"
   },
   "home": {
     "lead": "Čo máš dnes",
@@ -38,7 +41,13 @@
     "savedCount_many": "{{count}} obľúbeného",
     "savedCount_other": "{{count}} obľúbených",
     "again": "Uvariť znova",
-    "empty": "Tu sa objavia tvoje uložené recepty."
+    "empty": "Tu sa objavia tvoje uložené recepty.",
+    "goodMorning": "Dobré ráno",
+    "goodAfternoon": "Dobrý deň",
+    "goodEvening": "Dobrý večer",
+    "savedDishes": "Tvoje uložené jedlá",
+    "inspiration": "Inšpirácia na dnešný večer",
+    "inspirationNote": "Klepni na kuchyňu a začni obsahom chladničky"
   },
   "tabs": {
     "cook": "Variť",
@@ -51,7 +60,18 @@
     "photos": "Fotky",
     "looking": "Pozeráme sa ti do chladničky…",
     "allow": "Povoliť fotoaparát",
-    "allowBody": "CookCan potrebuje fotoaparát, aby mohol odfotiť tvoju chladničku."
+    "allowBody": "CookCan potrebuje fotoaparát, aby mohol odfotiť tvoju chladničku.",
+    "flash": "Blesk",
+    "shutter": "Odfotiť",
+    "deniedTitle": "Ukáž nám svoju chladničku",
+    "settings": "Otvoriť Nastavenia",
+    "webTitle": "Fotoaparát je v tvojom iPhone",
+    "webBody": "Otvor CookCan na iPhone a odfoť chladničku. Tu si môžeš vyskúšať ukážkovú chladničku alebo vybrať fotku.",
+    "sample": "Vyskúšať ukážkovú chladničku",
+    "found_few": "Nájdené {{count}} suroviny",
+    "found_many": "Nájdené {{count}} suroviny",
+    "found_one": "Nájdená {{count}} surovina",
+    "found_other": "Nájdených {{count}} surovín"
   },
   "pick": {
     "step": "Krok 2 z 3",
@@ -69,7 +89,20 @@
     "selected_other": "Vybrané: {{count}}",
     "more": "Vyber aspoň tri, nech sú nápady čo najlepšie.",
     "next": "Vybrať kuchyňu",
-    "rescan": "Skenovať znova"
+    "rescan": "Skenovať znova",
+    "basicsHint": "Základné suroviny zo špajze, o ktorých predpokladáme, že ich máš",
+    "dishes_few": "jedlá, ktoré môžeš uvariť",
+    "dishes_many": "jedla, ktoré môžeš uvariť",
+    "dishes_one": "jedlo, ktoré môžeš uvariť",
+    "dishes_other": "jedál, ktoré môžeš uvariť",
+    "addMore_few": "Pridaj ešte {{count}} a môžeš začať",
+    "addMore_many": "Pridaj ešte {{count}} a môžeš začať",
+    "addMore_one": "Pridaj ešte {{count}} a môžeš začať",
+    "addMore_other": "Pridaj ešte {{count}} a môžeš začať",
+    "ideas_one": "nápad na vyskúšanie",
+    "ideas_few": "nápady na vyskúšanie",
+    "ideas_many": "nápadu na vyskúšanie",
+    "ideas_other": "nápadov na vyskúšanie"
   },
   "fix": {
     "lead": "Niečo nám",
@@ -77,7 +110,9 @@
     "body": "Fotoaparát sa môže pomýliť. Doplň, čo prehliadol, a ťuknutím odstráň, čo rozpoznal zle.",
     "placeholder": "Napíš surovinu",
     "yours": "Tvoje suroviny",
-    "done": "Hotovo"
+    "done": "Hotovo",
+    "remove": "Odstrániť: {{name}}",
+    "restore": "Pridať späť: {{name}}"
   },
   "mood": {
     "step": "Krok 3 z 3",
@@ -88,7 +123,8 @@
     "time": "Čas",
     "go": "Ukáž, čo si môžem uvariť",
     "min": "{{n}} min",
-    "any": "Ľubovoľne"
+    "any": "Ľubovoľne",
+    "summaryHint": "Tvoj výber: {{summary}}"
   },
   "cuisine": {
     "surprise": "Prekvap ma",
@@ -125,7 +161,21 @@
     "short": "Chýba jedna vec",
     "shortNote": "Oplatí sa skočiť do obchodu",
     "addItem": "Pridať: {{item}}",
-    "thinking": "Hľadáme jedlá pre teba…"
+    "thinking": "Hľadáme jedlá pre teba…",
+    "emptyTitle": "Zatiaľ nič.",
+    "emptyBody": "Skús uvoľniť niektorý filter.",
+    "emptyCta": "Zmeniť filtre",
+    "retry": "Skúsiť znova",
+    "uses_few": "Využíva {{count}} z tvojich surovín",
+    "uses_many": "Využíva {{count}} z tvojich surovín",
+    "uses_one": "Využíva {{count}} z tvojich surovín",
+    "uses_other": "Využíva {{count}} z tvojich surovín",
+    "unlock_few": "Pridaj jednu surovinu a odomkni ďalšie {{count}} jedlá",
+    "unlock_many": "Pridaj jednu surovinu a odomkni ďalšieho {{count}} jedla",
+    "unlock_one": "Pridaj jednu surovinu a odomkni ďalšie {{count}} jedlo",
+    "unlock_other": "Pridaj jednu surovinu a odomkni ďalších {{count}} jedál",
+    "refine": "Zmeniť preferencie",
+    "limit": "Dnešný limit je vyčerpaný. Skús to znova zajtra."
   },
   "recipe": {
     "total": "Celkový čas",
@@ -135,7 +185,9 @@
     "ingredients": "Suroviny",
     "method": "Postup",
     "start": "Začať variť",
-    "disclaimer": "Výživové hodnoty sú orientačné. Ak máš alergiu, skontroluj etikety."
+    "disclaimer": "Výživové hodnoty sú orientačné. Ak máš alergiu, skontroluj etikety.",
+    "have": "Máš",
+    "need": "Musíš kúpiť"
   },
   "unlock": {
     "lead": "To bol tvoj posledný sken zadarmo.",
@@ -144,19 +196,27 @@
     "b1": "Neobmedzené skeny a recepty",
     "b2": "Všetky kuchyne a diéty, v tvojom jazyku",
     "b3": "Ukladaj obľúbené a var krok za krokom",
-    "once": "Jednorazovo",
-    "onceNote": "Zaplať raz. Var navždy.",
-    "oncePer": "jednorazovo",
-    "best": "Najvýhodnejšie",
-    "monthly": "Pro mesačne",
-    "monthlyNote": "Zrušíš kedykoľvek",
-    "monthlyPer": "mesačne",
-    "cta": "Odomknúť za {{price}}",
-    "ctaMonthly": "Začať s Pro za {{price}} mesačne",
     "restore": "Obnoviť nákupy",
     "terms": "Podmienky",
     "privacy": "Súkromie",
-    "later": "Teraz nie"
+    "later": "Teraz nie",
+    "planYearly": "Ročné",
+    "planSixMonth": "6 mesiacov",
+    "planMonthly": "Mesačné",
+    "perMonth": "{{price}} / mesiac",
+    "billedYearly": "Účtuje sa {{price}} ročne",
+    "billedSixMonth": "Účtuje sa {{price}} každých 6 mesiacov",
+    "billedMonthly": "Účtuje sa mesačne",
+    "save": "Ušetri {{percent}} %",
+    "bestValue": "Najlepšia ponuka",
+    "ctaYearly": "Pokračovať · {{price}} ročne",
+    "ctaSixMonth": "Pokračovať · {{price}} za 6 mesiacov",
+    "ctaMonthly2": "Pokračovať · {{price}} mesačne",
+    "disclosure": "Obnovuje sa automaticky. Zrušiť môžeš kedykoľvek v Nastaveniach.",
+    "close": "Zavrieť",
+    "plans": "Vyber si plán",
+    "notYetTitle": "Predplatné čoskoro spustíme",
+    "notYetBody": "Nákupy zatiaľ v tejto verzii nie sú dostupné. Nič sa neúčtovalo."
   },
   "you": {
     "title": "Profil",
@@ -166,7 +226,24 @@
     "language": "Jazyk",
     "languageNote": "Zmeníš ho v Nastaveniach iPhonu",
     "signOut": "Odhlásiť sa",
-    "delete": "Vymazať účet"
+    "delete": "Vymazať účet",
+    "account": "Účet",
+    "subscription": "Predplatné",
+    "proActive": "CookCan Pro",
+    "proNote": "Neobmedzené skeny a recepty",
+    "scansUsed": "Využité {{used}} z {{total}} skenov zadarmo",
+    "upgrade": "Prejsť na Pro",
+    "upgradeNote": "Od {{price}} mesačne, účtuje sa ročne",
+    "preferences": "Predvoľby",
+    "privacyRow": "Zásady ochrany osobných údajov",
+    "termsRow": "Podmienky používania",
+    "legal": "O aplikácii",
+    "signedIn": "Prihlásený",
+    "dangerZone": "Akcie s účtom",
+    "scansLeft_few": "Zostávajú {{count}} skeny zadarmo",
+    "scansLeft_many": "Zostáva {{count}} skenu zadarmo",
+    "scansLeft_one": "Zostáva {{count}} sken zadarmo",
+    "scansLeft_other": "Zostáva {{count}} skenov zadarmo"
   },
   "common": {
     "failed": "Nepodarilo sa. Skús to znova.",
@@ -174,5 +251,27 @@
     "close": "Zavrieť",
     "save": "Uložiť",
     "share": "Zdieľať"
+  },
+  "saved": {
+    "emptyTitle": "Zatiaľ nič uložené",
+    "emptyBody": "Klepni na srdiečko pri ľubovoľnom recepte a bude na teba čakať tu.",
+    "emptyCta": "Začať variť",
+    "unsave": "Odstrániť z uložených",
+    "count_few": "{{count}} recepty",
+    "count_many": "{{count}} receptu",
+    "count_one": "{{count}} recept",
+    "count_other": "{{count}} receptov"
+  },
+  "cook": {
+    "step": "Krok {{n}} z {{total}}",
+    "next": "Ďalej",
+    "exit": "Ukončiť varenie",
+    "done": "Dobrú chuť!",
+    "doneBody": "Jedlo je hotové. Nadýchni sa a pusti sa doň.",
+    "toRecipe": "Späť na recept",
+    "timerStart": "Spustiť časovač na {{time}}",
+    "timerRunning": "Zostáva {{time}}. Klepnutím zrušíš",
+    "timerDone": "Časovač dobehol. Klepnutím vynuluješ",
+    "timesUp": "Čas vypršal"
   }
 }

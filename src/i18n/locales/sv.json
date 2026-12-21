@@ -5,7 +5,8 @@
     "body": "Ta en bild på det du har hemma. Vi hittar rätterna som gömmer sig där.",
     "start": "Kom igång",
     "have": "Har du redan ett konto?",
-    "signIn": "Logga in"
+    "signIn": "Logga in",
+    "logoLabel": "CookCan. Skanna. Välj. Njut."
   },
   "auth": {
     "lead": "Logga in och",
@@ -20,7 +21,9 @@
     "emailHint": "Din e-postadress",
     "send": "Mejla mig en kod",
     "sent": "Ange den 6-siffriga koden som vi skickade till {{email}}.",
-    "verify": "Verifiera"
+    "verify": "Verifiera",
+    "emailInvalid": "Ange en giltig e-postadress, till exempel namn@example.com.",
+    "codeLabel": "Inloggningskod"
   },
   "home": {
     "lead": "Vad finns i",
@@ -34,7 +37,13 @@
     "savedCount_one": "{{count}} favorit",
     "savedCount_other": "{{count}} favoriter",
     "again": "Laga igen",
-    "empty": "Dina sparade recept hamnar här."
+    "empty": "Dina sparade recept hamnar här.",
+    "goodMorning": "God morgon",
+    "goodAfternoon": "God eftermiddag",
+    "goodEvening": "God kväll",
+    "savedDishes": "Dina sparade rätter",
+    "inspiration": "Kvällens inspiration",
+    "inspirationNote": "Tryck på ett kök och börja med ditt kylskåp"
   },
   "tabs": {
     "cook": "Laga",
@@ -47,7 +56,16 @@
     "photos": "Bilder",
     "looking": "Kikar in i ditt kylskåp…",
     "allow": "Tillåt kameran",
-    "allowBody": "CookCan behöver kameran för att fota ditt kylskåp."
+    "allowBody": "CookCan behöver kameran för att fota ditt kylskåp.",
+    "flash": "Blixt",
+    "shutter": "Ta foto",
+    "deniedTitle": "Låt oss se ditt kylskåp",
+    "settings": "Öppna Inställningar",
+    "webTitle": "Kameran finns i din iPhone",
+    "webBody": "Öppna CookCan på din iPhone för att fotografera kylskåpet. Här kan du prova ett exempelkylskåp eller välja ett foto.",
+    "sample": "Prova ett exempelkylskåp",
+    "found_one": "Hittade {{count}} ingrediens",
+    "found_other": "Hittade {{count}} ingredienser"
   },
   "pick": {
     "step": "Steg 2 av 3",
@@ -63,7 +81,14 @@
     "selected_other": "{{count}} valda",
     "more": "Välj tre eller fler för de bästa idéerna.",
     "next": "Välj kök",
-    "rescan": "Skanna igen"
+    "rescan": "Skanna igen",
+    "basicsHint": "Basvaror från skafferiet som vi utgår från att du har",
+    "dishes_one": "rätt du kan laga",
+    "dishes_other": "rätter du kan laga",
+    "addMore_one": "Lägg till {{count}} till för att börja",
+    "addMore_other": "Lägg till {{count}} till för att börja",
+    "ideas_one": "idé att prova",
+    "ideas_other": "idéer att prova"
   },
   "fix": {
     "lead": "Missade vi",
@@ -71,7 +96,9 @@
     "body": "Kameran kan ta fel ibland. Lägg till det den missade och tryck på det som blev fel för att ta bort det.",
     "placeholder": "Skriv en ingrediens",
     "yours": "Dina ingredienser",
-    "done": "Klar"
+    "done": "Klar",
+    "remove": "Ta bort {{name}}",
+    "restore": "Lägg tillbaka {{name}}"
   },
   "mood": {
     "step": "Steg 3 av 3",
@@ -82,7 +109,8 @@
     "time": "Tid",
     "go": "Visa vad jag kan laga",
     "min": "{{n}} min",
-    "any": "Valfritt"
+    "any": "Valfritt",
+    "summaryHint": "Ditt val: {{summary}}"
   },
   "cuisine": {
     "surprise": "Överraska mig",
@@ -117,7 +145,17 @@
     "short": "En sak saknas",
     "shortNote": "Värt en snabb tur till affären",
     "addItem": "Lägg till {{item}}",
-    "thinking": "Letar fram dina rätter…"
+    "thinking": "Letar fram dina rätter…",
+    "emptyTitle": "Inget än.",
+    "emptyBody": "Prova att lätta på ett filter.",
+    "emptyCta": "Ändra filter",
+    "retry": "Försök igen",
+    "uses_one": "Använder {{count}} av dina ingredienser",
+    "uses_other": "Använder {{count}} av dina ingredienser",
+    "unlock_one": "Lägg till en ingrediens och lås upp {{count}} rätt till",
+    "unlock_other": "Lägg till en ingrediens och lås upp {{count}} rätter till",
+    "refine": "Ändra preferenser",
+    "limit": "Du har nått dagens gräns. Försök igen i morgon."
   },
   "recipe": {
     "total": "Total tid",
@@ -127,7 +165,9 @@
     "ingredients": "Ingredienser",
     "method": "Gör så här",
     "start": "Börja laga",
-    "disclaimer": "Näringsvärdena är uppskattningar. Läs på förpackningen om du har en allergi."
+    "disclaimer": "Näringsvärdena är uppskattningar. Läs på förpackningen om du har en allergi.",
+    "have": "Du har det",
+    "need": "Du behöver köpa det"
   },
   "unlock": {
     "lead": "Det var din sista gratisskanning.",
@@ -136,19 +176,27 @@
     "b1": "Obegränsat med skanningar och recept",
     "b2": "Alla kök och koster, på ditt språk",
     "b3": "Spara favoriter och laga steg för steg",
-    "once": "Engångsköp",
-    "onceNote": "Betala en gång. Laga för alltid.",
-    "oncePer": "engångsbelopp",
-    "best": "Mest prisvärt",
-    "monthly": "Pro per månad",
-    "monthlyNote": "Avsluta när du vill",
-    "monthlyPer": "per månad",
-    "cta": "Lås upp för {{price}}",
-    "ctaMonthly": "Starta Pro för {{price}} i månaden",
     "restore": "Återställ köp",
     "terms": "Villkor",
     "privacy": "Integritet",
-    "later": "Inte nu"
+    "later": "Inte nu",
+    "planYearly": "Årlig",
+    "planSixMonth": "6 månader",
+    "planMonthly": "Månatlig",
+    "perMonth": "{{price}} / månad",
+    "billedYearly": "Faktureras {{price}} varje år",
+    "billedSixMonth": "Faktureras {{price}} var 6:e månad",
+    "billedMonthly": "Faktureras månadsvis",
+    "save": "Spara {{percent}} %",
+    "bestValue": "Bäst värde",
+    "ctaYearly": "Fortsätt · {{price}} per år",
+    "ctaSixMonth": "Fortsätt · {{price}} per 6 månader",
+    "ctaMonthly2": "Fortsätt · {{price}} per månad",
+    "disclosure": "Förnyas automatiskt. Avsluta när som helst i Inställningar.",
+    "close": "Stäng",
+    "plans": "Välj en plan",
+    "notYetTitle": "Prenumerationer öppnar snart",
+    "notYetBody": "Köp är inte tillgängliga i den här versionen än. Inget har debiterats."
   },
   "you": {
     "title": "Du",
@@ -158,7 +206,22 @@
     "language": "Språk",
     "languageNote": "Ändra det i iPhone-inställningarna",
     "signOut": "Logga ut",
-    "delete": "Radera konto"
+    "delete": "Radera konto",
+    "account": "Konto",
+    "subscription": "Prenumeration",
+    "proActive": "CookCan Pro",
+    "proNote": "Obegränsade skanningar och recept",
+    "scansUsed": "{{used}} av {{total}} gratis skanningar använda",
+    "upgrade": "Skaffa Pro",
+    "upgradeNote": "Från {{price}} i månaden, faktureras årligen",
+    "preferences": "Inställningar",
+    "privacyRow": "Integritetspolicy",
+    "termsRow": "Användarvillkor",
+    "legal": "Om",
+    "signedIn": "Inloggad",
+    "dangerZone": "Kontoåtgärder",
+    "scansLeft_one": "{{count}} gratis skanning kvar",
+    "scansLeft_other": "{{count}} gratis skanningar kvar"
   },
   "common": {
     "failed": "Det gick inte. Försök igen.",
@@ -166,5 +229,25 @@
     "close": "Stäng",
     "save": "Spara",
     "share": "Dela"
+  },
+  "saved": {
+    "emptyTitle": "Inget sparat än",
+    "emptyBody": "Tryck på hjärtat på ett recept så väntar det på dig här.",
+    "emptyCta": "Börja laga mat",
+    "unsave": "Ta bort från sparade",
+    "count_one": "{{count}} recept",
+    "count_other": "{{count}} recept"
+  },
+  "cook": {
+    "step": "Steg {{n}} av {{total}}",
+    "next": "Nästa",
+    "exit": "Avsluta matlagningen",
+    "done": "Smaklig måltid!",
+    "doneBody": "Din rätt är klar. Andas ut och sätt tänderna i den.",
+    "toRecipe": "Tillbaka till receptet",
+    "timerStart": "Starta en timer på {{time}}",
+    "timerRunning": "{{time}} kvar. Tryck för att avbryta",
+    "timerDone": "Timern är klar. Tryck för att nollställa",
+    "timesUp": "Tiden är ute"
   }
 }

@@ -5,8 +5,9 @@ import { useTranslation } from 'react-i18next';
 import { KeyboardAvoidingView, Platform, ScrollView, TextInput, View } from 'react-native';
 
 import { useStore } from '@/lib/store';
-import { Button, Headline, IconBtn, IngredientChip, Row, Screen, Txt } from '@/ui/kit';
-import { c, r, s } from '@/ui/theme';
+import { IngredientTile, tileGap } from '@/ui/ingredients';
+import { Button, Headline, IconBtn, Row, Screen, Txt } from '@/ui/kit';
+import { c, r, s, shadow } from '@/ui/theme';
 
 /** Typing is the safety net for when the camera gets something wrong. */
 export default function Fix() {
@@ -22,15 +23,20 @@ export default function Fix() {
             <Headline lead={t('fix.lead')} poster={t('fix.poster')} />
             <Txt v="bodyM" color={c.muted}>{t('fix.body')}</Txt>
           </View>
-          <Row gap={s.sm} style={{ backgroundColor: c.surface, borderWidth: 2, borderColor: c.raspberry, borderRadius: r.md, paddingStart: s.lg, paddingEnd: s.sm, minHeight: 56 }}>
+          <Row gap={s.sm} style={{ backgroundColor: c.surface, borderRadius: r.xl, paddingStart: s.lg, paddingEnd: s.sm, minHeight: 56, ...shadow.card }}>
             <Search size={20} color={c.muted} />
             <TextInput value={text} onChangeText={setText} onSubmitEditing={add} placeholder={t('fix.placeholder')} placeholderTextColor={c.muted} returnKeyType="done" autoFocus
               style={{ flex: 1, fontSize: 17, color: c.ink, paddingVertical: s.md }} accessibilityLabel={t('fix.placeholder')} />
             <IconBtn label={t('pick.add')} onPress={add}><Plus size={22} color={c.raspberry} /></IconBtn>
           </Row>
           <View style={{ gap: s.md }}>
-            <Txt v="eyebrow" color={c.muted}>{t('fix.yours')}</Txt>
-            <Row wrap>{ingredients.map((i) => <IngredientChip key={i.id} label={i.name} selected={i.selected} onPress={() => toggleIngredient(i.id)} />)}</Row>
+            <Txt v="title">{t('fix.yours')}</Txt>
+            <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: tileGap }}>
+              {ingredients.map((i, idx) => (
+                <IngredientTile key={i.id} ing={i} index={idx} selected={i.selected} badge="x"
+                  label={t(i.selected ? 'fix.remove' : 'fix.restore', { name: i.name })} onPress={() => toggleIngredient(i.id)} />
+              ))}
+            </View>
           </View>
         </ScrollView>
         <View style={{ padding: s.xxl, paddingTop: s.md }}><Button label={t('fix.done')} onPress={() => router.back()} /></View>

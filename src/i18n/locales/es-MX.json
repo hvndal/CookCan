@@ -5,7 +5,8 @@
   },
   "auth": {
     "freeBody": "Pruébalo con tu propio refri antes de pagar.",
-    "sent": "Ingresa el código de 6 dígitos que te enviamos a {{email}}."
+    "sent": "Ingresa el código de 6 dígitos que te enviamos a {{email}}.",
+    "emailInvalid": "Ingresa un correo electrónico válido, como nombre@example.com."
   },
   "home": {
     "scanTitle": "Escanea tu refri",
@@ -44,7 +45,8 @@
     "readyNote": "Tienes todo",
     "shortNote": "Vale una vuelta rápida al súper",
     "addItem": "Agrega {{item}}",
-    "thinking": "Buscando tus platillos…"
+    "thinking": "Buscando tus platillos…",
+    "limit": "Llegaste al límite de hoy. Inténtalo de nuevo mañana."
   },
   "recipe": {
     "servings": "Porciones",
@@ -57,5 +59,8 @@
   },
   "common": {
     "failed": "No funcionó. Inténtalo de nuevo."
+  },
+  "unlock": {
+    "notYetBody": "Las compras aún no están disponibles en esta versión. No se te cobró nada."
   }
 }

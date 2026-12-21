@@ -5,7 +5,8 @@
     "body": "Ota kuva siitä, mitä sinulla on. Me löydämme siihen kätkeytyvät ruoat.",
     "start": "Aloita",
     "have": "Onko sinulla jo tili?",
-    "signIn": "Kirjaudu sisään"
+    "signIn": "Kirjaudu sisään",
+    "logoLabel": "CookCan. Skannaa. Valitse. Nauti."
   },
   "auth": {
     "lead": "Kirjaudu sisään ja",
@@ -20,7 +21,9 @@
     "emailHint": "Sähköpostiosoitteesi",
     "send": "Lähetä koodi sähköpostiin",
     "sent": "Syötä 6-numeroinen koodi, jonka lähetimme osoitteeseen {{email}}.",
-    "verify": "Vahvista"
+    "verify": "Vahvista",
+    "emailInvalid": "Anna kelvollinen sähköpostiosoite, esimerkiksi nimi@example.com.",
+    "codeLabel": "Kirjautumiskoodi"
   },
   "home": {
     "lead": "Mitä keittiöstäsi",
@@ -34,7 +37,13 @@
     "savedCount_one": "{{count}} suosikki",
     "savedCount_other": "{{count}} suosikkia",
     "again": "Kokkaa uudelleen",
-    "empty": "Tallentamasi reseptit näkyvät täällä."
+    "empty": "Tallentamasi reseptit näkyvät täällä.",
+    "goodMorning": "Hyvää huomenta",
+    "goodAfternoon": "Hyvää päivää",
+    "goodEvening": "Hyvää iltaa",
+    "savedDishes": "Tallennetut ruokasi",
+    "inspiration": "Illan inspiraatio",
+    "inspirationNote": "Napauta keittiötä ja aloita jääkaapistasi"
   },
   "tabs": {
     "cook": "Kokkaa",
@@ -47,7 +56,16 @@
     "photos": "Kuvat",
     "looking": "Kurkistetaan jääkaappiisi…",
     "allow": "Salli kamera",
-    "allowBody": "CookCan tarvitsee kameraa jääkaappisi kuvaamiseen."
+    "allowBody": "CookCan tarvitsee kameraa jääkaappisi kuvaamiseen.",
+    "flash": "Salama",
+    "shutter": "Ota kuva",
+    "deniedTitle": "Näytä meille jääkaappisi",
+    "settings": "Avaa Asetukset",
+    "webTitle": "Kamera on iPhonessasi",
+    "webBody": "Avaa CookCan iPhonellasi kuvataksesi jääkaappisi. Täällä voit kokeilla esimerkkijääkaappia tai valita kuvan.",
+    "sample": "Kokeile esimerkkijääkaappia",
+    "found_one": "Löytyi {{count}} ainesosa",
+    "found_other": "Löytyi {{count}} ainesosaa"
   },
   "pick": {
     "step": "Vaihe 2/3",
@@ -63,7 +81,14 @@
     "selected_other": "{{count}} valittu",
     "more": "Valitse vähintään kolme, niin saat parhaat ideat.",
     "next": "Valitse keittiö",
-    "rescan": "Skannaa uudelleen"
+    "rescan": "Skannaa uudelleen",
+    "basicsHint": "Ruokakaapin perusasiat, jotka oletamme sinulla olevan",
+    "dishes_one": "ruoka, jonka voit tehdä",
+    "dishes_other": "ruokaa, jotka voit tehdä",
+    "addMore_one": "Lisää vielä {{count}} aloittaaksesi",
+    "addMore_other": "Lisää vielä {{count}} aloittaaksesi",
+    "ideas_one": "kokeiltava idea",
+    "ideas_other": "kokeiltavaa ideaa"
   },
   "fix": {
     "lead": "Jäikö jotain",
@@ -71,7 +96,9 @@
     "body": "Kamera voi erehtyä. Lisää puuttuvat ainekset ja poista väärin tunnistetut napauttamalla niitä.",
     "placeholder": "Kirjoita ainesosa",
     "yours": "Omat aineksesi",
-    "done": "Valmis"
+    "done": "Valmis",
+    "remove": "Poista {{name}}",
+    "restore": "Lisää {{name}} takaisin"
   },
   "mood": {
     "step": "Vaihe 3/3",
@@ -82,7 +109,8 @@
     "time": "Aika",
     "go": "Näytä, mitä voin valmistaa",
     "min": "{{n}} min",
-    "any": "Ei väliä"
+    "any": "Ei väliä",
+    "summaryHint": "Valintasi: {{summary}}"
   },
   "cuisine": {
     "surprise": "Yllätä minut",
@@ -117,7 +145,17 @@
     "short": "Yksi aines puuttuu",
     "shortNote": "Pienen kauppareissun arvoinen",
     "addItem": "Lisää {{item}}",
-    "thinking": "Etsitään sinulle ruokia…"
+    "thinking": "Etsitään sinulle ruokia…",
+    "emptyTitle": "Ei vielä mitään.",
+    "emptyBody": "Kokeile höllentää jotain suodatinta.",
+    "emptyCta": "Muuta suodattimia",
+    "retry": "Yritä uudelleen",
+    "uses_one": "Käyttää {{count}} ainesosaasi",
+    "uses_other": "Käyttää {{count}} ainesosaasi",
+    "unlock_one": "Lisää yksi ainesosa ja avaa vielä {{count}} ruoka",
+    "unlock_other": "Lisää yksi ainesosa ja avaa vielä {{count}} ruokaa",
+    "refine": "Muuta mieltymyksiä",
+    "limit": "Päivän raja on täynnä. Yritä huomenna uudelleen."
   },
   "recipe": {
     "total": "Kokonaisaika",
@@ -127,7 +165,9 @@
     "ingredients": "Ainekset",
     "method": "Valmistus",
     "start": "Aloita kokkaus",
-    "disclaimer": "Ravintoarvot ovat arvioita. Tarkista pakkausmerkinnät, jos sinulla on allergia."
+    "disclaimer": "Ravintoarvot ovat arvioita. Tarkista pakkausmerkinnät, jos sinulla on allergia.",
+    "have": "Sinulla on",
+    "need": "Pitää ostaa"
   },
   "unlock": {
     "lead": "Se oli viimeinen ilmainen skannauksesi.",
@@ -136,19 +176,27 @@
     "b1": "Rajattomasti skannauksia ja reseptejä",
     "b2": "Kaikki keittiöt ja ruokavaliot omalla kielelläsi",
     "b3": "Tallenna suosikit ja kokkaa vaihe vaiheelta",
-    "once": "Kertaosto",
-    "onceNote": "Maksa kerran. Kokkaa aina.",
-    "oncePer": "kertamaksu",
-    "best": "Paras tarjous",
-    "monthly": "Pro kuukausittain",
-    "monthlyNote": "Peru milloin tahansa",
-    "monthlyPer": "kuukaudessa",
-    "cta": "Avaa hintaan {{price}}",
-    "ctaMonthly": "Aloita Pro hintaan {{price}}/kk",
     "restore": "Palauta ostot",
     "terms": "Käyttöehdot",
     "privacy": "Tietosuoja",
-    "later": "Ei nyt"
+    "later": "Ei nyt",
+    "planYearly": "Vuosittain",
+    "planSixMonth": "6 kuukautta",
+    "planMonthly": "Kuukausittain",
+    "perMonth": "{{price}} / kk",
+    "billedYearly": "Laskutetaan {{price}} joka vuosi",
+    "billedSixMonth": "Laskutetaan {{price}} 6 kuukauden välein",
+    "billedMonthly": "Laskutetaan kuukausittain",
+    "save": "Säästä {{percent}} %",
+    "bestValue": "Paras hinta",
+    "ctaYearly": "Jatka · {{price}} vuodessa",
+    "ctaSixMonth": "Jatka · {{price}} 6 kuukaudessa",
+    "ctaMonthly2": "Jatka · {{price}} kuukaudessa",
+    "disclosure": "Uusiutuu automaattisesti. Peruuta milloin tahansa Asetuksissa.",
+    "close": "Sulje",
+    "plans": "Valitse tilaus",
+    "notYetTitle": "Tilaukset avautuvat pian",
+    "notYetBody": "Ostokset eivät ole vielä käytettävissä tässä versiossa. Mitään ei veloitettu."
   },
   "you": {
     "title": "Profiili",
@@ -158,7 +206,22 @@
     "language": "Kieli",
     "languageNote": "Vaihda se iPhonen Asetuksista",
     "signOut": "Kirjaudu ulos",
-    "delete": "Poista tili"
+    "delete": "Poista tili",
+    "account": "Tili",
+    "subscription": "Tilaus",
+    "proActive": "CookCan Pro",
+    "proNote": "Rajattomasti skannauksia ja reseptejä",
+    "scansUsed": "{{used}} / {{total}} ilmaista skannausta käytetty",
+    "upgrade": "Hanki Pro",
+    "upgradeNote": "Alkaen {{price}} kuukaudessa, laskutetaan vuosittain",
+    "preferences": "Asetukset",
+    "privacyRow": "Tietosuojakäytäntö",
+    "termsRow": "Käyttöehdot",
+    "legal": "Tietoja",
+    "signedIn": "Kirjautunut sisään",
+    "dangerZone": "Tilin toiminnot",
+    "scansLeft_one": "{{count}} ilmainen skannaus jäljellä",
+    "scansLeft_other": "{{count}} ilmaista skannausta jäljellä"
   },
   "common": {
     "failed": "Se ei onnistunut. Yritä uudelleen.",
@@ -166,5 +229,25 @@
     "close": "Sulje",
     "save": "Tallenna",
     "share": "Jaa"
+  },
+  "saved": {
+    "emptyTitle": "Ei vielä tallennettuja",
+    "emptyBody": "Napauta reseptin sydäntä, niin se odottaa sinua täällä.",
+    "emptyCta": "Aloita kokkaus",
+    "unsave": "Poista tallennetuista",
+    "count_one": "{{count}} resepti",
+    "count_other": "{{count}} reseptiä"
+  },
+  "cook": {
+    "step": "Vaihe {{n}} / {{total}}",
+    "next": "Seuraava",
+    "exit": "Poistu kokkauksesta",
+    "done": "Hyvää ruokahalua!",
+    "doneBody": "Ruokasi on valmis. Hengähdä hetki ja nauti.",
+    "toRecipe": "Takaisin reseptiin",
+    "timerStart": "Aseta ajastin: {{time}}",
+    "timerRunning": "{{time}} jäljellä. Peruuta napauttamalla",
+    "timerDone": "Ajastin päättyi. Nollaa napauttamalla",
+    "timesUp": "Aika loppui"
   }
 }

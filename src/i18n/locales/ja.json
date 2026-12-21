@@ -5,7 +5,8 @@
     "body": "冷蔵庫の写真を撮るだけ。今ある食材で作れる料理を見つけます。",
     "start": "はじめる",
     "have": "アカウントをお持ちですか？",
-    "signIn": "ログイン"
+    "signIn": "ログイン",
+    "logoLabel": "CookCan。スキャン、選んで、味わおう。"
   },
   "auth": {
     "lead": "ログインして、",
@@ -20,7 +21,9 @@
     "emailHint": "メールアドレス",
     "send": "コードをメールで受け取る",
     "sent": "{{email}} に送信した6桁のコードを入力してください。",
-    "verify": "確認"
+    "verify": "確認",
+    "emailInvalid": "name@example.com のような、有効なメールアドレスを入力してください。",
+    "codeLabel": "ログインコード"
   },
   "home": {
     "lead": "今日のキッチンには、",
@@ -32,7 +35,13 @@
     "saved": "保存したレシピ",
     "savedCount_other": "お気に入り{{count}}件",
     "again": "もう一度作る",
-    "empty": "保存したレシピはここに表示されます。"
+    "empty": "保存したレシピはここに表示されます。",
+    "goodMorning": "おはようございます",
+    "goodAfternoon": "こんにちは",
+    "goodEvening": "こんばんは",
+    "savedDishes": "保存した料理",
+    "inspiration": "今夜のインスピレーション",
+    "inspirationNote": "料理ジャンルをタップして、冷蔵庫の中身から始めましょう"
   },
   "tabs": {
     "cook": "料理",
@@ -45,7 +54,15 @@
     "photos": "写真",
     "looking": "冷蔵庫の中を確認中…",
     "allow": "カメラを許可",
-    "allowBody": "冷蔵庫を撮影するために、CookCanにカメラへのアクセスを許可してください。"
+    "allowBody": "冷蔵庫を撮影するために、CookCanにカメラへのアクセスを許可してください。",
+    "flash": "フラッシュ",
+    "shutter": "写真を撮る",
+    "deniedTitle": "冷蔵庫を見せてください",
+    "settings": "設定を開く",
+    "webTitle": "カメラはiPhoneで使えます",
+    "webBody": "iPhoneでCookCanを開いて、冷蔵庫を撮影してください。ここではサンプルの冷蔵庫を試したり、写真を選んだりできます。",
+    "sample": "サンプルの冷蔵庫を試す",
+    "found_other": "食材を{{count}}個見つけました"
   },
   "pick": {
     "step": "ステップ2/3",
@@ -60,7 +77,11 @@
     "selected_other": "{{count}}個を選択中",
     "more": "3つ以上選ぶと、ぴったりの提案が見つかります。",
     "next": "料理のジャンルを選ぶ",
-    "rescan": "再スキャン"
+    "rescan": "再スキャン",
+    "basicsHint": "あるものとして考えている基本の常備品",
+    "dishes_other": "作れる料理",
+    "addMore_other": "あと{{count}}個追加してスタート",
+    "ideas_other": "試したいアイデア"
   },
   "fix": {
     "lead": "見逃した食材は",
@@ -68,7 +89,9 @@
     "body": "カメラが間違えることもあります。抜けている食材を追加し、間違っているものはタップして削除してください。",
     "placeholder": "食材を入力",
     "yours": "あなたの食材",
-    "done": "完了"
+    "done": "完了",
+    "remove": "{{name}}を削除",
+    "restore": "{{name}}を元に戻す"
   },
   "mood": {
     "step": "ステップ3/3",
@@ -79,7 +102,8 @@
     "time": "調理時間",
     "go": "作れる料理を見る",
     "min": "{{n}}分",
-    "any": "指定なし"
+    "any": "指定なし",
+    "summaryHint": "選択中：{{summary}}"
   },
   "cuisine": {
     "surprise": "おまかせ",
@@ -113,7 +137,15 @@
     "short": "あと1品で作れる",
     "shortNote": "ちょっと買い足す価値あり",
     "addItem": "{{item}}を追加",
-    "thinking": "料理を探しています…"
+    "thinking": "料理を探しています…",
+    "emptyTitle": "まだありません。",
+    "emptyBody": "条件をゆるめてみてください。",
+    "emptyCta": "条件を変更",
+    "retry": "もう一度試す",
+    "uses_other": "手持ちの食材を{{count}}個使います",
+    "unlock_other": "食材をあと1つ足すと、さらに{{count}}品が作れます",
+    "refine": "好みを変更",
+    "limit": "本日の上限に達しました。明日もう一度お試しください。"
   },
   "recipe": {
     "total": "合計時間",
@@ -123,7 +155,9 @@
     "ingredients": "材料",
     "method": "作り方",
     "start": "調理をはじめる",
-    "disclaimer": "栄養成分は目安です。アレルギーのある方は食品表示をご確認ください。"
+    "disclaimer": "栄養成分は目安です。アレルギーのある方は食品表示をご確認ください。",
+    "have": "持っています",
+    "need": "買う必要があります"
   },
   "unlock": {
     "lead": "無料スキャンを使い切りました。",
@@ -132,19 +166,27 @@
     "b1": "スキャンもレシピも無制限",
     "b2": "あらゆるジャンルと食事スタイルを、あなたの言語で",
     "b3": "お気に入りを保存して、手順どおりに調理",
-    "once": "買い切り",
-    "onceNote": "一度の支払いで、ずっと使える。",
-    "oncePer": "1回のみ",
-    "best": "いちばんお得",
-    "monthly": "Pro 月額プラン",
-    "monthlyNote": "いつでも解約できます",
-    "monthlyPer": "月額",
-    "cta": "{{price}}でロック解除",
-    "ctaMonthly": "月額{{price}}でProをはじめる",
     "restore": "購入を復元",
     "terms": "利用規約",
     "privacy": "プライバシー",
-    "later": "今はしない"
+    "later": "今はしない",
+    "planYearly": "年間",
+    "planSixMonth": "6か月",
+    "planMonthly": "月額",
+    "perMonth": "{{price}}／月",
+    "billedYearly": "{{price}}を毎年お支払い",
+    "billedSixMonth": "{{price}}を6か月ごとにお支払い",
+    "billedMonthly": "毎月お支払い",
+    "save": "{{percent}}%お得",
+    "bestValue": "いちばんお得",
+    "ctaYearly": "続ける・年間{{price}}",
+    "ctaSixMonth": "続ける・6か月{{price}}",
+    "ctaMonthly2": "続ける・月額{{price}}",
+    "disclosure": "自動で更新されます。解約は設定からいつでもできます。",
+    "close": "閉じる",
+    "plans": "プランを選ぶ",
+    "notYetTitle": "サブスクリプションは近日公開",
+    "notYetBody": "このバージョンでは、まだ購入できません。料金は発生していません。"
   },
   "you": {
     "title": "マイページ",
@@ -154,7 +196,21 @@
     "language": "言語",
     "languageNote": "iPhoneの「設定」で変更できます",
     "signOut": "ログアウト",
-    "delete": "アカウントを削除"
+    "delete": "アカウントを削除",
+    "account": "アカウント",
+    "subscription": "サブスクリプション",
+    "proActive": "CookCan Pro",
+    "proNote": "スキャンもレシピも無制限",
+    "scansUsed": "無料スキャン {{total}}回中{{used}}回使用",
+    "upgrade": "Proにする",
+    "upgradeNote": "月額{{price}}から（年額でのお支払い）",
+    "preferences": "環境設定",
+    "privacyRow": "プライバシーポリシー",
+    "termsRow": "利用規約",
+    "legal": "このアプリについて",
+    "signedIn": "ログイン中",
+    "dangerZone": "アカウントの操作",
+    "scansLeft_other": "無料スキャン 残り{{count}}回"
   },
   "common": {
     "failed": "うまくいきませんでした。もう一度お試しください。",
@@ -162,5 +218,24 @@
     "close": "閉じる",
     "save": "保存",
     "share": "共有"
+  },
+  "saved": {
+    "emptyTitle": "保存したレシピはまだありません",
+    "emptyBody": "レシピのハートをタップすると、ここに保存されます。",
+    "emptyCta": "料理をはじめる",
+    "unsave": "保存から削除",
+    "count_other": "レシピ{{count}}件"
+  },
+  "cook": {
+    "step": "ステップ{{n}}／{{total}}",
+    "next": "次へ",
+    "exit": "調理を終了",
+    "done": "いただきます！",
+    "doneBody": "料理ができました。ひと息ついて、召し上がれ。",
+    "toRecipe": "レシピに戻る",
+    "timerStart": "{{time}}のタイマーを開始",
+    "timerRunning": "残り{{time}}。タップで取り消し",
+    "timerDone": "タイマー終了。タップでリセット",
+    "timesUp": "時間です"
   }
 }

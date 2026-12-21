@@ -1,84 +1,234 @@
 import { CameraView, useCameraPermissions } from 'expo-camera';
 import { Image } from 'expo-image';
 import * as ImagePicker from 'expo-image-picker';
+import { LinearGradient } from 'expo-linear-gradient';
 import { router } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { Image as ImageIcon, Sparkles, X, Zap } from 'lucide-react-native';
-import { useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { ActivityIndicator, Alert, Platform, Pressable, StyleSheet, View } from 'react-native';
+import { AccessibilityInfo, Alert, Linking, Platform, StyleSheet, View } from 'react-native';
+import Animated, { cancelAnimation, Easing, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withRepeat, withSequence, withSpring, withTiming } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { detectIngredients, ServerRefusal } from '@/lib/ai';
+import type { Ingredient } from '@/lib/data';
 import { useStore } from '@/lib/store';
-import { Button, IconBtn, Row, Txt } from '@/ui/kit';
-import { c, r, s } from '@/ui/theme';
+import { CornerBrackets, GlassCircle, Shutter } from '@/ui/camera-bits';
+import { Button, Row, Txt } from '@/ui/kit';
+import { c, fixed, motion, r, s, shadow } from '@/ui/theme';
+
+const FRIDGE = require('@/assets/textures/fridge.jpg');
+const PANTRY = require('@/assets/photos/pantry.jpg');
+type Phase = 'live' | 'looking' | 'found';
+
+function hash(str: string) {
+  let h = 2166136261;
+  for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return h >>> 0;
+}
+/** The API gives no coordinates, so each label gets a stable slot: same fridge, same layout. Two columns, four rows. */
+function layout(names: string[]) {
+  const seed = names.join('|');
+  const slots = [0, 1, 2, 3, 4, 5, 6, 7].sort((a, b) => hash(`${seed}${a}`) - hash(`${seed}${b}`));
+  return names.map((name, i) => {
+    const slot = slots[i % 8];
+    const col = slot % 2, row = Math.floor(slot / 2);
+    const left = 4 + (hash(`${name}x`) % 7);
+    const right = 54 + (hash(`${name}x`) % 3);
+    return { x: col === 0 ? left : right, y: 17 + row * 13 + (col === 1 ? 4 : 0) + (hash(`${name}y`) % 5) };
+  });
+}
+
+function PopPill({ label, index, x, y, reduced }: { label: string; index: number; x: number; y: number; reduced: boolean }) {
+  const p = useSharedValue(reduced ? 1 : 0);
+  useEffect(() => {
+    if (!reduced) p.set(withDelay(250 + index * motion.stagger * 1.3, withSpring(1, { damping: 11, stiffness: 190, mass: 0.8 })));
+  }, [index, p, reduced]);
+  const a = useAnimatedStyle(() => ({ opacity: Math.min(1, p.value * 1.6), transform: [{ scale: 0.4 + 0.6 * p.value }, { translateY: (1 - p.value) * 14 }] }));
+  return (
+    <Animated.View style={[{ position: 'absolute', top: `${y}%`, start: `${x}%`, maxWidth: '40%' }, a]}>
+      <View style={st.pill}>
+        <View style={st.dot} />
+        <Txt v="labelM" color={fixed.inkOnLight} numberOfLines={1} style={{ flexShrink: 1 }}>{label}</Txt>
+      </View>
+    </Animated.View>
+  );
+}
+
+/** Soft sweep over the frozen photo while the request runs. */
+function Sweep({ reduced }: { reduced: boolean }) {
+  const y = useSharedValue(0);
+  useEffect(() => {
+    if (reduced) return;
+    y.set(withRepeat(withTiming(1, { duration: 1900, easing: Easing.inOut(Easing.ease) }), -1, true));
+    return () => cancelAnimation(y);
+  }, [reduced, y]);
+  const a = useAnimatedStyle(() => ({ top: `${18 + y.value * 52}%` }));
+  if (reduced) return null;
+  return (
+    <Animated.View pointerEvents="none" style={[{ position: 'absolute', start: 28, end: 28, height: 90 }, a]}>
+      <LinearGradient colors={['rgba(255,255,255,0)', 'rgba(255,255,255,0.32)', 'rgba(255,255,255,0)']} style={StyleSheet.absoluteFill} />
+    </Animated.View>
+  );
+}
 
 export default function Scan() {
   const { t, i18n } = useTranslation();
   const { set, scansUsed, pro, signOut } = useStore();
+  const reduced = useReducedMotion();
   const cam = useRef<CameraView>(null);
+  const alive = useRef(true);
+  const nav = useRef<ReturnType<typeof setTimeout> | null>(null);
   const [permission, request] = useCameraPermissions();
   const [torch, setTorch] = useState(false);
-  const [busy, setBusy] = useState(false);
+  const [phase, setPhase] = useState<Phase>('live');
+  const [shot, setShot] = useState<string | number | null>(null);
+  const [found, setFound] = useState<Ingredient[]>([]);
   const web = Platform.OS === 'web';
+  const busy = phase !== 'live';
+  const working = useRef(false);
+  const [reader, setReader] = useState(false);
+
+  useEffect(() => { alive.current = true; return () => { alive.current = false; if (nav.current) clearTimeout(nav.current); }; }, []);
+
+  // iOS ignores accessibilityLiveRegion, so say each phase out loud for VoiceOver.
+  useEffect(() => {
+    if (phase === 'looking') AccessibilityInfo.announceForAccessibility(t('scan.looking'));
+    else if (phase === 'found') AccessibilityInfo.announceForAccessibility(t('scan.found', { count: found.length }));
+  }, [phase, found.length, t]);
+
+  // Pulse for the "looking" hint.
+  const pulse = useSharedValue(1);
+  useEffect(() => {
+    if (phase === 'looking' && !reduced) pulse.set(withRepeat(withSequence(withTiming(0.55, { duration: 700 }), withTiming(1, { duration: 700 })), -1));
+    else { cancelAnimation(pulse); pulse.set(1); }
+  }, [phase, reduced, pulse]);
+  const pulseStyle = useAnimatedStyle(() => ({ opacity: pulse.value }));
 
   async function analyse(uri: string | null) {
-    setBusy(true);
+    working.current = true;
+    setShot(uri ?? FRIDGE);
+    setPhase('looking');
     try {
       const { ingredients, usage } = await detectIngredients(uri, i18n.language);
       // The server's count is the truth when there is one; otherwise count on the phone.
       set({ photo: uri, ingredients, ...(usage ?? { scansUsed: pro ? scansUsed : scansUsed + 1 }) });
-      router.replace('/cook/pick');
+      if (!alive.current) return;
+      setFound(ingredients.slice(0, 8));
+      setPhase('found');
+      // A screen-reader user moves on with a button; everyone else sees the labels land first.
+      const sr = await AccessibilityInfo.isScreenReaderEnabled().catch(() => false);
+      if (!alive.current) return;
+      if (sr) { setReader(true); return; }
+      const count = Math.min(ingredients.length, 8);
+      nav.current = setTimeout(() => router.replace('/cook/pick'), reduced ? 900 : 700 + count * 140 + 700);
     } catch (e) {
+      working.current = false;
+      if (!alive.current) return;
+      setPhase('live'); setShot(null);
       if (e instanceof ServerRefusal && e.status === 402) { if (e.usage) set(e.usage); router.replace('/unlock'); }
       else if (e instanceof ServerRefusal && e.status === 401) signOut();
       else Alert.alert(t('common.failed'));
-    } finally { setBusy(false); }
+    }
   }
   async function shoot() {
-    if (busy) return;
-    const shot = web ? null : await cam.current?.takePictureAsync({ quality: 0.6 });
-    analyse(shot?.uri ?? null);
+    if (busy || working.current) return;
+    working.current = true;
+    try {
+      const picture = web ? null : await cam.current?.takePictureAsync({ quality: 0.6 });
+      if (!web && !picture) throw new Error('no picture');
+      await analyse(picture?.uri ?? null);
+    } catch {
+      working.current = false;
+      Alert.alert(t('common.failed'));
+    }
   }
   async function pick() {
-    const res = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], quality: 0.6 });
-    if (!res.canceled) analyse(res.assets[0].uri);
+    if (busy || working.current) return;
+    working.current = true;
+    try {
+      const res = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], quality: 0.6 });
+      if (res.canceled) { working.current = false; return; }
+      await analyse(res.assets[0].uri);
+    } catch {
+      working.current = false;
+      Alert.alert(t('common.failed'));
+    }
   }
 
-  if (!web && permission && !permission.granted) {
+  const pills = useMemo(() => {
+    const names = found.map((i) => i.name);
+    const spots = layout(names);
+    return names.map((label, i) => ({ label, ...spots[i] }));
+  }, [found]);
+
+  const needsPermission = !web && permission && !permission.granted;
+  // No live camera: a quiet pantry photo with a clear way forward instead of a dead screen.
+  if ((web || needsPermission) && phase === 'live') {
+    const denied = !web;
     return (
-      <SafeAreaView style={{ flex: 1, backgroundColor: c.cream, padding: s.xxl, justifyContent: 'center', gap: s.lg }}>
-        <Txt v="titleL" center>{t('scan.allow')}</Txt>
-        <Txt center color={c.muted}>{t('scan.allowBody')}</Txt>
-        <Button label={t('scan.allow')} onPress={request} />
-        <Button kind="outline" label={t('scan.photos')} onPress={pick} />
-      </SafeAreaView>
+      <View style={{ flex: 1, backgroundColor: c.wine }}>
+        <StatusBar style="light" />
+        <Image source={PANTRY} style={StyleSheet.absoluteFill} contentFit="cover" />
+        <LinearGradient colors={['rgba(26,13,13,0.35)', 'rgba(26,13,13,0.2)', 'rgba(26,13,13,0.9)']} locations={[0, 0.35, 1]} style={StyleSheet.absoluteFill} />
+        <SafeAreaView style={{ flex: 1, padding: s.xl, justifyContent: 'space-between' }}>
+          <Row between>
+            <GlassCircle label={t('common.close')} onPress={() => router.back()}><X size={22} color={c.white} /></GlassCircle>
+          </Row>
+          <View style={{ width: '100%', maxWidth: 560, alignSelf: 'center', gap: s.lg, paddingBottom: s.lg }}>
+            <Txt v="titleL" color={fixed.onPhoto}>{denied ? t('scan.deniedTitle') : t('scan.webTitle')}</Txt>
+            <Txt color="rgba(250,243,232,0.86)">{denied ? t('scan.allowBody') : t('scan.webBody')}</Txt>
+            <View style={{ gap: s.md, marginTop: s.sm }}>
+              {denied
+                ? <Button label={permission?.canAskAgain === false ? t('scan.settings') : t('scan.allow')} onPress={permission?.canAskAgain === false ? () => { Linking.openSettings().catch(() => {}); } : request} />
+                : <Button label={t('scan.sample')} onPress={() => analyse(null)} />}
+              <Button kind="light" label={t('scan.photos')} onPress={pick} left={<ImageIcon size={20} color={c.raspberry} />} />
+            </View>
+          </View>
+        </SafeAreaView>
+      </View>
     );
   }
+
   return (
     <View style={{ flex: 1, backgroundColor: '#000' }}>
       <StatusBar style="light" />
-      {web ? <Image source={require('@/assets/textures/fridge.jpg')} style={StyleSheet.absoluteFill} contentFit="cover" />
-        : <CameraView ref={cam} style={StyleSheet.absoluteFill} facing="back" enableTorch={torch} />}
+      {shot !== null
+        ? <Image source={shot} style={StyleSheet.absoluteFill} contentFit="cover" />
+        : permission?.granted ? <CameraView ref={cam} style={StyleSheet.absoluteFill} facing="back" enableTorch={torch} /> : null}
+      {busy ? <View pointerEvents="none" style={[StyleSheet.absoluteFill, { backgroundColor: phase === 'looking' ? 'rgba(26,13,13,0.38)' : 'rgba(26,13,13,0.3)' }]} /> : null}
+      <LinearGradient pointerEvents="none" colors={['rgba(26,13,13,0.5)', 'rgba(26,13,13,0)']} style={{ position: 'absolute', top: 0, start: 0, end: 0, height: 160 }} />
+      <LinearGradient pointerEvents="none" colors={['rgba(26,13,13,0)', 'rgba(26,13,13,0.7)']} style={{ position: 'absolute', bottom: 0, start: 0, end: 0, height: 240 }} />
+      {phase === 'live' ? <CornerBrackets style={{ top: '19%', bottom: '31%', start: 28, end: 28 }} /> : null}
+      {phase === 'looking' ? <Sweep reduced={reduced} /> : null}
+      {phase === 'found' ? <View pointerEvents="none" style={StyleSheet.absoluteFill}>{pills.map((p, i) => <PopPill key={`${p.label}-${i}`} index={i} reduced={reduced} {...p} />)}</View> : null}
+
       <SafeAreaView style={{ flex: 1, padding: s.xl, justifyContent: 'space-between' }}>
         <Row between>
-          <IconBtn glass label={t('common.close')} onPress={() => router.back()}><X size={22} color={c.white} /></IconBtn>
-          <Txt v="label" color={c.white}>{t('scan.title')}</Txt>
-          <IconBtn glass label="Flash" onPress={() => setTorch((v) => !v)}><Zap size={22} color={torch ? c.butter : c.white} /></IconBtn>
+          <GlassCircle label={t('common.close')} onPress={() => router.back()}><X size={22} color={c.white} /></GlassCircle>
+          <Txt v="label" color={c.white} accessibilityRole="header">{t('scan.title')}</Txt>
+          {phase === 'live'
+            ? <GlassCircle label={t('scan.flash')} active={torch} onPress={() => setTorch((v) => !v)}><Zap size={22} color={torch ? c.butter : c.white} fill={torch ? c.butter : 'none'} /></GlassCircle>
+            : <View style={{ width: 48 }} />}
         </Row>
         <View style={{ alignItems: 'center' }}>
-          <Row gap={s.sm} style={st.hint}>
-            {busy ? <ActivityIndicator color={c.white} size="small" /> : <Sparkles size={16} color={c.white} />}
-            <Txt v="labelS" color={c.white}>{busy ? t('scan.looking') : t('scan.hint')}</Txt>
-          </Row>
+          <Animated.View accessibilityLiveRegion="polite" style={[phase === 'looking' && pulseStyle]}>
+            <Row gap={s.sm} style={phase === 'live' ? st.hint : { ...st.hint, ...shadow.lift }}>
+              <Sparkles size={16} color={c.white} />
+              <Txt v="labelS" color={c.white}>{phase === 'looking' ? t('scan.looking') : phase === 'found' ? t('scan.found', { count: found.length }) : t('scan.hint')}</Txt>
+            </Row>
+          </Animated.View>
         </View>
-        <Row between style={{ paddingHorizontal: s.lg }}>
-          <Pressable accessibilityRole="button" accessibilityLabel={t('scan.photos')} onPress={pick} style={{ alignItems: 'center', gap: s.sm, width: 64 }}>
-            <View style={st.side}><ImageIcon size={24} color={c.white} /></View>
-            <Txt v="labelS" color={c.white}>{t('scan.photos')}</Txt>
-          </Pressable>
-          <Pressable accessibilityRole="button" accessibilityLabel={t('scan.title')} onPress={shoot} style={st.shutter}><View style={st.shutterIn} /></Pressable>
+        {reader && phase === 'found' ? (
+          <View style={{ width: '100%', maxWidth: 560, alignSelf: 'center' }}><Button label={t('pick.next')} onPress={() => router.replace('/cook/pick')} /></View>
+        ) : null}
+        <Row between style={{ paddingHorizontal: s.sm, opacity: busy ? 0 : 1 }} >
+          <View style={{ width: 64, alignItems: 'center', gap: s.sm }} pointerEvents={busy ? 'none' : 'auto'}>
+            <GlassCircle size={52} label={t('scan.photos')} onPress={pick}><ImageIcon size={24} color={c.white} /></GlassCircle>
+            <Txt v="labelS" color={c.white} accessibilityElementsHidden importantForAccessibility="no">{t('scan.photos')}</Txt>
+          </View>
+          <Shutter label={t('scan.shutter')} onPress={shoot} disabled={busy} />
           <View style={{ width: 64 }} />
         </Row>
       </SafeAreaView>
@@ -86,8 +236,7 @@ export default function Scan() {
   );
 }
 const st = StyleSheet.create({
-  hint: { backgroundColor: 'rgba(30,18,20,0.55)', borderRadius: r.pill, paddingVertical: s.sm, paddingHorizontal: s.lg },
-  side: { width: 52, height: 52, borderRadius: r.pill, backgroundColor: 'rgba(255,255,255,0.22)', alignItems: 'center', justifyContent: 'center' },
-  shutter: { width: 84, height: 84, borderRadius: r.pill, borderWidth: 4, borderColor: c.white, alignItems: 'center', justifyContent: 'center' },
-  shutterIn: { width: 66, height: 66, borderRadius: r.pill, backgroundColor: c.pink },
+  hint: { backgroundColor: 'rgba(30,18,20,0.7)', borderRadius: r.pill, paddingVertical: s.sm + 2, paddingHorizontal: s.lg, minHeight: 36 },
+  pill: { flexDirection: 'row', alignItems: 'center', gap: s.sm, backgroundColor: 'rgba(255,251,245,0.94)', borderRadius: r.pill, minHeight: 40, paddingHorizontal: s.md + 2, ...shadow.lift },
+  dot: { width: 8, height: 8, borderRadius: 4, backgroundColor: c.herb },
 });

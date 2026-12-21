@@ -5,7 +5,8 @@
     "body": "Ta et bilde av det du har. Vi finner rettene som gjemmer seg der.",
     "start": "Kom i gang",
     "have": "Har du allerede en konto?",
-    "signIn": "Logg inn"
+    "signIn": "Logg inn",
+    "logoLabel": "CookCan. Skann. Velg. Nyt."
   },
   "auth": {
     "lead": "Logg inn og",
@@ -20,7 +21,9 @@
     "emailHint": "E-postadressen din",
     "send": "Send meg en kode",
     "sent": "Skriv inn den 6-sifrede koden vi sendte til {{email}}.",
-    "verify": "Bekreft"
+    "verify": "Bekreft",
+    "emailInvalid": "Skriv inn en gyldig e-postadresse, for eksempel navn@example.com.",
+    "codeLabel": "Påloggingskode"
   },
   "home": {
     "lead": "Hva har du på",
@@ -34,7 +37,13 @@
     "savedCount_one": "{{count}} favoritt",
     "savedCount_other": "{{count}} favoritter",
     "again": "Lag igjen",
-    "empty": "De lagrede oppskriftene dine dukker opp her."
+    "empty": "De lagrede oppskriftene dine dukker opp her.",
+    "goodMorning": "God morgen",
+    "goodAfternoon": "God ettermiddag",
+    "goodEvening": "God kveld",
+    "savedDishes": "Dine lagrede retter",
+    "inspiration": "Kveldens inspirasjon",
+    "inspirationNote": "Trykk på et kjøkken for å starte med kjøleskapet ditt"
   },
   "tabs": {
     "cook": "Lag mat",
@@ -47,7 +56,16 @@
     "photos": "Bilder",
     "looking": "Kikker i kjøleskapet ditt…",
     "allow": "Tillat kamera",
-    "allowBody": "CookCan trenger kameraet for å ta bilde av kjøleskapet ditt."
+    "allowBody": "CookCan trenger kameraet for å ta bilde av kjøleskapet ditt.",
+    "flash": "Blits",
+    "shutter": "Ta bilde",
+    "deniedTitle": "La oss se kjøleskapet ditt",
+    "settings": "Åpne Innstillinger",
+    "webTitle": "Kameraet bor på iPhone-en din",
+    "webBody": "Åpne CookCan på iPhone-en din for å fotografere kjøleskapet. Her kan du prøve et eksempelkjøleskap eller velge et bilde.",
+    "sample": "Prøv et eksempelkjøleskap",
+    "found_one": "Fant {{count}} ingrediens",
+    "found_other": "Fant {{count}} ingredienser"
   },
   "pick": {
     "step": "Trinn 2 av 3",
@@ -63,7 +81,14 @@
     "selected_other": "{{count}} valgt",
     "more": "Velg tre eller flere for de beste ideene.",
     "next": "Velg kjøkken",
-    "rescan": "Skann på nytt"
+    "rescan": "Skann på nytt",
+    "basicsHint": "Basisvarer fra spiskammeret som vi regner med at du har",
+    "dishes_one": "rett du kan lage",
+    "dishes_other": "retter du kan lage",
+    "addMore_one": "Legg til {{count}} til for å starte",
+    "addMore_other": "Legg til {{count}} til for å starte",
+    "ideas_one": "idé å prøve",
+    "ideas_other": "ideer å prøve"
   },
   "fix": {
     "lead": "Overså vi",
@@ -71,7 +96,9 @@
     "body": "Kameraet kan ta feil. Legg til det som mangler, og trykk på det som ble feil for å fjerne det.",
     "placeholder": "Skriv inn en ingrediens",
     "yours": "Ingrediensene dine",
-    "done": "Ferdig"
+    "done": "Ferdig",
+    "remove": "Fjern {{name}}",
+    "restore": "Legg til {{name}} igjen"
   },
   "mood": {
     "step": "Trinn 3 av 3",
@@ -82,7 +109,8 @@
     "time": "Tid",
     "go": "Vis meg hva jeg kan lage",
     "min": "{{n}} min",
-    "any": "Valgfritt"
+    "any": "Valgfritt",
+    "summaryHint": "Ditt valg: {{summary}}"
   },
   "cuisine": {
     "surprise": "Overrask meg",
@@ -117,7 +145,17 @@
     "short": "Mangler én ting",
     "shortNote": "Verdt en rask tur i butikken",
     "addItem": "Legg til {{item}}",
-    "thinking": "Finner rettene dine…"
+    "thinking": "Finner rettene dine…",
+    "emptyTitle": "Ingenting ennå.",
+    "emptyBody": "Prøv å lempe på et filter.",
+    "emptyCta": "Endre filtre",
+    "retry": "Prøv igjen",
+    "uses_one": "Bruker {{count}} av ingrediensene dine",
+    "uses_other": "Bruker {{count}} av ingrediensene dine",
+    "unlock_one": "Legg til én ingrediens og lås opp {{count}} rett til",
+    "unlock_other": "Legg til én ingrediens og lås opp {{count}} retter til",
+    "refine": "Endre preferanser",
+    "limit": "Du har nådd dagens grense. Prøv igjen i morgen."
   },
   "recipe": {
     "total": "Total tid",
@@ -127,7 +165,9 @@
     "ingredients": "Ingredienser",
     "method": "Slik gjør du",
     "start": "Begynn å lage",
-    "disclaimer": "Næringsinnholdet er et anslag. Sjekk emballasjen hvis du har en allergi."
+    "disclaimer": "Næringsinnholdet er et anslag. Sjekk emballasjen hvis du har en allergi.",
+    "have": "Du har det",
+    "need": "Du må kjøpe det"
   },
   "unlock": {
     "lead": "Det var den siste gratis skanningen din.",
@@ -136,19 +176,27 @@
     "b1": "Ubegrensede skanninger og oppskrifter",
     "b2": "Alle kjøkken og kosthold, på ditt språk",
     "b3": "Lagre favoritter og lag mat trinn for trinn",
-    "once": "Engangskjøp",
-    "onceNote": "Betal én gang. Lag mat for alltid.",
-    "oncePer": "én gang",
-    "best": "Mest for pengene",
-    "monthly": "Pro månedlig",
-    "monthlyNote": "Avslutt når som helst",
-    "monthlyPer": "per måned",
-    "cta": "Lås opp for {{price}}",
-    "ctaMonthly": "Start Pro for {{price}} i måneden",
     "restore": "Gjenopprett kjøp",
     "terms": "Vilkår",
     "privacy": "Personvern",
-    "later": "Ikke nå"
+    "later": "Ikke nå",
+    "planYearly": "Årlig",
+    "planSixMonth": "6 måneder",
+    "planMonthly": "Månedlig",
+    "perMonth": "{{price}} / måned",
+    "billedYearly": "Faktureres {{price}} hvert år",
+    "billedSixMonth": "Faktureres {{price}} hver 6. måned",
+    "billedMonthly": "Faktureres månedlig",
+    "save": "Spar {{percent}} %",
+    "bestValue": "Best verdi",
+    "ctaYearly": "Fortsett · {{price}} per år",
+    "ctaSixMonth": "Fortsett · {{price}} per 6 måneder",
+    "ctaMonthly2": "Fortsett · {{price}} per måned",
+    "disclosure": "Fornyes automatisk. Si opp når som helst i Innstillinger.",
+    "close": "Lukk",
+    "plans": "Velg en plan",
+    "notYetTitle": "Abonnementer åpner snart",
+    "notYetBody": "Kjøp er ikke tilgjengelige i denne versjonen ennå. Ingenting er belastet."
   },
   "you": {
     "title": "Deg",
@@ -158,7 +206,22 @@
     "language": "Språk",
     "languageNote": "Endre det i Innstillinger på iPhone",
     "signOut": "Logg ut",
-    "delete": "Slett konto"
+    "delete": "Slett konto",
+    "account": "Konto",
+    "subscription": "Abonnement",
+    "proActive": "CookCan Pro",
+    "proNote": "Ubegrenset skanning og oppskrifter",
+    "scansUsed": "{{used}} av {{total}} gratis skanninger brukt",
+    "upgrade": "Bli Pro",
+    "upgradeNote": "Fra {{price}} i måneden, faktureres årlig",
+    "preferences": "Innstillinger",
+    "privacyRow": "Personvernerklæring",
+    "termsRow": "Vilkår for bruk",
+    "legal": "Om",
+    "signedIn": "Logget inn",
+    "dangerZone": "Kontohandlinger",
+    "scansLeft_one": "{{count}} gratis skanning igjen",
+    "scansLeft_other": "{{count}} gratis skanninger igjen"
   },
   "common": {
     "failed": "Det gikk ikke. Prøv igjen.",
@@ -166,5 +229,25 @@
     "close": "Lukk",
     "save": "Lagre",
     "share": "Del"
+  },
+  "saved": {
+    "emptyTitle": "Ingenting lagret ennå",
+    "emptyBody": "Trykk på hjertet på en oppskrift, så venter den på deg her.",
+    "emptyCta": "Begynn å lage mat",
+    "unsave": "Fjern fra lagrede",
+    "count_one": "{{count}} oppskrift",
+    "count_other": "{{count}} oppskrifter"
+  },
+  "cook": {
+    "step": "Trinn {{n}} av {{total}}",
+    "next": "Neste",
+    "exit": "Avslutt matlagingen",
+    "done": "God appetitt!",
+    "doneBody": "Retten din er klar. Ta et pust, og så er det bare å spise.",
+    "toRecipe": "Tilbake til oppskriften",
+    "timerStart": "Start en timer på {{time}}",
+    "timerRunning": "{{time}} igjen. Trykk for å avbryte",
+    "timerDone": "Timeren er ferdig. Trykk for å nullstille",
+    "timesUp": "Tiden er ute"
   }
 }

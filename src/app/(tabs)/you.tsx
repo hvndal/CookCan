@@ -1,37 +1,121 @@
+import * as Haptics from 'expo-haptics';
 import { router } from 'expo-router';
+import { ChevronRight, FileText, Globe, LogOut, type LucideIcon, ShieldCheck, Sparkles, Trash2, UserRound } from 'lucide-react-native';
+import type { ReactNode } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Alert, Linking, Pressable, View } from 'react-native';
+import { Alert, type ColorValue, I18nManager, Linking, Platform, Pressable, ScrollView, View } from 'react-native';
 
+import { FREE_SCANS, LEGAL, PLANS } from '@/lib/data';
 import { useStore } from '@/lib/store';
 import { supabase } from '@/lib/supabase';
-import { Button, Headline, Row, Screen, Txt } from '@/ui/kit';
-import { c, r, s } from '@/ui/theme';
+import { Button, Headline, Screen, Txt } from '@/ui/kit';
+import { c, s, shadow } from '@/ui/theme';
+
+type Tone = 'blush' | 'herb' | 'sand';
+const TONE: Record<Tone, { bg: ColorValue; fg: ColorValue }> = {
+  blush: { bg: c.blush, fg: c.raspberry },
+  herb: { bg: c.herbTint, fg: c.herbDeep },
+  sand: { bg: c.sand, fg: c.ink },
+};
+
+/** One rounded 20 pt inset group, like Settings on iOS but warmer. */
+function Group({ title, children }: { title?: string; children: ReactNode }) {
+  return (
+    <View style={{ gap: s.sm }}>
+      {title ? <Txt v="labelS" color={c.muted} style={{ paddingHorizontal: s.lg }} accessibilityRole="header">{title}</Txt> : null}
+      <View style={[shadow.card, { backgroundColor: c.surface, borderRadius: 20, overflow: 'hidden' }]}>{children}</View>
+    </View>
+  );
+}
+
+function Item({ Icon, tone = 'sand', label, note, value, onPress, last, danger, chevron = true }: {
+  Icon: LucideIcon; tone?: Tone; label: string; note?: string; value?: string; onPress?: () => void; last?: boolean; danger?: boolean; chevron?: boolean;
+}) {
+  const col = TONE[tone];
+  const body = (
+    <View style={{ flexDirection: 'row', alignItems: 'center', gap: s.md, minHeight: 56, paddingVertical: s.md, paddingHorizontal: s.lg }}>
+      <View style={{ width: 32, height: 32, borderRadius: 9, backgroundColor: col.bg, alignItems: 'center', justifyContent: 'center' }}><Icon size={18} color={col.fg} strokeWidth={1.9} /></View>
+      <View style={{ flex: 1 }}>
+        <Txt v="body" color={danger ? c.raspberry : c.ink}>{label}</Txt>
+        {note ? <Txt v="caption" color={c.muted}>{note}</Txt> : null}
+      </View>
+      {value ? <Txt v="bodyM" color={c.muted} style={{ flexShrink: 1, maxWidth: '40%' }} numberOfLines={1}>{value}</Txt> : null}
+      {onPress && chevron ? <ChevronRight size={18} color={c.muted} style={I18nManager.isRTL ? { transform: [{ scaleX: -1 }] } : undefined} /> : null}
+    </View>
+  );
+  return (
+    <View>
+      {onPress ? (
+        <Pressable accessibilityRole="button" accessibilityLabel={[label, value, note].filter(Boolean).join(', ')}
+          onPress={() => { if (Platform.OS === 'ios') Haptics.selectionAsync(); onPress(); }}
+          style={({ pressed }) => ({ backgroundColor: pressed ? c.sand : 'transparent' })}>{body}</Pressable>
+      ) : <View accessible accessibilityLabel={[label, value, note].filter(Boolean).join(', ')}>{body}</View>}
+      {!last ? <View style={{ height: 1, backgroundColor: c.line, marginStart: 32 + s.md + s.lg }} /> : null}
+    </View>
+  );
+}
 
 export default function You() {
   const { t, i18n } = useTranslation();
-  const { pro, signOut } = useStore();
+  const { pro, signedIn, scansLeft, signOut } = useStore();
+  /** The language's own name ("Deutsch"), not its tag; falls back to the tag where Intl.DisplayNames is missing. */
+  const langName = (() => {
+    try { const n = new Intl.DisplayNames([i18n.language], { type: 'language' }).of(i18n.language); return n ? n.charAt(0).toLocaleUpperCase(i18n.language) + n.slice(1) : i18n.language; }
+    catch { return i18n.language; }
+  })();
+  const used = Math.min(FREE_SCANS, FREE_SCANS - scansLeft);
   const erase = () => Alert.alert(t('you.delete'), undefined, [
     { text: t('common.back'), style: 'cancel' },
     { text: t('you.delete'), style: 'destructive', onPress: async () => {
-      const out = await supabase?.rpc('delete_account');
-      if (out?.error) Alert.alert(t('common.failed')); else signOut();
+      try {
+        const out = await supabase?.rpc('delete_account');
+        if (out?.error) Alert.alert(t('common.failed')); else signOut();
+      } catch { Alert.alert(t('common.failed')); }
     } },
   ]);
   return (
-    <Screen>
-      <View style={{ flex: 1, gap: s.xxl, paddingTop: s.xxl }}>
+    <Screen pad={false}>
+      <ScrollView contentInsetAdjustmentBehavior="automatic" showsVerticalScrollIndicator={false} contentContainerStyle={{ padding: s.xxl, gap: s.xl }}>
         <Headline poster={t('you.title')} />
-        <View style={{ backgroundColor: c.surface, borderRadius: r.lg, borderWidth: 1, borderColor: c.line, padding: s.lg, gap: s.lg }}>
-          <Row between><Txt>{t('you.plan')}</Txt><Txt v="label" color={pro ? c.herb : c.muted}>{pro ? t('you.pro') : t('you.free')}</Txt></Row>
-          <Row between><View><Txt>{t('you.language')}</Txt><Txt v="caption" color={c.muted}>{t('you.languageNote')}</Txt></View><Txt v="label" color={c.muted}>{i18n.language}</Txt></Row>
-        </View>
-        {!pro ? <Button label={t('unlock.poster')} onPress={() => router.push('/unlock')} /> : null}
-        <Button kind="outline" label={t('you.language')} onPress={() => Linking.openSettings()} />
-      </View>
-      <View style={{ gap: s.md, paddingBottom: s.lg }}>
-        <Button kind="outline" label={t('you.signOut')} onPress={signOut} />
-        <Pressable accessibilityRole="button" onPress={erase} style={{ minHeight: 44, justifyContent: 'center' }}><Txt v="caption" center color={c.muted}>{t('you.delete')}</Txt></Pressable>
-      </View>
+
+        <Group title={t('you.subscription')}>
+          {pro ? (
+            <Item Icon={Sparkles} tone="herb" label={t('you.proActive')} note={t('you.proNote')} last
+              value={undefined} chevron={false} />
+          ) : (
+            <View style={{ padding: s.lg, gap: s.md }}>
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: s.md }}>
+                <View style={{ width: 32, height: 32, borderRadius: 9, backgroundColor: c.blush, alignItems: 'center', justifyContent: 'center' }}><Sparkles size={18} color={c.raspberry} strokeWidth={1.9} /></View>
+                <View style={{ flex: 1 }}>
+                  <Txt v="body">{t('you.free')}</Txt>
+                  <Txt v="caption" color={c.muted}>{t('you.scansLeft', { count: scansLeft })}</Txt>
+                </View>
+              </View>
+              <View accessible accessibilityRole="progressbar" accessibilityLabel={t('you.scansUsed', { used, total: FREE_SCANS })} accessibilityValue={{ min: 0, max: FREE_SCANS, now: used }}
+                style={{ height: 8, borderRadius: 4, backgroundColor: c.sand, overflow: 'hidden' }}>
+                <View style={{ width: `${(used / FREE_SCANS) * 100}%`, height: 8, borderRadius: 4, backgroundColor: c.raspberry }} />
+              </View>
+              <Txt v="caption" color={c.muted}>{t('you.upgradeNote', { price: PLANS.yearly.perMonth })}</Txt>
+              <Button label={t('you.upgrade')} onPress={() => router.push('/unlock')} />
+            </View>
+          )}
+        </Group>
+
+        <Group title={t('you.account')}>
+          <Item Icon={UserRound} tone="blush" label={t('you.account')} value={signedIn ? t('you.signedIn') : undefined} chevron={false} />
+          <Item Icon={Globe} label={t('you.language')} note={t('you.languageNote')} value={langName} onPress={() => Linking.openSettings().catch(() => {})} last />
+        </Group>
+
+        <Group title={t('you.legal')}>
+          <Item Icon={ShieldCheck} label={t('you.privacyRow')} onPress={() => Linking.openURL(LEGAL.privacy).catch(() => {})} />
+          <Item Icon={FileText} label={t('you.termsRow')} onPress={() => Linking.openURL(LEGAL.terms).catch(() => {})} last />
+        </Group>
+
+        <Group title={t('you.dangerZone')}>
+          <Item Icon={LogOut} label={t('you.signOut')} onPress={signOut} />
+          <Item Icon={Trash2} tone="blush" danger label={t('you.delete')} onPress={erase} last chevron={false} />
+        </Group>
+      </ScrollView>
     </Screen>
   );
 }

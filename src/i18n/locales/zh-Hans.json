@@ -5,7 +5,8 @@
     "body": "拍一张现有食材的照片，我们帮你找出藏在里面的美味。",
     "start": "开始使用",
     "have": "已有账号？",
-    "signIn": "登录"
+    "signIn": "登录",
+    "logoLabel": "CookCan。扫描，挑选，享用。"
   },
   "auth": {
     "lead": "登录后",
@@ -20,7 +21,9 @@
     "emailHint": "你的邮箱地址",
     "send": "发送验证码",
     "sent": "请输入我们发送到 {{email}} 的 6 位验证码。",
-    "verify": "验证"
+    "verify": "验证",
+    "emailInvalid": "请输入有效的邮箱地址，例如 name@example.com。",
+    "codeLabel": "登录验证码"
   },
   "home": {
     "lead": "今天你的厨房里",
@@ -32,7 +35,13 @@
     "saved": "收藏的食谱",
     "savedCount_other": "{{count}} 个收藏",
     "again": "再做一次",
-    "empty": "你收藏的食谱会显示在这里。"
+    "empty": "你收藏的食谱会显示在这里。",
+    "goodMorning": "早上好",
+    "goodAfternoon": "下午好",
+    "goodEvening": "晚上好",
+    "savedDishes": "已收藏的菜肴",
+    "inspiration": "今晚的灵感",
+    "inspirationNote": "点一下菜系，从冰箱里的食材开始"
   },
   "tabs": {
     "cook": "做菜",
@@ -45,7 +54,15 @@
     "photos": "照片",
     "looking": "正在查看你的冰箱…",
     "allow": "允许使用相机",
-    "allowBody": "CookCan 需要使用相机来拍摄你的冰箱。"
+    "allowBody": "CookCan 需要使用相机来拍摄你的冰箱。",
+    "flash": "闪光灯",
+    "shutter": "拍照",
+    "deniedTitle": "让我们看看你的冰箱",
+    "settings": "打开“设置”",
+    "webTitle": "相机在你的 iPhone 上",
+    "webBody": "请在 iPhone 上打开 CookCan 拍摄你的冰箱。在这里你可以试用示例冰箱，或选择一张照片。",
+    "sample": "试用示例冰箱",
+    "found_other": "找到 {{count}} 种食材"
   },
   "pick": {
     "step": "第 2 步，共 3 步",
@@ -60,7 +77,11 @@
     "selected_other": "已选 {{count}} 项",
     "more": "选三种以上，才能获得最佳灵感。",
     "next": "选择菜系",
-    "rescan": "重新扫描"
+    "rescan": "重新扫描",
+    "basicsHint": "默认你家常备的基础食材",
+    "dishes_other": "道可做的菜",
+    "addMore_other": "再添加 {{count}} 种即可开始",
+    "ideas_other": "个可尝试的创意"
   },
   "fix": {
     "lead": "是不是",
@@ -68,7 +89,9 @@
     "body": "相机偶尔会认错。把漏掉的加上，认错的点一下即可移除。",
     "placeholder": "输入食材",
     "yours": "你的食材",
-    "done": "完成"
+    "done": "完成",
+    "remove": "移除{{name}}",
+    "restore": "重新添加{{name}}"
   },
   "mood": {
     "step": "第 3 步，共 3 步",
@@ -79,7 +102,8 @@
     "time": "时间",
     "go": "看看我能做什么",
     "min": "{{n}} 分钟",
-    "any": "不限"
+    "any": "不限",
+    "summaryHint": "你的选择：{{summary}}"
   },
   "cuisine": {
     "surprise": "给我个惊喜",
@@ -113,7 +137,15 @@
     "short": "只差一样",
     "shortNote": "值得顺路买一下",
     "addItem": "添加{{item}}",
-    "thinking": "正在为你找菜…"
+    "thinking": "正在为你找菜…",
+    "emptyTitle": "暂时没有。",
+    "emptyBody": "试着放宽一个筛选条件。",
+    "emptyCta": "更改筛选",
+    "retry": "重试",
+    "uses_other": "用到你的 {{count}} 种食材",
+    "unlock_other": "再添一种食材，就能多解锁 {{count}} 道菜",
+    "refine": "更改偏好",
+    "limit": "你已达到今日上限，请明天再试。"
   },
   "recipe": {
     "total": "总用时",
@@ -123,7 +155,9 @@
     "ingredients": "用料",
     "method": "做法",
     "start": "开始烹饪",
-    "disclaimer": "营养数据为估算值。如有过敏，请查看食品标签。"
+    "disclaimer": "营养数据为估算值。如有过敏，请查看食品标签。",
+    "have": "已有",
+    "need": "需要购买"
   },
   "unlock": {
     "lead": "免费扫描已用完。",
@@ -132,19 +166,27 @@
     "b1": "无限次扫描与食谱",
     "b2": "各种菜系和饮食偏好，用你的语言呈现",
     "b3": "收藏喜欢的食谱，一步步跟着做",
-    "once": "一次买断",
-    "onceNote": "一次付费，永久使用。",
-    "oncePer": "一次性",
-    "best": "最划算",
-    "monthly": "Pro 月度订阅",
-    "monthlyNote": "随时可取消",
-    "monthlyPer": "每月",
-    "cta": "{{price}} 解锁",
-    "ctaMonthly": "以每月 {{price}} 开通 Pro",
     "restore": "恢复购买",
     "terms": "服务条款",
     "privacy": "隐私政策",
-    "later": "以后再说"
+    "later": "以后再说",
+    "planYearly": "年付",
+    "planSixMonth": "6 个月",
+    "planMonthly": "月付",
+    "perMonth": "{{price}} / 月",
+    "billedYearly": "每年扣费 {{price}}",
+    "billedSixMonth": "每 6 个月扣费 {{price}}",
+    "billedMonthly": "按月扣费",
+    "save": "立省 {{percent}}%",
+    "bestValue": "最超值",
+    "ctaYearly": "继续 · 每年 {{price}}",
+    "ctaSixMonth": "继续 · 每 6 个月 {{price}}",
+    "ctaMonthly2": "继续 · 每月 {{price}}",
+    "disclosure": "自动续订。可随时在“设置”中取消。",
+    "close": "关闭",
+    "plans": "选择方案",
+    "notYetTitle": "订阅即将开放",
+    "notYetBody": "此版本暂不支持购买，未产生任何扣款。"
   },
   "you": {
     "title": "我的",
@@ -154,7 +196,21 @@
     "language": "语言",
     "languageNote": "请在 iPhone“设置”中更改",
     "signOut": "退出登录",
-    "delete": "删除账号"
+    "delete": "删除账号",
+    "account": "账户",
+    "subscription": "订阅",
+    "proActive": "CookCan Pro",
+    "proNote": "无限次扫描与食谱",
+    "scansUsed": "已使用 {{used}}/{{total}} 次免费扫描",
+    "upgrade": "升级 Pro",
+    "upgradeNote": "每月 {{price}} 起，按年扣费",
+    "preferences": "偏好设置",
+    "privacyRow": "隐私政策",
+    "termsRow": "使用条款",
+    "legal": "关于",
+    "signedIn": "已登录",
+    "dangerZone": "账户操作",
+    "scansLeft_other": "还剩 {{count}} 次免费扫描"
   },
   "common": {
     "failed": "出了点问题，请再试一次。",
@@ -162,5 +218,24 @@
     "close": "关闭",
     "save": "保存",
     "share": "分享"
+  },
+  "saved": {
+    "emptyTitle": "还没有收藏",
+    "emptyBody": "点一下任意食谱上的爱心，它就会留在这里等你。",
+    "emptyCta": "开始烹饪",
+    "unsave": "取消收藏",
+    "count_other": "{{count}} 道食谱"
+  },
+  "cook": {
+    "step": "第 {{n}} 步，共 {{total}} 步",
+    "next": "下一步",
+    "exit": "退出烹饪",
+    "done": "祝你好胃口！",
+    "doneBody": "菜做好了。深呼吸，然后开动吧。",
+    "toRecipe": "返回食谱",
+    "timerStart": "开始 {{time}} 计时",
+    "timerRunning": "还剩 {{time}}。点按取消",
+    "timerDone": "计时结束。点按重置",
+    "timesUp": "时间到"
   }
 }

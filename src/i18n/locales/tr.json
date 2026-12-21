@@ -5,7 +5,8 @@
     "body": "Elindekilerin fotoğrafını çek. İçinde saklanan yemekleri biz bulalım.",
     "start": "Başla",
     "have": "Zaten hesabın var mı?",
-    "signIn": "Giriş yap"
+    "signIn": "Giriş yap",
+    "logoLabel": "CookCan. Tara. Seç. Tadını çıkar."
   },
   "auth": {
     "lead": "Giriş yap,",
@@ -20,7 +21,9 @@
     "emailHint": "E-posta adresin",
     "send": "Bana kod gönder",
     "sent": "{{email}} adresine gönderdiğimiz 6 haneli kodu gir.",
-    "verify": "Doğrula"
+    "verify": "Doğrula",
+    "emailInvalid": "name@example.com gibi geçerli bir e-posta adresi gir.",
+    "codeLabel": "Giriş kodu"
   },
   "home": {
     "lead": "Bugün mutfağında",
@@ -34,7 +37,13 @@
     "savedCount_one": "{{count}} favori",
     "savedCount_other": "{{count}} favori",
     "again": "Yeniden pişir",
-    "empty": "Kaydettiğin tarifler burada görünecek."
+    "empty": "Kaydettiğin tarifler burada görünecek.",
+    "goodMorning": "Günaydın",
+    "goodAfternoon": "İyi günler",
+    "goodEvening": "İyi akşamlar",
+    "savedDishes": "Kaydettiğin yemekler",
+    "inspiration": "Bu akşamın ilhamı",
+    "inspirationNote": "Buzdolabınla başlamak için bir mutfağa dokun"
   },
   "tabs": {
     "cook": "Pişir",
@@ -47,7 +56,16 @@
     "photos": "Fotoğraflar",
     "looking": "Buzdolabına göz atıyoruz…",
     "allow": "Kameraya izin ver",
-    "allowBody": "CookCan, buzdolabının fotoğrafını çekmek için kameraya ihtiyaç duyar."
+    "allowBody": "CookCan, buzdolabının fotoğrafını çekmek için kameraya ihtiyaç duyar.",
+    "flash": "Flaş",
+    "shutter": "Fotoğraf çek",
+    "deniedTitle": "Buzdolabını görelim",
+    "settings": "Ayarlar’ı aç",
+    "webTitle": "Kamera iPhone’unda",
+    "webBody": "Buzdolabını fotoğraflamak için CookCan’i iPhone’unda aç. Burada örnek bir buzdolabını deneyebilir ya da bir fotoğraf seçebilirsin.",
+    "sample": "Örnek buzdolabını dene",
+    "found_one": "{{count}} malzeme bulundu",
+    "found_other": "{{count}} malzeme bulundu"
   },
   "pick": {
     "step": "Adım 2/3",
@@ -63,7 +81,14 @@
     "selected_other": "{{count}} seçildi",
     "more": "En iyi fikirler için üç veya daha fazlasını seç.",
     "next": "Mutfak seç",
-    "rescan": "Yeniden tara"
+    "rescan": "Yeniden tara",
+    "basicsHint": "Sende olduğunu varsaydığımız temel kiler malzemeleri",
+    "dishes_one": "pişirebileceğin yemek",
+    "dishes_other": "pişirebileceğin yemek",
+    "addMore_one": "Başlamak için {{count}} tane daha ekle",
+    "addMore_other": "Başlamak için {{count}} tane daha ekle",
+    "ideas_one": "denenecek fikir",
+    "ideas_other": "denenecek fikir"
   },
   "fix": {
     "lead": "Bir şey mi",
@@ -71,7 +96,9 @@
     "body": "Kamera yanılabilir. Kaçırdıklarını ekle, yanlış tanıdıklarını kaldırmak için üzerlerine dokun.",
     "placeholder": "Bir malzeme yaz",
     "yours": "Malzemelerin",
-    "done": "Bitti"
+    "done": "Bitti",
+    "remove": "{{name}} öğesini kaldır",
+    "restore": "{{name}} öğesini geri ekle"
   },
   "mood": {
     "step": "Adım 3/3",
@@ -82,7 +109,8 @@
     "time": "Süre",
     "go": "Neler yapabileceğimi göster",
     "min": "{{n}} dk",
-    "any": "Fark etmez"
+    "any": "Fark etmez",
+    "summaryHint": "Seçimin: {{summary}}"
   },
   "cuisine": {
     "surprise": "Şaşırt beni",
@@ -117,7 +145,17 @@
     "short": "Tek bir eksik var",
     "shortNote": "Markete uğramaya değer",
     "addItem": "{{item}} ekle",
-    "thinking": "Yemeklerin bulunuyor…"
+    "thinking": "Yemeklerin bulunuyor…",
+    "emptyTitle": "Henüz bir şey yok.",
+    "emptyBody": "Filtrelerden birini gevşetmeyi dene.",
+    "emptyCta": "Filtreleri değiştir",
+    "retry": "Tekrar dene",
+    "uses_one": "Malzemelerinden {{count}} tanesini kullanır",
+    "uses_other": "Malzemelerinden {{count}} tanesini kullanır",
+    "unlock_one": "Bir malzeme ekle, {{count}} yemek daha aç",
+    "unlock_other": "Bir malzeme ekle, {{count}} yemek daha aç",
+    "refine": "Tercihleri değiştir",
+    "limit": "Bugünkü sınıra ulaştın. Yarın tekrar dene."
   },
   "recipe": {
     "total": "Toplam süre",
@@ -127,7 +165,9 @@
     "ingredients": "Malzemeler",
     "method": "Hazırlanışı",
     "start": "Pişirmeye başla",
-    "disclaimer": "Besin değerleri tahminidir. Alerjin varsa etiketleri kontrol et."
+    "disclaimer": "Besin değerleri tahminidir. Alerjin varsa etiketleri kontrol et.",
+    "have": "Sende var",
+    "need": "Satın alman gerek"
   },
   "unlock": {
     "lead": "Bu, son ücretsiz taramandı.",
@@ -136,19 +176,27 @@
     "b1": "Sınırsız tarama ve tarif",
     "b2": "Her mutfak ve beslenme tarzı, kendi dilinde",
     "b3": "Favorilerini kaydet, adım adım pişir",
-    "once": "Tek seferlik",
-    "onceNote": "Bir kez öde. Sonsuza dek pişir.",
-    "oncePer": "tek seferlik",
-    "best": "En avantajlı",
-    "monthly": "Aylık Pro",
-    "monthlyNote": "İstediğin zaman iptal et",
-    "monthlyPer": "aylık",
-    "cta": "{{price}} karşılığında kilidi aç",
-    "ctaMonthly": "Ayda {{price}} ile Pro’yu başlat",
     "restore": "Satın alımları geri yükle",
     "terms": "Koşullar",
     "privacy": "Gizlilik",
-    "later": "Şimdi değil"
+    "later": "Şimdi değil",
+    "planYearly": "Yıllık",
+    "planSixMonth": "6 ay",
+    "planMonthly": "Aylık",
+    "perMonth": "{{price}} / ay",
+    "billedYearly": "Her yıl {{price}} faturalandırılır",
+    "billedSixMonth": "Her 6 ayda bir {{price}} faturalandırılır",
+    "billedMonthly": "Aylık faturalandırılır",
+    "save": "%{{percent}} tasarruf et",
+    "bestValue": "En iyi fiyat",
+    "ctaYearly": "Devam et · yıllık {{price}}",
+    "ctaSixMonth": "Devam et · 6 ayda {{price}}",
+    "ctaMonthly2": "Devam et · aylık {{price}}",
+    "disclosure": "Otomatik olarak yenilenir. Ayarlar’dan istediğin zaman iptal edebilirsin.",
+    "close": "Kapat",
+    "plans": "Bir plan seç",
+    "notYetTitle": "Abonelikler yakında açılıyor",
+    "notYetBody": "Satın alma bu sürümde henüz kullanılamıyor. Hiçbir ücret alınmadı."
   },
   "you": {
     "title": "Profil",
@@ -158,7 +206,22 @@
     "language": "Dil",
     "languageNote": "iPhone Ayarları’ndan değiştir",
     "signOut": "Çıkış yap",
-    "delete": "Hesabı sil"
+    "delete": "Hesabı sil",
+    "account": "Hesap",
+    "subscription": "Abonelik",
+    "proActive": "CookCan Pro",
+    "proNote": "Sınırsız tarama ve tarif",
+    "scansUsed": "{{total}} ücretsiz taramanın {{used}} tanesi kullanıldı",
+    "upgrade": "Pro’ya geç",
+    "upgradeNote": "Aylık {{price}}’den başlayan fiyatlarla, yıllık faturalandırılır",
+    "preferences": "Tercihler",
+    "privacyRow": "Gizlilik politikası",
+    "termsRow": "Kullanım koşulları",
+    "legal": "Hakkında",
+    "signedIn": "Giriş yapıldı",
+    "dangerZone": "Hesap işlemleri",
+    "scansLeft_one": "{{count}} ücretsiz tarama kaldı",
+    "scansLeft_other": "{{count}} ücretsiz tarama kaldı"
   },
   "common": {
     "failed": "Bu olmadı. Lütfen tekrar dene.",
@@ -166,5 +229,25 @@
     "close": "Kapat",
     "save": "Kaydet",
     "share": "Paylaş"
+  },
+  "saved": {
+    "emptyTitle": "Henüz kaydedilen yok",
+    "emptyBody": "Bir tarifte kalbe dokun, seni burada beklesin.",
+    "emptyCta": "Pişirmeye başla",
+    "unsave": "Kaydedilenlerden kaldır",
+    "count_one": "{{count}} tarif",
+    "count_other": "{{count}} tarif"
+  },
+  "cook": {
+    "step": "Adım {{n}} / {{total}}",
+    "next": "İleri",
+    "exit": "Pişirmeden çık",
+    "done": "Afiyet olsun!",
+    "doneBody": "Yemeğin hazır. Bir nefes al, sonra tadını çıkar.",
+    "toRecipe": "Tarife dön",
+    "timerStart": "{{time}} süreli zamanlayıcı başlat",
+    "timerRunning": "{{time}} kaldı. İptal etmek için dokun",
+    "timerDone": "Zamanlayıcı bitti. Sıfırlamak için dokun",
+    "timesUp": "Süre doldu"
   }
 }

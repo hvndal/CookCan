@@ -1,33 +1,33 @@
 import { router } from 'expo-router';
-import { Check, Plus, RotateCcw } from 'lucide-react-native';
+import { Plus, RotateCcw } from 'lucide-react-native';
 import { useTranslation } from 'react-i18next';
 import { Pressable, ScrollView, Switch, View } from 'react-native';
-import Animated, { FadeInDown } from 'react-native-reanimated';
+import Animated, { FadeInDown, useReducedMotion, ZoomIn } from 'react-native-reanimated';
 
 import { useStore } from '@/lib/store';
-import { Button, Headline, IngredientChip, Row, Screen, Txt } from '@/ui/kit';
+import { estimateDishes, IngredientTile, tileGap } from '@/ui/ingredients';
+import { Button, Headline, Row, Screen, Txt } from '@/ui/kit';
 import { Nav } from '@/ui/nav';
-import { c, motion, r, s } from '@/ui/theme';
+import { c, f, motion, r, s, shadow } from '@/ui/theme';
 
 export default function Pick() {
   const { t } = useTranslation();
+  const reduced = useReducedMotion();
   const { ingredients, toggleIngredient, basics, set } = useStore();
   const count = ingredients.filter((i) => i.selected).length;
-  const enough = count >= 3;
+  const dishes = estimateDishes(count);
   let n = 0;
   const group = (g: 'fresh' | 'fridge' | 'added', title: string) => {
     const items = ingredients.filter((i) => i.group === g);
     if (!items.length) return null;
     return (
       <View style={{ gap: s.md }}>
-        <Txt v="eyebrow" color={c.muted}>{title}</Txt>
-        <Row wrap>
+        <Txt v="title">{title}</Txt>
+        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: tileGap }}>
           {items.map((i) => (
-            <Animated.View key={i.id} entering={FadeInDown.delay(n++ * 60).duration(motion.base)}>
-              <IngredientChip label={i.name} selected={i.selected} onPress={() => toggleIngredient(i.id)} />
-            </Animated.View>
+            <IngredientTile key={i.id} ing={i} index={n++} selected={i.selected} label={i.name} onPress={() => toggleIngredient(i.id)} />
           ))}
-        </Row>
+        </View>
       </View>
     );
   };
@@ -35,7 +35,7 @@ export default function Pick() {
     <Screen pad={false}>
       <ScrollView contentContainerStyle={{ padding: s.xxl, paddingTop: s.sm, gap: s.xl }}>
         <Nav step={t('pick.step')} back={t('common.back')} right={
-          <Pressable accessibilityRole="button" onPress={() => router.replace('/cook/scan')} style={{ minHeight: 44, flexDirection: 'row', alignItems: 'center', gap: 4 }}>
+          <Pressable accessibilityRole="button" accessibilityLabel={t('pick.rescan')} onPress={() => router.replace('/cook/scan')} style={{ minHeight: 44, flexDirection: 'row', alignItems: 'center', gap: 4 }}>
             <RotateCcw size={16} color={c.raspberry} /><Txt v="labelM" color={c.raspberry}>{t('pick.rescan')}</Txt>
           </Pressable>} />
         <View style={{ gap: s.sm }}>
@@ -45,18 +45,29 @@ export default function Pick() {
         {group('fresh', t('pick.fresh'))}
         {group('fridge', t('pick.fridge'))}
         {group('added', t('pick.added'))}
-        <Pressable accessibilityRole="button" onPress={() => router.push('/cook/fix')} style={{ flexDirection: 'row', alignItems: 'center', gap: s.sm, backgroundColor: c.surface, borderWidth: 1, borderColor: c.line, borderRadius: r.md, padding: s.lg }}>
+        <Pressable accessibilityRole="button" accessibilityLabel={t('pick.add')} onPress={() => router.push('/cook/fix')}
+          style={[{ flexDirection: 'row', alignItems: 'center', gap: s.sm, backgroundColor: c.surface, borderRadius: r.lg, padding: s.lg, minHeight: 56 }, shadow.card]}>
           <Plus size={20} color={c.muted} /><Txt v="bodyM" color={c.muted}>{t('pick.add')}</Txt>
         </Pressable>
-        <Row between>
-          <Txt v="bodyM" style={{ flex: 1 }}>{t('pick.basics')}</Txt>
-          <Switch value={basics} onValueChange={(v) => set({ basics: v })} trackColor={{ true: c.herb, false: c.line }} />
-        </Row>
+        <Animated.View entering={reduced ? undefined : FadeInDown.duration(motion.base)} style={[{ backgroundColor: c.surface, borderRadius: r.lg, padding: s.lg, minHeight: 64 }, shadow.card]}>
+          <Row between gap={s.md}>
+            <View style={{ flex: 1, gap: 2 }}>
+              <Txt v="bodyM">{t('pick.basics')}</Txt>
+              <Txt v="caption" color={c.muted}>{t('pick.basicsHint')}</Txt>
+            </View>
+            <Switch value={basics} onValueChange={(v) => set({ basics: v })} trackColor={{ true: c.raspberryFill, false: c.sand }} ios_backgroundColor={c.sand} thumbColor={c.white} accessibilityLabel={t('pick.basics')} />
+          </Row>
+        </Animated.View>
       </ScrollView>
-      <View style={{ padding: s.xxl, paddingTop: s.md, gap: s.md }}>
-        <Row gap={4} style={{ justifyContent: 'center' }}>
-          {enough ? <Check size={16} color={c.herb} /> : null}
-          <Txt v="labelS" color={enough ? c.herb : c.raspberry}>{enough ? t('pick.selected', { count }) : t('pick.more')}</Txt>
+      <View style={[{ backgroundColor: c.surface, borderTopStartRadius: 28, borderTopEndRadius: 28, paddingHorizontal: s.xxl, paddingTop: s.lg, paddingBottom: s.lg, gap: s.md }, shadow.soft, { shadowOffset: { width: 0, height: -3 } }]}>
+        <Row gap={s.md} style={{ minHeight: 48 }}>
+          <Animated.Text key={dishes} entering={reduced ? undefined : ZoomIn.springify().damping(14)} allowFontScaling={false} accessibilityLabel={String(dishes)} style={{ fontFamily: f.serif, fontSize: 34, lineHeight: 40, color: c.ink, minWidth: 44, textAlign: 'center' }}>{dishes}</Animated.Text>
+          <View style={{ flex: 1, gap: 2 }}>
+            <Txt v="labelM">{t('pick.dishes', { count: dishes })}</Txt>
+            <Txt v="caption" color={c.muted} accessibilityLiveRegion="polite">
+              {count >= 3 ? t('pick.selected', { count }) : count === 0 ? t('pick.more') : t('pick.addMore', { count: 3 - count })}
+            </Txt>
+          </View>
         </Row>
         <Button label={t('pick.next')} disabled={count === 0} onPress={() => router.push('/cook/mood')} />
       </View>

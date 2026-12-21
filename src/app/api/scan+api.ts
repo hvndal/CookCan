@@ -4,6 +4,10 @@ import { AiError, detectIngredients } from '@/server/gemini';
 /** POST { image: base64, mimeType, locale } → { ingredients } */
 export async function POST(request: Request) {
   try {
+    // Cheap rejections first, so an unauthenticated caller cannot make the server buffer and parse a large body.
+    const accounts = !!process.env.EXPO_PUBLIC_SUPABASE_URL && !!process.env.EXPO_PUBLIC_SUPABASE_ANON_KEY;
+    if (accounts && !request.headers.get('authorization')) return Response.json({ error: 'Sign in first' }, { status: 401 });
+    if (Number(request.headers.get('content-length') ?? 0) > 8_000_000) return Response.json({ error: 'Photo too large' }, { status: 413 });
     const { image, mimeType = 'image/jpeg', locale = 'en' } = await request.json();
     if (typeof image !== 'string' || image.length < 100) return Response.json({ error: 'No photo' }, { status: 400 });
     if (image.length > 6_000_000) return Response.json({ error: 'Photo too large' }, { status: 413 });

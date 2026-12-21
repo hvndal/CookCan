@@ -44,6 +44,7 @@ const device = getLocales()[0];
 export const deviceLocale = device?.languageTag ?? 'en-US';
 export const usesMetric = device?.measurementSystem !== 'us';
 
+// eslint-disable-next-line import/no-named-as-default-member -- i18next's named `use` is unbound; the default instance is required
 i18n.use(initReactI18next).init({
   lng: deviceLocale,
   // Latin American Spanish reads closer to the Mexican wording; Norwegian and Chinese tags vary by device.

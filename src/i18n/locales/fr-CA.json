@@ -2,7 +2,8 @@
   "auth": {
     "email": "Continuer par courriel",
     "emailHint": "Ton adresse courriel",
-    "send": "Recevoir un code par courriel"
+    "send": "Recevoir un code par courriel",
+    "emailInvalid": "Saisis une adresse courriel valide, par exemple nom@example.com."
   },
   "diet": {
     "vegan": "Végane",
@@ -12,7 +13,6 @@
     "shortNote": "Ça vaut un saut à l’épicerie"
   },
   "unlock": {
-    "body": "Passe à Pro pour des scans et des recettes en illimité. Sans publicité.",
-    "monthlyNote": "Annule en tout temps"
+    "body": "Passe à Pro pour des scans et des recettes en illimité. Sans publicité."
   }
 }
