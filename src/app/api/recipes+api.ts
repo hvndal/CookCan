@@ -1,5 +1,5 @@
 import { spend } from '@/server/auth';
-import { AiError, suggestRecipes } from '@/server/gemini';
+import { AiError, suggestRecipes } from '@/server/ai';
 
 /** POST { ingredients, cuisine, diets, time, locale, metric } → { recipes } */
 export async function POST(request: Request) {

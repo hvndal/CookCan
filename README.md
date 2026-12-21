@@ -20,4 +20,4 @@ npx tsc --noEmit      # type-check
 
 ## Not wired yet
 
-Sign-in, purchases and the AI calls use stand-ins so the app can be reviewed. The Gemini key must live on a server, never in the app.
+Sign-in, purchases and the AI calls use stand-ins so the app can be reviewed. The Anthropic (Claude) key must live on a server, never in the app.

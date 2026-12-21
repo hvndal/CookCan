@@ -1,5 +1,5 @@
 import { spend } from '@/server/auth';
-import { AiError, detectIngredients } from '@/server/gemini';
+import { AiError, detectIngredients } from '@/server/ai';
 
 /** POST { image: base64, mimeType, locale } → { ingredients } */
 export async function POST(request: Request) {

@@ -4,7 +4,7 @@ import type { Ingredient, Recipe } from './data';
 import { accessToken } from './supabase';
 
 /**
- * The only door to the model. It calls our own server, which holds the Gemini key; the key never ships in the app.
+ * The only door to the model. It calls our own server, which holds the Anthropic key; the key never ships in the app.
  * Without a server address (EXPO_PUBLIC_API_URL) on a phone it returns sample data, so the app can still be reviewed.
  */
 const API = process.env.EXPO_PUBLIC_API_URL ?? (Platform.OS === 'web' ? '' : null);
