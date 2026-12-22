@@ -1,13 +1,13 @@
 import { Image } from 'expo-image';
 import { router } from 'expo-router';
-import { Plus, RotateCcw, SlidersHorizontal } from 'lucide-react-native';
+import { Plus, RotateCcw, SlidersHorizontal, Sparkles } from 'lucide-react-native';
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Pressable, ScrollView, View } from 'react-native';
 import Animated from 'react-native-reanimated';
 
 import { usesMetric } from '@/i18n';
-import { ServerRefusal, suggestRecipes } from '@/lib/ai';
+import { Offline, ServerRefusal, suggestRecipes } from '@/lib/ai';
 import { type Recipe, TEXTURES } from '@/lib/data';
 import { useStore } from '@/lib/store';
 import { Button, Headline, IconBtn, RecipeCard, Row, Screen, Tag, Txt } from '@/ui/kit';
@@ -26,28 +26,29 @@ const uses = (names: string[], x: Recipe) => names.filter((u) => x.ingredients.s
 
 export default function Results() {
   const { t, i18n } = useTranslation();
-  const { ingredients, cuisine, diets, time, recipes, saved, toggleSaved, set, signOut } = useStore();
+  const { ingredients, cuisine, diets, avoid, time, servings, basics, recipes, saved, toggleSaved, set, signOut } = useStore();
   const [loading, setLoading] = useState(true);
-  const [failed, setFailed] = useState<false | 'error' | 'limit'>(false);
+  const [failed, setFailed] = useState<false | 'error' | 'limit' | 'offline'>(false);
   const [attempt, setAttempt] = useState(0);
+  const seen = useRef<string[]>([]);
   const rise = useRise();
   const scroll = useRef<ScrollView>(null);
   const shortY = useRef(0);
   const names = ingredients.filter((i) => i.selected).map((i) => i.name);
   // The request reads the latest inputs through a ref, so the effect below depends only on the retry counter.
-  const latest = useRef({ names, cuisine, diets, time, lang: i18n.language, set, signOut });
-  useEffect(() => { latest.current = { names, cuisine, diets, time, lang: i18n.language, set, signOut }; });
+  const latest = useRef({ names, cuisine, diets, avoid, time, servings, basics, lang: i18n.language, set, signOut });
+  useEffect(() => { latest.current = { names, cuisine, diets, avoid, time, servings, basics, lang: i18n.language, set, signOut }; });
   useEffect(() => {
     let live = true;
-    const { names: n, cuisine: cu, diets: di, time: ti, lang } = latest.current;
-    suggestRecipes({ ingredients: n, cuisine: cu, diets: di, time: ti, locale: lang, metric: usesMetric })
+    const { names: n, cuisine: cu, diets: di, avoid: av, time: ti, servings: sv, basics: ba, lang } = latest.current;
+    suggestRecipes({ ingredients: n, cuisine: cu, diets: di, avoid: av, time: ti, servings: sv, basics: ba, seen: seen.current, locale: lang, metric: usesMetric })
       .then((list) => { if (live) { latest.current.set({ recipes: list }); setFailed(false); } })
       .catch((e) => {
         if (!live) return;
         latest.current.set({ recipes: [] });
         if (e instanceof ServerRefusal && e.status === 401) { latest.current.signOut(); return; }
         if (e instanceof ServerRefusal && e.status === 402) { router.replace('/unlock'); return; }
-        setFailed(e instanceof ServerRefusal && e.status === 429 ? 'limit' : 'error');
+        setFailed(e instanceof Offline ? 'offline' : e instanceof ServerRefusal && e.status === 429 ? 'limit' : 'error');
       })
       .finally(() => { if (live) setLoading(false); });
     return () => { live = false; };
@@ -66,6 +67,8 @@ export default function Results() {
   const ready = recipes.filter((x) => !x.missing), short = recipes.filter((x) => x.missing);
   const shown = useCountUp(loading || failed ? 0 : recipes.length);
   const retry = () => { setLoading(true); setFailed(false); setAttempt((n) => n + 1); };
+  /** Asks again, telling the server which dishes were already shown. Uses no scan. */
+  const more = () => { seen.current = [...seen.current, ...recipes.map((x) => x.title)].slice(-12); scroll.current?.scrollTo({ y: 0, animated: false }); retry(); };
   return (
     <Screen pad={false}>
       <ScrollView ref={scroll} contentContainerStyle={{ padding: s.xxl, paddingTop: s.sm, paddingBottom: s.xxxl * 2, gap: s.xxl }} showsVerticalScrollIndicator={false}>
@@ -77,7 +80,7 @@ export default function Results() {
           </View>
         ) : failed ? (
           <View style={{ paddingVertical: 72, alignItems: 'center', gap: s.xl }}>
-            <Txt v="titleL" center>{failed === 'limit' ? t('results.limit') : t('common.failed')}</Txt>
+            <Txt v="titleL" center>{failed === 'limit' ? t('results.limit') : failed === 'offline' ? t('common.offline') : t('common.failed')}</Txt>
             <Button kind="light" label={t('results.retry')} onPress={retry} left={<RotateCcw size={22} color={c.raspberry} />} />
           </View>
         ) : recipes.length === 0 ? (
@@ -113,6 +116,7 @@ export default function Results() {
                 {short.map((x, i) => card(x, i + ready.length + 1))}
               </View>
             ) : null}
+            <Button kind="light" label={t('results.more')} left={<Sparkles size={20} color={c.raspberry} />} onPress={more} />
           </>
         )}
       </ScrollView>
@@ -134,4 +138,3 @@ function Unlock({ label, onPress }: { count: number; label: string; onPress: () 
   );
 }
 
-/** Placeholder card that breathes while the recipes are being written (still when Reduce Motion is on). */

@@ -11,7 +11,7 @@
   "auth": {
     "lead": "로그인하고",
     "poster": "요리를 시작해요.",
-    "body": "레시피와 구매 내역이 모든 기기에서 안전하게 보관돼요.",
+    "body": "저장한 레시피와 요금제를 어느 iPhone에서나 이용할 수 있어요.",
     "freeTitle": "처음 3회 스캔은 무료",
     "freeBody": "결제 전에 우리 집 냉장고로 먼저 써 보세요.",
     "apple": "Apple로 계속하기",
@@ -23,7 +23,13 @@
     "sent": "{{email}}(으)로 보낸 6자리 코드를 입력해 주세요.",
     "verify": "확인",
     "emailInvalid": "name@example.com 같은 올바른 이메일 주소를 입력해 주세요.",
-    "codeLabel": "로그인 코드"
+    "codeLabel": "로그인 코드",
+    "resend": "코드 다시 보내기",
+    "resendIn": "{{n}}초 후 다시 보내기",
+    "codeWrong": "코드가 틀렸거나 만료됐어요. 확인하거나 새 코드를 받아 주세요.",
+    "tooMany": "시도가 너무 많아요. 몇 분 뒤에 새 코드를 받아 주세요.",
+    "emailFailed": "이 주소로 이메일을 보내지 못했어요. 주소를 확인하거나 Apple로 로그인해 주세요.",
+    "spam": "이메일이 안 보이면 스팸함을 확인해 주세요."
   },
   "home": {
     "lead": "오늘 우리 집 주방엔",
@@ -53,7 +59,6 @@
     "hint": "재료가 3가지 이상이면 가장 좋아요",
     "photos": "사진",
     "looking": "냉장고를 살펴보는 중…",
-    "allow": "카메라 허용",
     "allowBody": "냉장고를 촬영하려면 CookCan에 카메라 접근 권한이 필요해요.",
     "flash": "플래시",
     "shutter": "사진 찍기",
@@ -63,7 +68,9 @@
     "webBody": "iPhone에서 CookCan을 열어 냉장고를 촬영해 보세요. 여기서는 샘플 냉장고를 체험하거나 사진을 고를 수 있어요.",
     "sample": "샘플 냉장고 체험하기",
     "found_other": "재료 {{count}}개를 찾았어요",
-    "type": "직접 입력"
+    "type": "직접 입력",
+    "noneTitle": "식재료를 찾지 못했어요",
+    "noneBody": "문을 활짝 열고 불을 켠 뒤 다시 찍거나, 가진 재료를 입력해 주세요."
   },
   "pick": {
     "step": "3단계 중 2단계",
@@ -92,7 +99,10 @@
     "yours": "내 재료",
     "done": "완료",
     "remove": "{{name}} 삭제",
-    "restore": "{{name}} 다시 추가"
+    "restore": "{{name}} 다시 추가",
+    "typeLead": "지금 있는 재료를",
+    "typePoster": "알려 주세요",
+    "typeBody": "세 가지 이상 추가하세요. 쉼표로 구분하면 한 번에 여러 개를 넣을 수 있어요."
   },
   "mood": {
     "step": "3단계 중 3단계",
@@ -146,7 +156,8 @@
     "uses_other": "가진 재료 {{count}}개 사용",
     "unlock_other": "재료를 하나만 더하면 요리 {{count}}개가 더 열려요",
     "refine": "취향 변경",
-    "limit": "오늘 사용 한도에 도달했어요. 내일 다시 시도해 주세요."
+    "limit": "오늘 사용 한도에 도달했어요. 내일 다시 시도해 주세요.",
+    "more": "다른 요리 보기"
   },
   "recipe": {
     "total": "총 소요 시간",
@@ -158,7 +169,11 @@
     "start": "요리 시작",
     "disclaimer": "영양 정보는 추정치예요. 알레르기가 있다면 식품 라벨을 확인하세요.",
     "have": "있어요",
-    "need": "사야 해요"
+    "need": "사야 해요",
+    "addMissing": "장보기 목록에 추가",
+    "onList": "장보기 목록에 있어요",
+    "sharedFrom": "냉장고에 있던 재료로, CookCan과 함께.",
+    "report": "문제 신고"
   },
   "unlock": {
     "lead": "무료 스캔을 모두 사용했어요.",
@@ -186,13 +201,21 @@
     "disclosure": "자동으로 갱신돼요. 설정에서 언제든 해지할 수 있어요.",
     "close": "닫기",
     "plans": "요금제 선택",
-    "notYetTitle": "구독이 곧 열려요",
-    "notYetBody": "이 버전에서는 아직 구매할 수 없어요. 결제된 금액은 없어요.",
+    "notYetTitle": "App Store가 응답하지 않아요",
+    "notYetBody": "잠시 후 다시 시도해 주세요. 청구된 금액은 없어요.",
     "scansMonth": "월 {{n}}회 스캔",
     "unlimitedScans": "무제한 스캔",
     "popular": "가장 인기",
     "leadQuota": "이번 달 스캔을 모두 사용했어요.",
-    "done": "완료"
+    "done": "완료",
+    "current": "현재 요금제",
+    "choose": "요금제 선택",
+    "chooseLead": "원하는 만큼 요리하세요.",
+    "pendingTitle": "거의 다 됐어요",
+    "pendingBody": "결제를 확인하고 있어요. 끝나는 대로 요금제가 열려요.",
+    "claimed": "이 구독은 다른 CookCan 계정의 것이에요. 그 계정으로 로그인해 주세요.",
+    "restored": "요금제가 다시 활성화됐어요.",
+    "nothing": "이 Apple 계정에 활성 구독이 없어요."
   },
   "you": {
     "title": "마이",
@@ -217,7 +240,13 @@
     "signedIn": "로그인됨",
     "dangerZone": "계정 관리",
     "scansLeft_other": "무료 스캔 {{count}}회 남음",
-    "monthLeft": "이번 달 남은 스캔: {{n}}회"
+    "monthLeft": "이번 달 남은 스캔: {{n}}회",
+    "changePlan": "요금제 변경",
+    "manage": "관리 또는 해지",
+    "usual": "식단, 알레르기, 시간",
+    "help": "도움말",
+    "contact": "문의하기",
+    "deleteBody": "계정, 저장한 레시피, 스캔 기록이 영구 삭제돼요. 구독은 Apple에서 해지할 때까지 계속 갱신돼요."
   },
   "common": {
     "failed": "문제가 발생했어요. 다시 시도해 주세요.",
@@ -225,7 +254,10 @@
     "close": "닫기",
     "save": "저장",
     "share": "공유",
-    "loading": "불러오는 중"
+    "loading": "불러오는 중",
+    "offline": "오프라인 상태예요. 연결을 확인하고 다시 시도해 주세요.",
+    "continue": "계속",
+    "cancel": "취소"
   },
   "saved": {
     "emptyTitle": "아직 저장한 게 없어요",
@@ -245,5 +277,56 @@
     "timerRunning": "{{time}} 남음. 눌러서 취소",
     "timerDone": "타이머 종료. 눌러서 초기화",
     "timesUp": "시간이 다 됐어요"
+  },
+  "onb": {
+    "step": "{{n}}/{{total}}",
+    "skip": "건너뛰기",
+    "howLead": "사진 한 장이면",
+    "howPoster": "오늘 저녁 완성.",
+    "how1": "냉장고를 찍어요",
+    "how2": "쓸 재료를 골라요",
+    "how3": "단계별로 요리해요",
+    "dietLead": "어떤 식단을",
+    "dietPoster": "좋아하세요?",
+    "dietBody": "해당하는 것을 골라 주세요. 언제든 바꿀 수 있어요.",
+    "anything": "다 잘 먹어요",
+    "avoidLead": "빼야 할 재료가",
+    "avoidPoster": "있나요?",
+    "avoidBody": "이 재료를 뺀 레시피를 요청해요. 알레르기가 있다면 꼭 성분표를 확인하세요.",
+    "nothing": "없어요",
+    "usualLead": "평소의",
+    "usualPoster": "평일 저녁.",
+    "people": "인원",
+    "fewer": "한 명 줄이기",
+    "more": "한 명 늘리기",
+    "readyLead": "준비됐어요.",
+    "readyPoster": "이제 주방으로.",
+    "readyBody": "계정을 만들어 설정을 저장하고 냉장고를 스캔해 보세요. 처음 3회는 무료예요.",
+    "readyCta": "계정 만들기"
+  },
+  "avoid": {
+    "nuts": "견과류",
+    "eggs": "달걀",
+    "fish": "생선",
+    "shellfish": "갑각류·조개",
+    "soy": "대두",
+    "sesame": "참깨",
+    "pork": "돼지고기",
+    "alcohol": "술"
+  },
+  "demo": {
+    "tomatoes": "토마토",
+    "eggs": "달걀",
+    "feta": "페타 치즈",
+    "spinach": "시금치",
+    "dish": "페타 달걀 오븐구이"
+  },
+  "list": {
+    "title": "장보기 목록",
+    "count_other": "살 것 {{count}}개",
+    "empty": "살 것이 없어요",
+    "emptyBody": "레시피에 하나가 부족하면 탭 한 번으로 여기에 담으세요.",
+    "add": "항목 추가",
+    "clear": "체크한 항목 지우기"
   }
 }

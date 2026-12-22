@@ -1,0 +1,5 @@
+{
+  "ios": {
+    "NSCameraUsageDescription": "CookCan a besoin de l’appareil photo pour photographier ton frigo."
+  }
+}

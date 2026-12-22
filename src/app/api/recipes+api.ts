@@ -1,7 +1,9 @@
 import { spend } from '@/server/auth';
 import { AiError, suggestRecipes } from '@/server/ai';
 
-/** POST { ingredients, cuisine, diets, time, locale, metric } → { recipes } */
+const list = (v: unknown) => (Array.isArray(v) ? v.map(String).slice(0, 12) : []);
+
+/** POST { ingredients, cuisine, diets, avoid, time, servings, basics, locale, metric } → { recipes } */
 export async function POST(request: Request) {
   try {
     const b = await request.json();
@@ -9,8 +11,8 @@ export async function POST(request: Request) {
     const who = await spend(request, 'recipes');
     if (!who.ok) return Response.json({ error: who.error }, { status: who.status });
     const recipes = await suggestRecipes({
-      ingredients: b.ingredients.map(String), cuisine: String(b.cuisine ?? 'surprise'), diets: Array.isArray(b.diets) ? b.diets.map(String).slice(0, 8) : [],
-      time: String(b.time ?? 'any'), locale: String(b.locale ?? 'en').slice(0, 12), metric: b.metric !== false,
+      ingredients: b.ingredients.map(String), cuisine: String(b.cuisine ?? 'surprise'), diets: list(b.diets), avoid: list(b.avoid),
+      time: String(b.time ?? 'any'), servings: Math.min(8, Math.max(1, Math.round(Number(b.servings) || 2))), basics: b.basics !== false, seen: list(b.seen), locale: String(b.locale ?? 'en').slice(0, 12), metric: b.metric !== false,
     });
     return Response.json({ recipes });
   } catch (e) {

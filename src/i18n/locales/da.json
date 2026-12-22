@@ -11,7 +11,7 @@
   "auth": {
     "lead": "Log ind, og",
     "poster": "gå i køkkenet.",
-    "body": "Dine opskrifter og dit køb er i sikre hænder på alle dine enheder.",
+    "body": "Dine opskrifter og dit abonnement følger med til enhver iPhone.",
     "freeTitle": "Dine første 3 scanninger er gratis",
     "freeBody": "Prøv det på dit eget køleskab, før du betaler.",
     "apple": "Fortsæt med Apple",
@@ -23,7 +23,13 @@
     "sent": "Indtast den 6-cifrede kode, vi har sendt til {{email}}.",
     "verify": "Bekræft",
     "emailInvalid": "Indtast en gyldig e-mailadresse, f.eks. navn@example.com.",
-    "codeLabel": "Loginkode"
+    "codeLabel": "Loginkode",
+    "resend": "Send en ny kode",
+    "resendIn": "Ny kode om {{n}} s",
+    "codeWrong": "Koden er forkert eller udløbet. Tjek den, eller bed om en ny.",
+    "tooMany": "For mange forsøg. Vent et par minutter, og bed så om en ny kode.",
+    "emailFailed": "Vi kunne ikke sende en e-mail til den adresse. Tjek den, eller log ind med Apple.",
+    "spam": "Ingen e-mail? Kig i din spammappe."
   },
   "home": {
     "lead": "Hvad har du i",
@@ -55,7 +61,6 @@
     "hint": "Tre eller flere ingredienser fungerer bedst",
     "photos": "Billeder",
     "looking": "Kigger i dit køleskab…",
-    "allow": "Tillad kamera",
     "allowBody": "CookCan skal bruge kameraet til at tage billeder af dit køleskab.",
     "flash": "Blitz",
     "shutter": "Tag billede",
@@ -66,7 +71,9 @@
     "sample": "Prøv et eksempelkøleskab",
     "found_one": "Fandt {{count}} ingrediens",
     "found_other": "Fandt {{count}} ingredienser",
-    "type": "Skriv i stedet"
+    "type": "Skriv i stedet",
+    "noneTitle": "Ingen mad fundet",
+    "noneBody": "Prøv igen med døren helt åben og lyset tændt, eller skriv, hvad du har."
   },
   "pick": {
     "step": "Trin 2 af 3",
@@ -99,7 +106,10 @@
     "yours": "Dine ingredienser",
     "done": "Færdig",
     "remove": "Fjern {{name}}",
-    "restore": "Tilføj {{name}} igen"
+    "restore": "Tilføj {{name}} igen",
+    "typeLead": "Hvad har du",
+    "typePoster": "derhjemme?",
+    "typeBody": "Tilføj tre eller flere. Adskil dem med komma for at tilføje flere på én gang."
   },
   "mood": {
     "step": "Trin 3 af 3",
@@ -156,7 +166,8 @@
     "unlock_one": "Tilføj én ingrediens, og lås {{count}} ret mere op",
     "unlock_other": "Tilføj én ingrediens, og lås {{count}} retter mere op",
     "refine": "Skift præferencer",
-    "limit": "Du har nået dagens grænse. Prøv igen i morgen."
+    "limit": "Du har nået dagens grænse. Prøv igen i morgen.",
+    "more": "Vis mig andre idéer"
   },
   "recipe": {
     "total": "Samlet tid",
@@ -168,7 +179,11 @@
     "start": "Begynd at lave mad",
     "disclaimer": "Næringsindholdet er et skøn. Tjek varedeklarationen, hvis du har allergi.",
     "have": "Det har du",
-    "need": "Det skal du købe"
+    "need": "Det skal du købe",
+    "addMissing": "Føj til indkøbslisten",
+    "onList": "Er på din indkøbsliste",
+    "sharedFrom": "Lavet af det, der var i køleskabet, med CookCan.",
+    "report": "Rapportér et problem"
   },
   "unlock": {
     "lead": "Det var din sidste gratis scanning.",
@@ -196,13 +211,21 @@
     "disclosure": "Fornyes automatisk. Opsig når som helst i Indstillinger.",
     "close": "Luk",
     "plans": "Vælg en plan",
-    "notYetTitle": "Abonnementer åbner snart",
-    "notYetBody": "Køb er ikke tilgængelige i denne version endnu. Der er ikke trukket noget.",
+    "notYetTitle": "App Store svarer ikke",
+    "notYetBody": "Prøv igen om lidt. Der er ikke trukket noget.",
     "scansMonth": "{{n}} scanninger om måneden",
     "unlimitedScans": "Ubegrænset scanning",
     "popular": "Mest populær",
     "leadQuota": "Du har brugt denne måneds scanninger.",
-    "done": "Færdig"
+    "done": "Færdig",
+    "current": "Dit abonnement",
+    "choose": "Vælg dit abonnement.",
+    "chooseLead": "Lav mad, så tit du vil.",
+    "pendingTitle": "Næsten færdig",
+    "pendingBody": "Din betaling bekræftes. Dit abonnement åbner, så snart det er klaret.",
+    "claimed": "Abonnementet hører til en anden CookCan-konto. Log ind med den.",
+    "restored": "Dit abonnement er aktivt igen.",
+    "nothing": "Intet aktivt abonnement på denne Apple-konto."
   },
   "you": {
     "title": "Dig",
@@ -228,7 +251,13 @@
     "dangerZone": "Kontohandlinger",
     "scansLeft_one": "{{count}} gratis scanning tilbage",
     "scansLeft_other": "{{count}} gratis scanninger tilbage",
-    "monthLeft": "Scanninger tilbage denne måned: {{n}}"
+    "monthLeft": "Scanninger tilbage denne måned: {{n}}",
+    "changePlan": "Skift abonnement",
+    "manage": "Administrer eller opsig",
+    "usual": "Kost, allergier og tid",
+    "help": "Hjælp",
+    "contact": "Kontakt os",
+    "deleteBody": "Din konto, dine opskrifter og din historik slettes for altid. Et abonnement fornyes, indtil du opsiger det hos Apple."
   },
   "common": {
     "failed": "Det lykkedes ikke. Prøv igen.",
@@ -236,7 +265,10 @@
     "close": "Luk",
     "save": "Gem",
     "share": "Del",
-    "loading": "Indlæser"
+    "loading": "Indlæser",
+    "offline": "Du er offline. Tjek forbindelsen, og prøv igen.",
+    "continue": "Fortsæt",
+    "cancel": "Annuller"
   },
   "saved": {
     "emptyTitle": "Intet gemt endnu",
@@ -257,5 +289,57 @@
     "timerRunning": "{{time}} tilbage. Tryk for at annullere",
     "timerDone": "Timeren er færdig. Tryk for at nulstille",
     "timesUp": "Tiden er gået"
+  },
+  "onb": {
+    "step": "{{n}} af {{total}}",
+    "skip": "Spring over",
+    "howLead": "Ét foto,",
+    "howPoster": "rigtige middage.",
+    "how1": "Tag et billede af dit køleskab",
+    "how2": "Vælg det, du vil bruge",
+    "how3": "Lav det trin for trin",
+    "dietLead": "Hvordan kan du",
+    "dietPoster": "lide at spise?",
+    "dietBody": "Vælg det, der passer. Du kan altid ændre det.",
+    "anything": "Jeg spiser alt",
+    "avoidLead": "Hvad skal vi",
+    "avoidPoster": "udelade?",
+    "avoidBody": "Vi beder om opskrifter uden disse ingredienser. Tjek altid etiketten, hvis du har allergi.",
+    "nothing": "Intet at undgå",
+    "usualLead": "En almindelig",
+    "usualPoster": "hverdagsaften.",
+    "people": "Antal personer",
+    "fewer": "Én person færre",
+    "more": "Én person mere",
+    "readyLead": "Alt er klart.",
+    "readyPoster": "Dit køkken venter.",
+    "readyBody": "Opret din konto for at gemme dine valg, og scan så dit køleskab. De første 3 scanninger er gratis.",
+    "readyCta": "Opret min konto"
+  },
+  "avoid": {
+    "nuts": "Nødder",
+    "eggs": "Æg",
+    "fish": "Fisk",
+    "shellfish": "Skaldyr",
+    "soy": "Soja",
+    "sesame": "Sesam",
+    "pork": "Svinekød",
+    "alcohol": "Alkohol"
+  },
+  "demo": {
+    "tomatoes": "Tomater",
+    "eggs": "Æg",
+    "feta": "Feta",
+    "spinach": "Spinat",
+    "dish": "Ovnbagte æg med feta"
+  },
+  "list": {
+    "title": "Indkøbsliste",
+    "count_one": "{{count}} ting at købe",
+    "count_other": "{{count}} ting at købe",
+    "empty": "Intet at købe",
+    "emptyBody": "Mangler en opskrift én ting, så tilføj den her med ét tryk.",
+    "add": "Tilføj en vare",
+    "clear": "Ryd afkrydsede"
   }
 }

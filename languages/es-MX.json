@@ -1,0 +1,5 @@
+{
+  "ios": {
+    "NSCameraUsageDescription": "CookCan necesita la cámara para tomar fotos de tu refri."
+  }
+}

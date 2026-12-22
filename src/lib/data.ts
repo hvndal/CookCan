@@ -1,5 +1,4 @@
 export const FREE_SCANS = 3;
-/** Subscription products only (no one-time purchase). Ids must match App Store Connect when StoreKit is wired in. */
 /** Subscription tiers. `scans` is per month (null = unlimited, still behind the server's daily fair-use ceiling). Names are brand names, not translated. */
 export const TIERS = {
   cook: { name: 'Cook', scans: 20 },
@@ -10,21 +9,23 @@ export type TierKey = keyof typeof TIERS;
 export const TIER_ORDER: TierKey[] = ['cook', 'chef', 'atelier'];
 export type PlanKey = 'monthly' | 'sixMonth' | 'yearly';
 export const PLAN_ORDER: PlanKey[] = ['monthly', 'sixMonth', 'yearly'];
-/** Longer commitments are cheaper per month: about 17% off for 6 months and 37% off for a year. */
-export const PERIODS = { monthly: { months: 1 }, sixMonth: { months: 6, save: 17 }, yearly: { months: 12, save: 37 } } as const satisfies Record<PlanKey, { months: number; save?: number }>;
-export const PRICES: Record<TierKey, Record<PlanKey, { price: string; perMonth: string }>> = {
-  cook: { monthly: { price: '$7.99', perMonth: '$7.99' }, sixMonth: { price: '$39.99', perMonth: '$6.67' }, yearly: { price: '$59.99', perMonth: '$5.00' } },
-  chef: { monthly: { price: '$19.99', perMonth: '$19.99' }, sixMonth: { price: '$99.99', perMonth: '$16.67' }, yearly: { price: '$149.99', perMonth: '$12.50' } },
-  atelier: { monthly: { price: '$49.99', perMonth: '$49.99' }, sixMonth: { price: '$249.99', perMonth: '$41.67' }, yearly: { price: '$379.99', perMonth: '$31.67' } },
+export const MONTHS: Record<PlanKey, number> = { monthly: 1, sixMonth: 6, yearly: 12 };
+/** US prices, shown only while developing or on the web. On a phone every price comes from the App Store, in the person's own currency. */
+export const US_PRICES: Record<TierKey, Record<PlanKey, number>> = {
+  cook: { monthly: 7.99, sixMonth: 39.99, yearly: 59.99 },
+  chef: { monthly: 19.99, sixMonth: 99.99, yearly: 149.99 },
+  atelier: { monthly: 49.99, sixMonth: 249.99, yearly: 379.99 },
 };
 /** App Store product ids, one per tier and period: cookcan.chef.yearly, and so on. */
 export const productId = (tier: TierKey, plan: PlanKey) => `cookcan.${tier}.${plan}`;
 /** Scan counts reset each calendar month. */
 export const monthKey = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
-/** Placeholder legal pages: replace with the live URLs before App Store submission. */
-export const LEGAL = { terms: 'https://cookcan.app/terms', privacy: 'https://cookcan.app/privacy' } as const;
+/** Shown under Help and in the legal pages. Set EXPO_PUBLIC_SUPPORT_EMAIL before release. */
+export const SUPPORT_EMAIL = process.env.EXPO_PUBLIC_SUPPORT_EMAIL || null;
 export const CUISINES = ['surprise', 'mediterranean', 'french', 'italian', 'mexican', 'indian', 'japanese', 'chinese', 'thai', 'middleEastern', 'korean', 'greek'] as const;
 export const DIETS = ['keto', 'vegetarian', 'vegan', 'glutenFree', 'dairyFree', 'highProtein', 'lowCarb', 'halal'] as const;
+/** Things to keep out of every recipe: common allergens the diets above do not already cover, plus two everyday requests. */
+export const AVOIDS = ['nuts', 'eggs', 'fish', 'shellfish', 'soy', 'sesame', 'pork', 'alcohol'] as const;
 export const TIMES = ['15', '30', '45', 'any'] as const;
 /** Dish photography (Adobe Stock). The API field is still called `texture`; each key is the mood of a dish. */
 export const TEXTURES = {
@@ -45,6 +46,7 @@ export const CUISINE_PHOTOS = {
   japanese: require('@/assets/cuisine/japanese.jpg'), chinese: require('@/assets/cuisine/chinese.jpg'), thai: require('@/assets/cuisine/thai.jpg'),
   middleEastern: require('@/assets/cuisine/middleEastern.jpg'), korean: require('@/assets/cuisine/korean.jpg'), greek: require('@/assets/cuisine/greek.jpg'),
 } as const;
+export type ListItem = { id: string; name: string; done: boolean };
 export type Ingredient = { id: string; name: string; group: 'fresh' | 'fridge' | 'added'; selected: boolean };
 export type Recipe = {
   id: string; title: string; minutes: number; kcal: number; servings: number; texture: Texture;

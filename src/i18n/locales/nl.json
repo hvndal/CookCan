@@ -11,7 +11,7 @@
   "auth": {
     "lead": "Log in en",
     "poster": "begin met koken.",
-    "body": "Je recepten en je aankoop blijven veilig op al je apparaten.",
+    "body": "Je recepten en je abonnement gaan mee naar elke iPhone.",
     "freeTitle": "Je eerste 3 scans zijn gratis",
     "freeBody": "Probeer het uit op je eigen koelkast voordat je betaalt.",
     "apple": "Doorgaan met Apple",
@@ -23,7 +23,13 @@
     "sent": "Voer de 6-cijferige code in die we naar {{email}} hebben gestuurd.",
     "verify": "Verifiëren",
     "emailInvalid": "Voer een geldig e-mailadres in, zoals naam@example.com.",
-    "codeLabel": "Inlogcode"
+    "codeLabel": "Inlogcode",
+    "resend": "Stuur een nieuwe code",
+    "resendIn": "Nieuwe code over {{n}} s",
+    "codeWrong": "Deze code klopt niet of is verlopen. Controleer hem of vraag een nieuwe aan.",
+    "tooMany": "Te veel pogingen. Wacht een paar minuten en vraag dan een nieuwe code aan.",
+    "emailFailed": "We konden geen e-mail naar dat adres sturen. Controleer het of log in met Apple.",
+    "spam": "Geen e-mail? Kijk in je spammap."
   },
   "home": {
     "lead": "Wat ligt er vandaag in",
@@ -55,7 +61,6 @@
     "hint": "Met drie of meer ingrediënten werkt het het best",
     "photos": "Foto’s",
     "looking": "We nemen een kijkje in je koelkast…",
-    "allow": "Camera toestaan",
     "allowBody": "CookCan heeft de camera nodig om je koelkast te fotograferen.",
     "flash": "Flits",
     "shutter": "Foto maken",
@@ -66,7 +71,9 @@
     "sample": "Probeer een voorbeeldkoelkast",
     "found_one": "{{count}} ingrediënt gevonden",
     "found_other": "{{count}} ingrediënten gevonden",
-    "type": "Typ in plaats daarvan"
+    "type": "Typ in plaats daarvan",
+    "noneTitle": "Geen eten gevonden",
+    "noneBody": "Probeer het opnieuw met de deur wijd open en het licht aan, of typ wat je hebt."
   },
   "pick": {
     "step": "Stap 2 van 3",
@@ -99,7 +106,10 @@
     "yours": "Jouw ingrediënten",
     "done": "Klaar",
     "remove": "{{name}} verwijderen",
-    "restore": "{{name}} weer toevoegen"
+    "restore": "{{name}} weer toevoegen",
+    "typeLead": "Wat heb je",
+    "typePoster": "in huis?",
+    "typeBody": "Voeg er drie of meer toe. Scheid ze met komma’s om er meer tegelijk toe te voegen."
   },
   "mood": {
     "step": "Stap 3 van 3",
@@ -156,7 +166,8 @@
     "unlock_one": "Voeg één ingrediënt toe en ontgrendel nog {{count}} gerecht",
     "unlock_other": "Voeg één ingrediënt toe en ontgrendel nog {{count}} gerechten",
     "refine": "Voorkeuren wijzigen",
-    "limit": "Je hebt de limiet van vandaag bereikt. Probeer het morgen opnieuw."
+    "limit": "Je hebt de limiet van vandaag bereikt. Probeer het morgen opnieuw.",
+    "more": "Toon andere ideeën"
   },
   "recipe": {
     "total": "Totale tijd",
@@ -168,7 +179,11 @@
     "start": "Begin met koken",
     "disclaimer": "Voedingswaarden zijn een schatting. Check het etiket als je een allergie hebt.",
     "have": "Heb je al",
-    "need": "Moet je kopen"
+    "need": "Moet je kopen",
+    "addMissing": "Zet op boodschappenlijst",
+    "onList": "Staat op je boodschappenlijst",
+    "sharedFrom": "Gemaakt met wat er in de koelkast lag, met CookCan.",
+    "report": "Probleem melden"
   },
   "unlock": {
     "lead": "Dat was je laatste gratis scan.",
@@ -196,13 +211,21 @@
     "disclosure": "Verlengt automatisch. Opzeggen kan altijd in Instellingen.",
     "close": "Sluiten",
     "plans": "Kies een abonnement",
-    "notYetTitle": "Abonnementen openen binnenkort",
-    "notYetBody": "Aankopen zijn in deze versie nog niet beschikbaar. Er is niets afgeschreven.",
+    "notYetTitle": "De App Store reageert niet",
+    "notYetBody": "Probeer het zo opnieuw. Er is niets afgeschreven.",
     "scansMonth": "{{n}} scans per maand",
     "unlimitedScans": "Onbeperkt scannen",
     "popular": "Meest gekozen",
     "leadQuota": "Je hebt de scans van deze maand gebruikt.",
-    "done": "Klaar"
+    "done": "Klaar",
+    "current": "Jouw abonnement",
+    "choose": "Kies je abonnement.",
+    "chooseLead": "Kook zo vaak je wilt.",
+    "pendingTitle": "Bijna klaar",
+    "pendingBody": "Je betaling wordt bevestigd. Daarna is je abonnement meteen actief.",
+    "claimed": "Dit abonnement hoort bij een ander CookCan-account. Log daarmee in.",
+    "restored": "Je abonnement is weer actief.",
+    "nothing": "Geen actief abonnement gevonden voor dit Apple Account."
   },
   "you": {
     "title": "Profiel",
@@ -228,7 +251,13 @@
     "dangerZone": "Accountacties",
     "scansLeft_one": "Nog {{count}} gratis scan",
     "scansLeft_other": "Nog {{count}} gratis scans",
-    "monthLeft": "Resterende scans deze maand: {{n}}"
+    "monthLeft": "Resterende scans deze maand: {{n}}",
+    "changePlan": "Abonnement wijzigen",
+    "manage": "Beheren of opzeggen",
+    "usual": "Dieet, allergieën en tijd",
+    "help": "Hulp",
+    "contact": "Neem contact op",
+    "deleteBody": "Je account, recepten en geschiedenis worden definitief gewist. Een abonnement loopt door tot je het bij Apple opzegt."
   },
   "common": {
     "failed": "Dat is niet gelukt. Probeer het opnieuw.",
@@ -236,7 +265,10 @@
     "close": "Sluiten",
     "save": "Bewaren",
     "share": "Delen",
-    "loading": "Laden"
+    "loading": "Laden",
+    "offline": "Je bent offline. Controleer je verbinding en probeer het opnieuw.",
+    "continue": "Doorgaan",
+    "cancel": "Annuleren"
   },
   "saved": {
     "emptyTitle": "Nog niets bewaard",
@@ -257,5 +289,57 @@
     "timerRunning": "Nog {{time}}. Tik om te annuleren",
     "timerDone": "Timer afgelopen. Tik om te resetten",
     "timesUp": "De tijd is om"
+  },
+  "onb": {
+    "step": "{{n}} van {{total}}",
+    "skip": "Overslaan",
+    "howLead": "Eén foto,",
+    "howPoster": "echte maaltijden.",
+    "how1": "Fotografeer je koelkast",
+    "how2": "Vink aan wat je wilt gebruiken",
+    "how3": "Kook het, stap voor stap",
+    "dietLead": "Hoe eet je",
+    "dietPoster": "het liefst?",
+    "dietBody": "Kies wat bij je past. Je kunt het altijd aanpassen.",
+    "anything": "Ik eet alles",
+    "avoidLead": "Wat laten we",
+    "avoidPoster": "weg?",
+    "avoidBody": "We vragen recepten zonder deze ingrediënten. Controleer bij een allergie altijd het etiket.",
+    "nothing": "Niets weglaten",
+    "usualLead": "Een gewone",
+    "usualPoster": "doordeweekse avond.",
+    "people": "Aantal personen",
+    "fewer": "Eén persoon minder",
+    "more": "Eén persoon meer",
+    "readyLead": "Alles staat klaar.",
+    "readyPoster": "Je keuken wacht.",
+    "readyBody": "Maak je account aan om je keuzes te bewaren en scan je koelkast. Je eerste 3 scans zijn gratis.",
+    "readyCta": "Account aanmaken"
+  },
+  "avoid": {
+    "nuts": "Noten",
+    "eggs": "Ei",
+    "fish": "Vis",
+    "shellfish": "Schaal- en schelpdieren",
+    "soy": "Soja",
+    "sesame": "Sesam",
+    "pork": "Varkensvlees",
+    "alcohol": "Alcohol"
+  },
+  "demo": {
+    "tomatoes": "Tomaten",
+    "eggs": "Eieren",
+    "feta": "Feta",
+    "spinach": "Spinazie",
+    "dish": "Eieren uit de oven met feta"
+  },
+  "list": {
+    "title": "Boodschappenlijst",
+    "count_one": "{{count}} ding te kopen",
+    "count_other": "{{count}} dingen te kopen",
+    "empty": "Niets te kopen",
+    "emptyBody": "Mist een recept één ding, zet het hier dan met één tik op.",
+    "add": "Voeg iets toe",
+    "clear": "Afgevinkte wissen"
   }
 }

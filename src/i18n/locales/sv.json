@@ -11,7 +11,7 @@
   "auth": {
     "lead": "Logga in och",
     "poster": "börja laga.",
-    "body": "Dina recept och ditt köp finns tryggt på alla dina enheter.",
+    "body": "Dina recept och din plan följer med till varje iPhone.",
     "freeTitle": "Dina 3 första skanningar är gratis",
     "freeBody": "Testa på ditt eget kylskåp innan du betalar.",
     "apple": "Fortsätt med Apple",
@@ -23,7 +23,13 @@
     "sent": "Ange den 6-siffriga koden som vi skickade till {{email}}.",
     "verify": "Verifiera",
     "emailInvalid": "Ange en giltig e-postadress, till exempel namn@example.com.",
-    "codeLabel": "Inloggningskod"
+    "codeLabel": "Inloggningskod",
+    "resend": "Skicka en ny kod",
+    "resendIn": "Ny kod om {{n}} s",
+    "codeWrong": "Koden är fel eller har gått ut. Kontrollera den eller be om en ny.",
+    "tooMany": "För många försök. Vänta några minuter och be sedan om en ny kod.",
+    "emailFailed": "Vi kunde inte skicka e-post till adressen. Kontrollera den eller logga in med Apple.",
+    "spam": "Inget mejl? Titta i skräpposten."
   },
   "home": {
     "lead": "Vad finns i",
@@ -55,7 +61,6 @@
     "hint": "Tre eller fler ingredienser ger bäst resultat",
     "photos": "Bilder",
     "looking": "Kikar in i ditt kylskåp…",
-    "allow": "Tillåt kameran",
     "allowBody": "CookCan behöver kameran för att fota ditt kylskåp.",
     "flash": "Blixt",
     "shutter": "Ta foto",
@@ -66,7 +71,9 @@
     "sample": "Prova ett exempelkylskåp",
     "found_one": "Hittade {{count}} ingrediens",
     "found_other": "Hittade {{count}} ingredienser",
-    "type": "Skriv i stället"
+    "type": "Skriv i stället",
+    "noneTitle": "Ingen mat hittades",
+    "noneBody": "Försök igen med dörren öppen och ljuset på, eller skriv vad du har."
   },
   "pick": {
     "step": "Steg 2 av 3",
@@ -99,7 +106,10 @@
     "yours": "Dina ingredienser",
     "done": "Klar",
     "remove": "Ta bort {{name}}",
-    "restore": "Lägg tillbaka {{name}}"
+    "restore": "Lägg tillbaka {{name}}",
+    "typeLead": "Vad har du",
+    "typePoster": "hemma?",
+    "typeBody": "Lägg till tre eller fler. Skilj dem åt med kommatecken för att lägga till flera samtidigt."
   },
   "mood": {
     "step": "Steg 3 av 3",
@@ -156,7 +166,8 @@
     "unlock_one": "Lägg till en ingrediens och lås upp {{count}} rätt till",
     "unlock_other": "Lägg till en ingrediens och lås upp {{count}} rätter till",
     "refine": "Ändra preferenser",
-    "limit": "Du har nått dagens gräns. Försök igen i morgon."
+    "limit": "Du har nått dagens gräns. Försök igen i morgon.",
+    "more": "Visa andra idéer"
   },
   "recipe": {
     "total": "Total tid",
@@ -168,7 +179,11 @@
     "start": "Börja laga",
     "disclaimer": "Näringsvärdena är uppskattningar. Läs på förpackningen om du har en allergi.",
     "have": "Du har det",
-    "need": "Du behöver köpa det"
+    "need": "Du behöver köpa det",
+    "addMissing": "Lägg till i inköpslistan",
+    "onList": "Finns i inköpslistan",
+    "sharedFrom": "Lagat av det som fanns i kylen, med CookCan.",
+    "report": "Rapportera ett problem"
   },
   "unlock": {
     "lead": "Det var din sista gratisskanning.",
@@ -196,13 +211,21 @@
     "disclosure": "Förnyas automatiskt. Avsluta när som helst i Inställningar.",
     "close": "Stäng",
     "plans": "Välj en plan",
-    "notYetTitle": "Prenumerationer öppnar snart",
-    "notYetBody": "Köp är inte tillgängliga i den här versionen än. Inget har debiterats.",
+    "notYetTitle": "App Store svarar inte",
+    "notYetBody": "Försök igen om en stund. Inget har debiterats.",
     "scansMonth": "{{n}} skanningar i månaden",
     "unlimitedScans": "Obegränsad skanning",
     "popular": "Mest populär",
     "leadQuota": "Du har använt månadens skanningar.",
-    "done": "Klart"
+    "done": "Klart",
+    "current": "Din plan",
+    "choose": "Välj din plan.",
+    "chooseLead": "Laga mat så ofta du vill.",
+    "pendingTitle": "Nästan klart",
+    "pendingBody": "Din betalning bekräftas. Planen öppnas så fort det är klart.",
+    "claimed": "Prenumerationen tillhör ett annat CookCan-konto. Logga in med det.",
+    "restored": "Din plan är aktiv igen.",
+    "nothing": "Ingen aktiv prenumeration hittades för det här Apple-kontot."
   },
   "you": {
     "title": "Du",
@@ -228,7 +251,13 @@
     "dangerZone": "Kontoåtgärder",
     "scansLeft_one": "{{count}} gratis skanning kvar",
     "scansLeft_other": "{{count}} gratis skanningar kvar",
-    "monthLeft": "Skanningar kvar den här månaden: {{n}}"
+    "monthLeft": "Skanningar kvar den här månaden: {{n}}",
+    "changePlan": "Byt plan",
+    "manage": "Hantera eller avsluta",
+    "usual": "Kost, allergier och tid",
+    "help": "Hjälp",
+    "contact": "Kontakta oss",
+    "deleteBody": "Ditt konto, dina recept och din historik raderas för gott. En prenumeration förnyas tills du avslutar den hos Apple."
   },
   "common": {
     "failed": "Det gick inte. Försök igen.",
@@ -236,7 +265,10 @@
     "close": "Stäng",
     "save": "Spara",
     "share": "Dela",
-    "loading": "Laddar"
+    "loading": "Laddar",
+    "offline": "Du är offline. Kontrollera anslutningen och försök igen.",
+    "continue": "Fortsätt",
+    "cancel": "Avbryt"
   },
   "saved": {
     "emptyTitle": "Inget sparat än",
@@ -257,5 +289,57 @@
     "timerRunning": "{{time}} kvar. Tryck för att avbryta",
     "timerDone": "Timern är klar. Tryck för att nollställa",
     "timesUp": "Tiden är ute"
+  },
+  "onb": {
+    "step": "{{n}} av {{total}}",
+    "skip": "Hoppa över",
+    "howLead": "Ett foto,",
+    "howPoster": "riktiga middagar.",
+    "how1": "Fotografera ditt kylskåp",
+    "how2": "Välj vad du vill använda",
+    "how3": "Laga steg för steg",
+    "dietLead": "Hur vill du",
+    "dietPoster": "helst äta?",
+    "dietBody": "Välj det som passar. Du kan ändra när som helst.",
+    "anything": "Jag äter allt",
+    "avoidLead": "Vad ska vi",
+    "avoidPoster": "utelämna?",
+    "avoidBody": "Vi ber om recept utan de här ingredienserna. Läs alltid etiketten om du är allergisk.",
+    "nothing": "Inget att undvika",
+    "usualLead": "En vanlig",
+    "usualPoster": "vardagskväll.",
+    "people": "Antal personer",
+    "fewer": "En person färre",
+    "more": "En person till",
+    "readyLead": "Allt är klart.",
+    "readyPoster": "Ditt kök väntar.",
+    "readyBody": "Skapa ditt konto för att spara dina val och skanna sedan kylskåpet. De 3 första skanningarna är gratis.",
+    "readyCta": "Skapa mitt konto"
+  },
+  "avoid": {
+    "nuts": "Nötter",
+    "eggs": "Ägg",
+    "fish": "Fisk",
+    "shellfish": "Skaldjur",
+    "soy": "Soja",
+    "sesame": "Sesam",
+    "pork": "Fläsk",
+    "alcohol": "Alkohol"
+  },
+  "demo": {
+    "tomatoes": "Tomater",
+    "eggs": "Ägg",
+    "feta": "Fetaost",
+    "spinach": "Spenat",
+    "dish": "Ugnsbakade ägg med fetaost"
+  },
+  "list": {
+    "title": "Inköpslista",
+    "count_one": "{{count}} vara att köpa",
+    "count_other": "{{count}} varor att köpa",
+    "empty": "Inget att köpa",
+    "emptyBody": "Saknas en sak till ett recept lägger du till den här med ett tryck.",
+    "add": "Lägg till en vara",
+    "clear": "Rensa avbockade"
   }
 }

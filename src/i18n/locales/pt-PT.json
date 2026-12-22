@@ -10,14 +10,18 @@
   "auth": {
     "lead": "Inicia sessão e",
     "poster": "começa a cozinhar.",
-    "body": "As tuas receitas e a tua compra ficam seguras em todos os teus dispositivos.",
+    "body": "As tuas receitas e o teu plano acompanham-te em qualquer iPhone.",
     "freeTitle": "Os teus 3 primeiros scans são grátis",
     "freeBody": "Experimenta no teu próprio frigorífico antes de pagar.",
     "legal": "Ao continuares, aceitas os nossos Termos e a Política de Privacidade. As fotos que tiras são enviadas ao nosso parceiro de IA para reconhecer os ingredientes.",
     "emailHint": "O teu endereço de e-mail",
     "sent": "Introduz o código de 6 dígitos que enviámos para {{email}}.",
     "emailInvalid": "Introduz um endereço de e-mail válido, como nome@example.com.",
-    "codeLabel": "Código de início de sessão"
+    "codeLabel": "Código de início de sessão",
+    "codeWrong": "O código está errado ou expirou. Confirma-o ou pede outro.",
+    "tooMany": "Demasiadas tentativas. Espera alguns minutos e pede outro código.",
+    "emailFailed": "Não conseguimos enviar um e-mail para esse endereço. Confirma-o ou entra com a Apple.",
+    "spam": "Não chegou? Vê na pasta de spam."
   },
   "home": {
     "lead": "O que há hoje",
@@ -35,9 +39,9 @@
   "scan": {
     "title": "Fotografa o teu frigorífico",
     "looking": "A espreitar o teu frigorífico…",
-    "allow": "Permitir câmara",
     "allowBody": "O CookCan precisa da câmara para fotografar o teu frigorífico.",
-    "type": "Escrever em vez disso"
+    "type": "Escrever em vez disso",
+    "noneBody": "Tenta de novo com a porta bem aberta e a luz acesa, ou escreve o que tens."
   },
   "pick": {
     "step": "Passo 2 de 3",
@@ -55,7 +59,10 @@
   "fix": {
     "body": "A câmara pode enganar-se. Adiciona o que faltou e toca no que estiver errado para remover.",
     "placeholder": "Escreve um ingrediente",
-    "yours": "Os teus ingredientes"
+    "yours": "Os teus ingredientes",
+    "typeLead": "O que",
+    "typePoster": "tens em casa?",
+    "typeBody": "Adiciona três ou mais. Separa-os por vírgulas para juntar vários de uma vez."
   },
   "mood": {
     "step": "Passo 3 de 3",
@@ -82,33 +89,73 @@
     "kcal": "kcal por dose",
     "per": "Por dose: {{macros}}",
     "method": "Preparação",
-    "disclaimer": "A informação nutricional é uma estimativa. Se tens alguma alergia, confirma os rótulos."
+    "disclaimer": "A informação nutricional é uma estimativa. Se tens alguma alergia, confirma os rótulos.",
+    "addMissing": "Juntar à lista de compras",
+    "onList": "Na tua lista de compras",
+    "sharedFrom": "Feito com o que havia no frigorífico, com o CookCan.",
+    "report": "Comunicar um problema"
   },
   "unlock": {
     "lead": "Este foi o teu último scan grátis.",
     "poster": "Não pares agora.",
-    "body": "Escolha o plano que se adapta à frequência com que cozinha. Sem anúncios.",
+    "body": "Escolhe o plano que se adapta à frequência com que cozinhas. Sem anúncios.",
     "b2": "Todas as cozinhas e dietas, na tua língua",
     "b3": "Guarda favoritas e cozinha passo a passo",
-    "notYetTitle": "As subscrições abrem em breve",
-    "notYetBody": "As compras ainda não estão disponíveis nesta versão. Não foi cobrado nada.",
+    "notYetTitle": "A App Store não responde",
+    "notYetBody": "Tenta de novo daqui a pouco. Nada foi cobrado.",
     "scansMonth": "{{n}} digitalizações por mês",
     "unlimitedScans": "Digitalizações ilimitadas",
     "popular": "O mais popular",
     "leadQuota": "Já usou as digitalizações deste mês.",
     "b1": "Escrever os ingredientes não gasta digitalizações",
-    "done": "Concluído"
+    "done": "Concluído",
+    "current": "O teu plano",
+    "choose": "Escolhe o teu plano.",
+    "chooseLead": "Cozinha sempre que quiseres.",
+    "pendingBody": "O teu pagamento está a ser confirmado. O plano abre assim que terminar.",
+    "claimed": "Esta subscrição pertence a outra conta CookCan. Entra com essa conta.",
+    "restored": "O teu plano está ativo de novo.",
+    "nothing": "Nenhuma subscrição ativa nesta conta Apple."
   },
   "you": {
     "languageNote": "Altera nas Definições do iPhone",
     "signOut": "Terminar sessão",
     "delete": "Eliminar conta",
-    "monthLeft": "Digitalizações restantes este mês: {{n}}"
+    "monthLeft": "Digitalizações restantes este mês: {{n}}",
+    "manage": "Gerir ou cancelar",
+    "contact": "Contacta-nos",
+    "deleteBody": "Isto apaga para sempre a tua conta, as tuas receitas e o teu histórico. A subscrição continua a renovar-se até a cancelares com a Apple."
   },
   "common": {
     "failed": "Não funcionou. Tenta outra vez.",
     "save": "Guardar",
     "share": "Partilhar",
-    "loading": "A carregar"
+    "loading": "A carregar",
+    "offline": "Estás sem ligação. Verifica a internet e tenta de novo."
+  },
+  "onb": {
+    "skip": "Saltar",
+    "how1": "Fotografa o teu frigorífico",
+    "how2": "Marca o que queres usar",
+    "how3": "Cozinha passo a passo",
+    "dietLead": "Como",
+    "dietPoster": "gostas de comer?",
+    "dietBody": "Escolhe o que combina contigo. Podes mudar quando quiseres.",
+    "anything": "Como de tudo",
+    "avoidBody": "Pedimos receitas sem estes ingredientes. Se tens alguma alergia, confirma sempre os rótulos.",
+    "readyPoster": "A tua cozinha espera-te.",
+    "readyBody": "Cria a tua conta para guardares as tuas escolhas e fotografa o frigorífico. Os 3 primeiros scans são grátis.",
+    "readyCta": "Criar a minha conta"
+  },
+  "avoid": {
+    "nuts": "Frutos de casca rija",
+    "shellfish": "Marisco",
+    "sesame": "Sésamo"
+  },
+  "demo": {
+    "spinach": "Espinafres"
+  },
+  "list": {
+    "emptyBody": "Quando faltar algo a uma receita, junta-o aqui com um toque."
   }
 }

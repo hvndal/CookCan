@@ -11,6 +11,7 @@ import { I18nManager, Platform, Pressable, ScrollView, StyleSheet, useWindowDime
 import Animated, { Easing, FadeIn, FadeInDown, useReducedMotion, ZoomIn } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
+import { useStore } from '@/lib/store';
 import { GlassButton, Headline, Txt } from '@/ui/kit';
 import { c, fixed, motion, s } from '@/ui/theme';
 
@@ -23,6 +24,7 @@ const CREAM_SOFT = 'rgba(250,243,232,0.82)';
  */
 export default function Welcome() {
   const { t } = useTranslation();
+  const { onboarded } = useStore();
   const calm = useReducedMotion();
   const { height } = useWindowDimensions();
   // The lockup shrinks on short phones (375x667) so the headline and both actions always fit.
@@ -56,7 +58,7 @@ export default function Welcome() {
             <Animated.View entering={rise(0)}><Headline lead={t('welcome.lead')} poster={t('welcome.poster')} color={fixed.onPhoto} leadColor={CREAM_SOFT} size={height < 700 ? 38 : 44} /></Animated.View>
             <Animated.View entering={rise(1)}><Txt color={CREAM_SOFT}>{t('welcome.body')}</Txt></Animated.View>
             <Animated.View entering={rise(2)} style={{ gap: s.md }}>
-              <GlassButton label={t('welcome.start')} onPress={() => router.push('/sign-in')} right={<ArrowRight size={20} color={c.white} style={{ transform: [{ scaleX: I18nManager.isRTL ? -1 : 1 }] }} />} />
+              <GlassButton label={t('welcome.start')} onPress={() => router.push(onboarded ? '/sign-in' : '/onboarding')} right={<ArrowRight size={20} color={c.white} style={{ transform: [{ scaleX: I18nManager.isRTL ? -1 : 1 }] }} />} />
               <Pressable accessibilityRole="link" accessibilityLabel={`${t('welcome.have')} ${t('welcome.signIn')}`} onPress={() => router.push('/sign-in')} style={{ minHeight: 44, justifyContent: 'center' }}>
                 <Txt v="bodyM" center color={CREAM_SOFT}>{t('welcome.have')} <Txt v="bodyM" color={fixed.onPhoto} style={{ fontWeight: '700', textDecorationLine: 'underline' }}>{t('welcome.signIn')}</Txt></Txt>
               </Pressable>

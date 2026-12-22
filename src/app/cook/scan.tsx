@@ -11,7 +11,7 @@ import { AccessibilityInfo, Alert, Linking, Platform, StyleSheet, View } from 'r
 import Animated, { cancelAnimation, Easing, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withRepeat, withSequence, withSpring, withTiming } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-import { detectIngredients, ServerRefusal } from '@/lib/ai';
+import { detectIngredients, Offline, ServerRefusal } from '@/lib/ai';
 import type { Ingredient } from '@/lib/data';
 import { monthKey } from '@/lib/data';
 import { useStore } from '@/lib/store';
@@ -117,6 +117,12 @@ export default function Scan() {
       // The server's count is the truth when there is one; otherwise count on the phone.
       set({ photo: uri, ingredients, ...(usage ?? { scansUsed: scansUsed + 1 }), month: monthKey() });
       if (!alive.current) return;
+      if (!ingredients.length) {
+        working.current = false;
+        setPhase('live'); setShot(null);
+        Alert.alert(t('scan.noneTitle'), t('scan.noneBody'), [{ text: t('scan.type'), onPress: typeIt }, { text: t('results.retry'), style: 'cancel' }]);
+        return;
+      }
       setFound(ingredients.slice(0, 8));
       setPhase('found');
       // A screen-reader user moves on with a button; everyone else sees the labels land first.
@@ -131,14 +137,14 @@ export default function Scan() {
       setPhase('live'); setShot(null);
       if (e instanceof ServerRefusal && e.status === 402) { if (e.usage) set(e.usage); router.replace('/unlock'); }
       else if (e instanceof ServerRefusal && e.status === 401) signOut();
-      else Alert.alert(t('common.failed'));
+      else Alert.alert(e instanceof Offline ? t('common.offline') : e instanceof ServerRefusal && e.status === 429 ? t('results.limit') : t('common.failed'));
     }
   }
   async function shoot() {
     if (busy || working.current) return;
     working.current = true;
     try {
-      const picture = web ? null : await cam.current?.takePictureAsync({ quality: 0.6 });
+      const picture = web ? null : await cam.current?.takePictureAsync({ quality: 0.85 });
       if (!web && !picture) throw new Error('no picture');
       await analyse(picture?.uri ?? null);
     } catch {
@@ -150,7 +156,7 @@ export default function Scan() {
     if (busy || working.current) return;
     working.current = true;
     try {
-      const res = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], quality: 0.6 });
+      const res = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], quality: 1 });
       if (res.canceled) { working.current = false; return; }
       await analyse(res.assets[0].uri);
     } catch {
@@ -183,7 +189,7 @@ export default function Scan() {
             <Txt color="rgba(250,243,232,0.86)">{denied ? t('scan.allowBody') : t('scan.webBody')}</Txt>
             <View style={{ gap: s.md, marginTop: s.sm }}>
               {denied
-                ? <Button label={permission?.canAskAgain === false ? t('scan.settings') : t('scan.allow')} onPress={permission?.canAskAgain === false ? () => { Linking.openSettings().catch(() => {}); } : request} />
+                ? <Button label={permission?.canAskAgain === false ? t('scan.settings') : t('common.continue')} onPress={permission?.canAskAgain === false ? () => { Linking.openSettings().catch(() => {}); } : request} />
                 : <Button label={t('scan.sample')} onPress={() => analyse(null)} />}
               <Button kind="light" label={t('scan.photos')} onPress={pick} left={<ImageIcon size={20} color={c.raspberry} />} />
               <Button kind="light" label={t('scan.type')} onPress={typeIt} left={<Keyboard size={20} color={c.raspberry} />} />
@@ -224,7 +230,7 @@ export default function Scan() {
           </Animated.View>
         </View>
         {reader && phase === 'found' ? (
-          <View style={{ width: '100%', maxWidth: 560, alignSelf: 'center' }}><Button label={t('pick.next')} onPress={() => router.replace('/cook/pick')} /></View>
+          <View style={{ width: '100%', maxWidth: 560, alignSelf: 'center' }}><Button label={t('common.continue')} onPress={() => router.replace('/cook/pick')} /></View>
         ) : null}
         <Row between style={{ paddingHorizontal: s.sm, opacity: busy ? 0 : 1 }} >
           <View style={{ width: 64, alignItems: 'center', gap: s.sm }} pointerEvents={busy ? 'none' : 'auto'}>

@@ -4,7 +4,7 @@ import { Image } from 'expo-image';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Check, Clock, Flame, Heart, Plus } from 'lucide-react-native';
 import { type ReactNode, useEffect, useState } from 'react';
-import { type ColorValue, Dimensions, PixelRatio, Platform, Pressable, StyleSheet, Text, type TextProps, useColorScheme, View, type ViewStyle } from 'react-native';
+import { ActivityIndicator, type ColorValue, Dimensions, PixelRatio, Platform, Pressable, StyleSheet, Text, type TextProps, useColorScheme, View, type ViewStyle } from 'react-native';
 import Animated, { cancelAnimation, Easing, interpolate, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withRepeat, withSequence, withTiming } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
@@ -14,7 +14,7 @@ import { usePress } from './motion';
 import { c, fixed, f, r, s, shadow, type as ty } from './theme';
 
 /** Source Serif 4 covers Latin, Cyrillic, Greek and Vietnamese. Other scripts use the system face. */
-const serifOk = () => !/^(ar|he|ja|ko|zh|th)/.test(i18n.language ?? 'en');
+const serifOk = () => !/^(ja|ko)/.test(i18n.language ?? 'en');
 
 const width = Math.min(Dimensions.get('window').width, 560);
 
@@ -29,7 +29,7 @@ export function Txt({ v = 'body', color = c.ink, center, style, ...p }: TextProp
 /** Sentence-case serif headline in ink. The optional lead is a quiet italic line above it. */
 export function Headline({ lead, poster, color = c.ink, leadColor = c.muted, size = ty.display, center, accessibilityLabel }: { lead?: string; poster: string; color?: ColorValue; leadColor?: ColorValue; size?: number; center?: boolean; accessibilityLabel?: string }) {
   const ok = serifOk();
-  const cjk = /^(ja|ko|zh)/.test(i18n.language ?? '');
+  const cjk = /^(ja|ko)/.test(i18n.language ?? '');
   const longest = Math.max(...poster.split(/\s+/).map(w => [...w].length));
   // Never break a word: shrink until the longest one fits the column.
   // The Text scales by the user's font size on top of this, so divide that out of the width budget.
@@ -72,7 +72,8 @@ function Shine() {
     </View>
   );
 }
-export function Button({ label, onPress, kind = 'primary', left, right, disabled, accessibilityLabel }: { label: string; onPress?: () => void; kind?: BtnKind; left?: ReactNode; right?: ReactNode; disabled?: boolean; accessibilityLabel?: string }) {
+export function Button({ label, onPress, kind = 'primary', left, right, disabled: off, busy, accessibilityLabel }: { label: string; onPress?: () => void; kind?: BtnKind; left?: ReactNode; right?: ReactNode; disabled?: boolean; busy?: boolean; accessibilityLabel?: string }) {
+  const disabled = off || busy;
   const p = usePress(0.97);
   const dark = useColorScheme() === 'dark';
   const fg = { primary: c.white, light: c.raspberry, outline: c.ink, dark: c.white }[kind];
@@ -81,8 +82,8 @@ export function Button({ label, onPress, kind = 'primary', left, right, disabled
   const fill: readonly [string, string] | null = kind === 'primary' ? (dark ? ['#D44E78', '#B23A62'] : ['#BF3D61', '#9A2A46']) : kind === 'dark' ? ['#2B2B2E', '#050506'] : null;
   const plain = kind === 'light' ? { backgroundColor: c.surface, borderWidth: StyleSheet.hairlineWidth, borderColor: c.line } : kind === 'outline' ? { backgroundColor: c.surface, borderWidth: 1.5, borderColor: c.line } : null;
   return (
-    <Animated.View style={[p.style, lift, { borderRadius: r.pill, opacity: disabled ? 0.5 : 1 }, plain]}>
-      <Pressable accessibilityRole="button" accessibilityLabel={accessibilityLabel ?? (label || undefined)} accessibilityState={{ disabled: !!disabled }} disabled={disabled}
+    <Animated.View style={[p.style, lift, { borderRadius: r.pill, opacity: off ? 0.5 : 1 }, plain]}>
+      <Pressable accessibilityRole="button" accessibilityLabel={accessibilityLabel ?? (label || undefined)} accessibilityState={{ disabled: !!disabled, busy: !!busy }} disabled={disabled}
         onPress={() => { tap(); onPress?.(); }} onPressIn={p.onPressIn} onPressOut={p.onPressOut} style={st.btn}>
         {fill ? (
           <View pointerEvents="none" style={[StyleSheet.absoluteFill, { borderRadius: r.pill, overflow: 'hidden' }]}>
@@ -90,7 +91,7 @@ export function Button({ label, onPress, kind = 'primary', left, right, disabled
             <View style={{ position: 'absolute', top: 0, start: 12, end: 12, height: 1, backgroundColor: 'rgba(255,255,255,0.32)' }} />
           </View>
         ) : null}
-        {left}
+        {busy ? <ActivityIndicator color={fg} /> : left}
         {label ? <Txt v="label" color={fg}>{label}</Txt> : null}
         {right}
         {kind === 'primary' && !disabled ? <Shine /> : null}
@@ -99,11 +100,12 @@ export function Button({ label, onPress, kind = 'primary', left, right, disabled
   );
 }
 /** Primary action in Liquid Glass (iOS 26+), tinted raspberry; older iOS and web get the solid button. */
-export function GlassButton({ label, onPress, right }: { label: string; onPress?: () => void; right?: ReactNode }) {
-  if (Platform.OS !== 'ios' || !isLiquidGlassAvailable()) return <Button label={label} onPress={onPress} right={right} />;
+export function GlassButton({ label, onPress, right, busy }: { label: string; onPress?: () => void; right?: ReactNode; busy?: boolean }) {
+  if (Platform.OS !== 'ios' || !isLiquidGlassAvailable()) return <Button label={label} onPress={onPress} right={right} busy={busy} />;
   return (
-    <Pressable accessibilityRole="button" accessibilityLabel={label} onPress={() => { tap(); onPress?.(); }}>
+    <Pressable accessibilityRole="button" accessibilityLabel={label} accessibilityState={{ busy: !!busy, disabled: !!busy }} disabled={busy} onPress={() => { tap(); onPress?.(); }}>
       <GlassView glassEffectStyle="regular" tintColor="rgba(168,50,79,0.88)" isInteractive style={{ minHeight: 58, paddingVertical: s.sm, paddingHorizontal: s.xxl, borderRadius: r.pill, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: s.sm }}>
+        {busy ? <ActivityIndicator color={c.white} /> : null}
         <Txt v="label" color={c.white} center style={{ flexShrink: 1 }}>{label}</Txt>
         {right}
       </GlassView>

@@ -3,29 +3,30 @@ import { Image } from 'expo-image';
 import { LinearGradient } from 'expo-linear-gradient';
 import { router } from 'expo-router';
 import { Bookmark, Check, Globe, Keyboard, X } from 'lucide-react-native';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Alert, I18nManager, Linking, Platform, Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
+import { Alert, I18nManager, Platform, Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
 import Animated, { useAnimatedStyle, useReducedMotion, useSharedValue, withSpring } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
-import { LEGAL, monthKey, PERIODS, PLAN_ORDER, type PlanKey, PRICES, productId, type TierKey, TIER_ORDER, TIERS } from '@/lib/data';
+import { buy, loadPrices, type Price, type Prices, restore } from '@/lib/billing';
+import { monthKey, PLAN_ORDER, type PlanKey, type TierKey, TIER_ORDER, TIERS } from '@/lib/data';
 import { useStore } from '@/lib/store';
 import { GlassButton, Headline, Row, Segmented, Tag, Txt } from '@/ui/kit';
 import { PurchaseDone } from '@/ui/purchase-done';
+import { Bone, SkeletonGroup } from '@/ui/skeleton';
 import { c, fixed, motion, r, s, shadow } from '@/ui/theme';
 
 const PLAN_NAME: Record<PlanKey, string> = { yearly: 'unlock.planYearly', sixMonth: 'unlock.planSixMonth', monthly: 'unlock.planMonthly' };
 const PLAN_BILLED: Record<PlanKey, string> = { yearly: 'unlock.billedYearly', sixMonth: 'unlock.billedSixMonth', monthly: 'unlock.billedMonthly' };
 const PLAN_CTA: Record<PlanKey, string> = { yearly: 'unlock.ctaYearly', sixMonth: 'unlock.ctaSixMonth', monthly: 'unlock.ctaMonthly2' };
 
-function TierCard({ tier, plan, on, onPress }: { tier: TierKey; plan: PlanKey; on: boolean; onPress: () => void }) {
+function TierCard({ tier, plan, price, on, mine, onPress }: { tier: TierKey; plan: PlanKey; price: Price; on: boolean; mine: boolean; onPress: () => void }) {
   const { t } = useTranslation();
   const reduce = useReducedMotion();
   const scale = useSharedValue(1);
   const anim = useAnimatedStyle(() => ({ transform: [{ scale: scale.get() }] }));
-  const price = PRICES[tier][plan];
-  const save = 'save' in PERIODS[plan] ? PERIODS[plan].save : undefined;
+  const save = price.save;
   const scans = TIERS[tier].scans;
   const name = TIERS[tier].name;
   const amount = scans === null ? t('unlock.unlimitedScans') : t('unlock.scansMonth', { n: scans });
@@ -46,7 +47,7 @@ function TierCard({ tier, plan, on, onPress }: { tier: TierKey; plan: PlanKey; o
         <View style={{ flex: 1, gap: 4 }}>
           <Row wrap gap={s.sm} style={{ alignItems: 'center' }}>
             <Txt v="label">{name}</Txt>
-            {tier === 'chef' ? <Tag label={t('unlock.popular')} /> : null}
+            {mine ? <Tag tone="herb" label={t('unlock.current')} /> : null}
           </Row>
           <Txt v="bodyM">{amount}</Txt>
           <Txt v="caption" color={c.muted}>{t(PLAN_BILLED[plan], { price: price.price })}</Txt>
@@ -61,18 +62,45 @@ function TierCard({ tier, plan, on, onPress }: { tier: TierKey; plan: PlanKey; o
 
 export default function Unlock() {
   const { t } = useTranslation();
-  const { set, pro } = useStore();
+  const { set, pro, tier: mine, canScan, refresh } = useStore();
   const insets = useSafeAreaInsets();
   const { height: winH } = useWindowDimensions();
   const short = winH < 700;
   const heroH = (short ? 190 : Math.min(300, Math.round(winH * 0.3))) + insets.top * 0.3;
   const [plan, setPlan] = useState<PlanKey>('yearly');
-  const [tier, setTier] = useState<TierKey>('chef');
+  const [tier, setTier] = useState<TierKey>(mine === 'cook' ? 'chef' : mine ?? 'chef');
   const [done, setDone] = useState(false);
-  // Pro is granted only from a verified StoreKit entitlement (product ids in PRODUCT_IDS), which is not wired yet.
-  // Until it is, a release build must never self-grant: only a development build unlocks locally, to test the flow.
-  const notYet = () => Alert.alert(t('unlock.notYetTitle'), t('unlock.notYetBody'));
-  const buy = () => { void productId(tier, plan); if (__DEV__) { set({ pro: true, tier, scansUsed: 0, month: monthKey() }); setDone(true); } else notYet(); };
+  const [busy, setBusy] = useState(false);
+  /** undefined while loading, null when the App Store has nothing to offer. */
+  const [prices, setPrices] = useState<Prices | null | undefined>(undefined);
+  useEffect(() => { let live = true; loadPrices().then((x) => { if (live) setPrices(x); }); return () => { live = false; }; }, []);
+  const save = prices ? Math.min(...TIER_ORDER.map((k) => prices[k][plan].save)) : 0;
+  const trouble = () => Alert.alert(t('unlock.notYetTitle'), t('unlock.notYetBody'));
+  const purchase = async () => {
+    if (busy) return;
+    setBusy(true);
+    try {
+      if (!prices) { const again = await loadPrices(); setPrices(again); if (!again) trouble(); return; }
+      let out = await buy(tier, plan);
+      // A development build without the App Store opens the plan locally, so the flow can be tried. A release build never does.
+      if (__DEV__ && out === 'unavailable') { set({ pro: true, tier, scansUsed: 0, month: monthKey() }); out = 'done'; }
+      if (out === 'done') { refresh(); setDone(true); }
+      else if (out === 'pending') Alert.alert(t('unlock.pendingTitle'), t('unlock.pendingBody'));
+      else if (out === 'claimed') Alert.alert(t('unlock.claimed'));
+      else if (out === 'unavailable') trouble();
+    } finally { setBusy(false); }
+  };
+  const bringBack = async () => {
+    if (busy) return;
+    setBusy(true);
+    try {
+      const out = await restore();
+      if (out === 'done') { await refresh(); Alert.alert(t('unlock.restored')); router.back(); }
+      else if (out === 'none') Alert.alert(t('unlock.nothing'));
+      else if (out === 'claimed') Alert.alert(t('unlock.claimed'));
+      else trouble();
+    } finally { setBusy(false); }
+  };
   const benefit = (Icon: typeof Globe, label: string) => (
     <Row gap={s.md} style={{ alignItems: 'center' }}>
       <View style={{ width: 40, height: 40, borderRadius: 14, backgroundColor: c.blush, alignItems: 'center', justifyContent: 'center' }}><Icon size={20} color={c.raspberry} strokeWidth={1.75} /></View>
@@ -93,31 +121,32 @@ export default function Unlock() {
             </Pressable>
             <Image source={require('@/assets/brand/logo-lockup-trim.png')} accessibilityLabel="CookCan" style={{ position: 'absolute', top: Math.max(insets.top, 12) + 8, start: s.xxl, width: 84, height: 52 }} contentFit="contain" />
             <View style={{ position: 'absolute', start: s.xxl, end: s.xxl, bottom: short ? s.lg : s.xxl }}>
-              <Headline lead={t(pro ? 'unlock.leadQuota' : 'unlock.lead')} leadColor="rgba(250,243,232,0.82)" poster={t('unlock.poster')} color={fixed.onPhoto} />
+              <Headline lead={t(canScan ? 'unlock.chooseLead' : pro ? 'unlock.leadQuota' : 'unlock.lead')} leadColor="rgba(250,243,232,0.82)" poster={t(canScan ? 'unlock.choose' : 'unlock.poster')} color={fixed.onPhoto} />
             </View>
           </View>
           <View style={{ paddingHorizontal: s.xxl, paddingTop: s.lg, gap: s.xl }}>
             <View style={{ gap: s.sm }}>
               <Segmented options={PLAN_ORDER.map((k) => ({ key: k, label: t(PLAN_NAME[k]) }))} value={plan} onChange={setPlan} />
-              {'save' in PERIODS[plan] ? <View style={{ alignItems: 'center' }}><Tag tone="herb" label={t('unlock.save', { percent: PERIODS[plan].save })} /></View> : null}
+              {save > 0 ? <View style={{ alignItems: 'center' }}><Tag tone="herb" label={t('unlock.save', { percent: save })} /></View> : null}
             </View>
             <View accessibilityRole="radiogroup" accessibilityLabel={t('unlock.plans')} style={{ gap: s.md }}>
-              {TIER_ORDER.map((k) => <TierCard key={k} tier={k} plan={plan} on={tier === k} onPress={() => setTier(k)} />)}
+              {prices ? TIER_ORDER.map((k) => <TierCard key={k} tier={k} plan={plan} price={prices[k][plan]} on={tier === k} mine={mine === k} onPress={() => setTier(k)} />)
+                : <SkeletonGroup style={{ gap: s.md }}>{TIER_ORDER.map((k) => <Bone key={k} h={104} radius={r.lg} />)}</SkeletonGroup>}
             </View>
             <Txt v="bodyM" color={c.muted}>{t('unlock.body')}</Txt>
             <View style={{ gap: s.md }}>{benefit(Keyboard, t('unlock.b1'))}{benefit(Globe, t('unlock.b2'))}{benefit(Bookmark, t('unlock.b3'))}</View>
             <View style={{ gap: s.xs }}>
           <Txt v="caption" color={c.muted} center>{t('unlock.disclosure')}</Txt>
           <Row gap={s.xs} wrap style={{ justifyContent: 'center' }}>
-            <Pressable accessibilityRole="button" accessibilityLabel={t('unlock.restore')} onPress={() => notYet} style={{ minHeight: 44, minWidth: 44, justifyContent: 'center', paddingHorizontal: s.sm }}><Txt v="labelS" color={c.muted}>{t('unlock.restore')}</Txt></Pressable>
-            <Pressable accessibilityRole="link" onPress={() => Linking.openURL(LEGAL.terms)} style={{ minHeight: 44, minWidth: 44, justifyContent: 'center', paddingHorizontal: s.sm }}><Txt v="labelS" color={c.muted}>{t('unlock.terms')}</Txt></Pressable>
-            <Pressable accessibilityRole="link" onPress={() => Linking.openURL(LEGAL.privacy)} style={{ minHeight: 44, minWidth: 44, justifyContent: 'center', paddingHorizontal: s.sm }}><Txt v="labelS" color={c.muted}>{t('unlock.privacy')}</Txt></Pressable>
+            <Pressable accessibilityRole="button" accessibilityLabel={t('unlock.restore')} onPress={bringBack} style={{ minHeight: 44, minWidth: 44, justifyContent: 'center', paddingHorizontal: s.sm }}><Txt v="labelS" color={c.muted}>{t('unlock.restore')}</Txt></Pressable>
+            <Pressable accessibilityRole="link" onPress={() => router.push('/legal/terms')} style={{ minHeight: 44, minWidth: 44, justifyContent: 'center', paddingHorizontal: s.sm }}><Txt v="labelS" color={c.muted}>{t('unlock.terms')}</Txt></Pressable>
+            <Pressable accessibilityRole="link" onPress={() => router.push('/legal/privacy')} style={{ minHeight: 44, minWidth: 44, justifyContent: 'center', paddingHorizontal: s.sm }}><Txt v="labelS" color={c.muted}>{t('unlock.privacy')}</Txt></Pressable>
           </Row>
             </View>
           </View>
         </ScrollView>
         <View style={{ paddingHorizontal: s.xxl, paddingTop: s.sm, paddingBottom: Math.max(insets.bottom, s.sm), backgroundColor: c.cream }}>
-          <GlassButton label={t(PLAN_CTA[plan], { price: PRICES[tier][plan].price })} onPress={buy} />
+          <GlassButton busy={busy || prices === undefined} label={prices ? t(PLAN_CTA[plan], { price: prices[tier][plan].price }) : prices === null ? t('results.retry') : t('common.loading')} onPress={purchase} />
         </View>
       </View>
     </View>

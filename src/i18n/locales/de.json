@@ -11,7 +11,7 @@
   "auth": {
     "lead": "Melde dich an und",
     "poster": "koch gleich los.",
-    "body": "Deine Rezepte und dein Kauf sind auf all deinen Geräten sicher.",
+    "body": "Deine Rezepte und dein Abo begleiten dich auf jedes iPhone.",
     "freeTitle": "Deine ersten 3 Scans sind gratis",
     "freeBody": "Probier’s an deinem eigenen Kühlschrank aus, bevor du zahlst.",
     "apple": "Mit Apple fortfahren",
@@ -23,7 +23,13 @@
     "sent": "Gib den 6-stelligen Code ein, den wir an {{email}} gesendet haben.",
     "verify": "Bestätigen",
     "emailInvalid": "Gib eine gültige E-Mail-Adresse ein, z. B. name@example.com.",
-    "codeLabel": "Anmeldecode"
+    "codeLabel": "Anmeldecode",
+    "resend": "Neuen Code senden",
+    "resendIn": "Neuer Code in {{n}} s",
+    "codeWrong": "Der Code ist falsch oder abgelaufen. Prüfe ihn oder fordere einen neuen an.",
+    "tooMany": "Zu viele Versuche. Warte ein paar Minuten und fordere dann einen neuen Code an.",
+    "emailFailed": "An diese Adresse konnten wir keine E-Mail senden. Prüfe sie oder melde dich mit Apple an.",
+    "spam": "Keine E-Mail? Sieh im Spam-Ordner nach."
   },
   "home": {
     "lead": "Was gibt’s heute in",
@@ -55,7 +61,6 @@
     "hint": "Am besten klappt’s ab drei Zutaten",
     "photos": "Fotos",
     "looking": "Wir schauen in deinen Kühlschrank …",
-    "allow": "Kamera erlauben",
     "allowBody": "CookCan braucht die Kamera, um deinen Kühlschrank zu fotografieren.",
     "flash": "Blitz",
     "shutter": "Foto aufnehmen",
@@ -66,7 +71,9 @@
     "sample": "Beispiel-Kühlschrank testen",
     "found_one": "{{count}} Zutat gefunden",
     "found_other": "{{count}} Zutaten gefunden",
-    "type": "Stattdessen tippen"
+    "type": "Stattdessen tippen",
+    "noneTitle": "Keine Lebensmittel erkannt",
+    "noneBody": "Versuch es noch einmal mit weit offener Tür und Licht, oder tippe ein, was du dahast."
   },
   "pick": {
     "step": "Schritt 2 von 3",
@@ -99,7 +106,10 @@
     "yours": "Deine Zutaten",
     "done": "Fertig",
     "remove": "{{name}} entfernen",
-    "restore": "{{name}} wieder hinzufügen"
+    "restore": "{{name}} wieder hinzufügen",
+    "typeLead": "Was hast du",
+    "typePoster": "alles da?",
+    "typeBody": "Füge drei oder mehr hinzu. Trenne sie mit Kommas, um mehrere auf einmal einzugeben."
   },
   "mood": {
     "step": "Schritt 3 von 3",
@@ -156,7 +166,8 @@
     "unlock_one": "Eine Zutat mehr, und {{count}} weiteres Gericht ist möglich",
     "unlock_other": "Eine Zutat mehr, und {{count}} weitere Gerichte sind möglich",
     "refine": "Vorlieben ändern",
-    "limit": "Du hast das heutige Limit erreicht. Versuch es morgen noch einmal."
+    "limit": "Du hast das heutige Limit erreicht. Versuch es morgen noch einmal.",
+    "more": "Andere Ideen zeigen"
   },
   "recipe": {
     "total": "Gesamtzeit",
@@ -168,7 +179,11 @@
     "start": "Jetzt kochen",
     "disclaimer": "Die Nährwerte sind geschätzt. Bei Allergien bitte die Etiketten prüfen.",
     "have": "Hast du",
-    "need": "Musst du kaufen"
+    "need": "Musst du kaufen",
+    "addMissing": "Auf die Einkaufsliste",
+    "onList": "Steht auf der Einkaufsliste",
+    "sharedFrom": "Aus dem, was im Kühlschrank war, mit CookCan.",
+    "report": "Problem melden"
   },
   "unlock": {
     "lead": "Das war dein letzter Gratis-Scan.",
@@ -196,13 +211,21 @@
     "disclosure": "Verlängert sich automatisch. Jederzeit in den Einstellungen kündbar.",
     "close": "Schließen",
     "plans": "Wähle einen Tarif",
-    "notYetTitle": "Abos starten bald",
-    "notYetBody": "Käufe sind in dieser Version noch nicht verfügbar. Es wurde nichts abgebucht.",
+    "notYetTitle": "Der App Store antwortet nicht",
+    "notYetBody": "Versuch es gleich noch einmal. Es wurde nichts berechnet.",
     "scansMonth": "{{n}} Scans pro Monat",
     "unlimitedScans": "Unbegrenzt scannen",
     "popular": "Am beliebtesten",
     "leadQuota": "Du hast die Scans dieses Monats verbraucht.",
-    "done": "Fertig"
+    "done": "Fertig",
+    "current": "Dein Abo",
+    "choose": "Wähle dein Abo.",
+    "chooseLead": "Koche, so oft du willst.",
+    "pendingTitle": "Fast geschafft",
+    "pendingBody": "Deine Zahlung wird bestätigt. Danach ist dein Abo sofort aktiv.",
+    "claimed": "Dieses Abo gehört zu einem anderen CookCan-Konto. Melde dich mit diesem an.",
+    "restored": "Dein Abo ist wieder aktiv.",
+    "nothing": "Kein aktives Abo für diesen Apple Account gefunden."
   },
   "you": {
     "title": "Profil",
@@ -228,7 +251,13 @@
     "dangerZone": "Kontoaktionen",
     "scansLeft_one": "Noch {{count}} Gratis-Scan",
     "scansLeft_other": "Noch {{count}} Gratis-Scans",
-    "monthLeft": "Verbleibende Scans in diesem Monat: {{n}}"
+    "monthLeft": "Verbleibende Scans in diesem Monat: {{n}}",
+    "changePlan": "Abo wechseln",
+    "manage": "Verwalten oder kündigen",
+    "usual": "Ernährung, Allergien und Zeit",
+    "help": "Hilfe",
+    "contact": "Kontakt",
+    "deleteBody": "Dein Konto, deine Rezepte und dein Verlauf werden endgültig gelöscht. Ein Abo läuft weiter, bis du es bei Apple kündigst."
   },
   "common": {
     "failed": "Das hat nicht geklappt. Versuch es noch einmal.",
@@ -236,7 +265,10 @@
     "close": "Schließen",
     "save": "Speichern",
     "share": "Teilen",
-    "loading": "Lädt"
+    "loading": "Lädt",
+    "offline": "Du bist offline. Prüfe deine Verbindung und versuch es noch einmal.",
+    "continue": "Weiter",
+    "cancel": "Abbrechen"
   },
   "saved": {
     "emptyTitle": "Noch nichts gespeichert",
@@ -257,5 +289,57 @@
     "timerRunning": "Noch {{time}}. Tippen zum Abbrechen",
     "timerDone": "Timer abgelaufen. Tippen zum Zurücksetzen",
     "timesUp": "Zeit ist um"
+  },
+  "onb": {
+    "step": "{{n}} von {{total}}",
+    "skip": "Überspringen",
+    "howLead": "Ein Foto,",
+    "howPoster": "echte Gerichte.",
+    "how1": "Fotografiere deinen Kühlschrank",
+    "how2": "Wähle, was du verwenden willst",
+    "how3": "Koche Schritt für Schritt",
+    "dietLead": "Wie isst du",
+    "dietPoster": "am liebsten?",
+    "dietBody": "Wähle, was passt. Du kannst es jederzeit ändern.",
+    "anything": "Ich esse alles",
+    "avoidLead": "Was sollen wir",
+    "avoidPoster": "weglassen?",
+    "avoidBody": "Wir fragen nach Rezepten ohne diese Zutaten. Prüfe bei Allergien immer die Etiketten.",
+    "nothing": "Nichts weglassen",
+    "usualLead": "Ein normaler",
+    "usualPoster": "Wochentag.",
+    "people": "Personen",
+    "fewer": "Eine Person weniger",
+    "more": "Eine Person mehr",
+    "readyLead": "Alles bereit.",
+    "readyPoster": "Deine Küche wartet.",
+    "readyBody": "Erstelle dein Konto, um deine Auswahl zu behalten, und scanne dann deinen Kühlschrank. Die ersten 3 Scans sind gratis.",
+    "readyCta": "Konto erstellen"
+  },
+  "avoid": {
+    "nuts": "Nüsse",
+    "eggs": "Eier",
+    "fish": "Fisch",
+    "shellfish": "Meeresfrüchte",
+    "soy": "Soja",
+    "sesame": "Sesam",
+    "pork": "Schwein",
+    "alcohol": "Alkohol"
+  },
+  "demo": {
+    "tomatoes": "Tomaten",
+    "eggs": "Eier",
+    "feta": "Feta",
+    "spinach": "Spinat",
+    "dish": "Gebackene Eier mit Feta"
+  },
+  "list": {
+    "title": "Einkaufsliste",
+    "count_one": "{{count}} Artikel zu kaufen",
+    "count_other": "{{count}} Artikel zu kaufen",
+    "empty": "Nichts zu kaufen",
+    "emptyBody": "Fehlt einem Rezept eine Zutat, setzt du sie mit einem Tipp hierher.",
+    "add": "Artikel hinzufügen",
+    "clear": "Abgehakte löschen"
   }
 }

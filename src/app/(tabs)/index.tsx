@@ -1,7 +1,7 @@
 import { Image } from 'expo-image';
 import { LinearGradient } from 'expo-linear-gradient';
 import { router } from 'expo-router';
-import { Bookmark, Camera } from 'lucide-react-native';
+import { Camera, Keyboard, type LucideIcon, ShoppingBasket } from 'lucide-react-native';
 import { useEffect, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Pressable, ScrollView, StyleSheet, View } from 'react-native';
@@ -23,13 +23,13 @@ const IDEAS = [
 
 export default function Home() {
   const { t } = useTranslation();
-  const { canScan, pro, tier, scansLeft, saved, recipes, set } = useStore();
+  const { canScan, pro, tier, scansLeft, saved, savedRecipes, list, set } = useStore();
   const rise = useRise();
   const press = usePress(0.98);
   const go = () => router.push(canScan ? '/cook/scan' : '/unlock');
   const hour = new Date().getHours();
   const greeting = hour < 12 ? t('home.goodMorning') : hour < 18 ? t('home.goodAfternoon') : t('home.goodEvening');
-  const mine = useMemo(() => recipes.filter((x) => saved.includes(x.id)), [recipes, saved]);
+  const mine = useMemo(() => savedRecipes.filter((x) => saved.includes(x.id)).reverse().slice(0, 12), [savedRecipes, saved]);
   const ideas = useMemo(() => { const k = new Date().getDate() % IDEAS.length; return [...IDEAS.slice(k), ...IDEAS.slice(0, k)]; }, []);
   const settled = useSettled();
   const drift = useSharedValue(0);
@@ -40,6 +40,15 @@ export default function Home() {
     return () => cancelAnimation(drift);
   }, [calm, drift]);
   const kenBurns = useAnimatedStyle(() => ({ transform: [{ scale: 1 + drift.get() * 0.08 }, { translateX: drift.get() * -10 }] }));
+  const left = list.filter((x) => !x.done).length;
+  const typeIt = () => { set({ photo: null, ingredients: [], recipes: [] }); router.push({ pathname: '/cook/fix', params: { from: 'scan' } }); };
+  const tile = (Icon: LucideIcon, label: string, note: string | null, onPress: () => void) => (
+    <Pressable accessibilityRole="button" accessibilityLabel={[label, note].filter(Boolean).join(', ')} onPress={onPress}
+      style={({ pressed }) => [shadow.soft, { flex: 1, backgroundColor: pressed ? c.sand : c.surface, borderRadius: 24, padding: s.lg, gap: s.md, minHeight: 108, justifyContent: 'space-between' }]}>
+      <Row between><Icon size={24} color={c.raspberry} strokeWidth={1.75} />{note ? <View style={{ minWidth: 26, height: 26, borderRadius: 13, paddingHorizontal: 7, backgroundColor: c.blush, alignItems: 'center', justifyContent: 'center' }}><Txt v="labelS" color={c.raspberry}>{note}</Txt></View> : null}</Row>
+      <Txt v="label" numberOfLines={2}>{label}</Txt>
+    </Pressable>
+  );
   if (!settled) return (<Screen pad={false} style={{ paddingBottom: 0 }}><ScrollView scrollEnabled={false} contentContainerStyle={{ padding: s.xxl, paddingBottom: s.xxxl * 2 }}><HomeSkeleton /></ScrollView></Screen>);
   return (
     <Screen pad={false} style={{ paddingBottom: 0 }}>
@@ -67,6 +76,8 @@ export default function Home() {
           </Pressable>
         </Animated.View>
 
+        <Animated.View entering={rise(2)}><Row gap={s.md} style={{ alignItems: 'stretch' }}>{tile(Keyboard, t('fix.placeholder'), null, typeIt)}{tile(ShoppingBasket, t('list.title'), left ? String(left) : null, () => router.push('/list'))}</Row></Animated.View>
+
         {mine.length > 0 ? (
           <Animated.View entering={rise(2)} style={{ gap: s.xs }}>
             <RailTitle title={t('home.again')} caption={t('home.savedDishes')} />
@@ -83,16 +94,6 @@ export default function Home() {
               <PhotoCard key={x.cuisine} image={x.image} title={t(`cuisine.${x.cuisine}`)} onPress={() => { set({ cuisine: x.cuisine }); go(); }} />
             ))}
           </Rail>
-        </Animated.View>
-
-        <Animated.View entering={rise(4)}>
-          <Pressable accessibilityRole="button" accessibilityLabel={`${t('home.saved')}, ${t('home.savedCount', { count: saved.length })}`} onPress={() => router.push('/(tabs)/saved')}
-            style={[shadow.soft, { backgroundColor: c.blush, borderRadius: 24, padding: s.lg, minHeight: 64, justifyContent: 'center' }]}>
-            <Row between>
-              <Row gap={s.md} style={{ flexShrink: 1 }}><Bookmark size={24} color={c.ink} strokeWidth={1.75} /><Txt v="label" style={{ flexShrink: 1 }}>{t('home.saved')}</Txt></Row>
-              <Txt v="caption" color={c.muted}>{t('home.savedCount', { count: saved.length })}</Txt>
-            </Row>
-          </Pressable>
         </Animated.View>
       </ScrollView>
     </Screen>

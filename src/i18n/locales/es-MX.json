@@ -6,7 +6,9 @@
   "auth": {
     "freeBody": "Pruébalo con tu propio refri antes de pagar.",
     "sent": "Ingresa el código de 6 dígitos que te enviamos a {{email}}.",
-    "emailInvalid": "Ingresa un correo electrónico válido, como nombre@example.com."
+    "emailInvalid": "Ingresa un correo electrónico válido, como nombre@example.com.",
+    "codeWrong": "El código es incorrecto o ya venció. Revísalo o pide otro.",
+    "emailFailed": "No pudimos enviar un correo a esa dirección. Revísala o entra con Apple."
   },
   "home": {
     "scanTitle": "Escanea tu refri",
@@ -26,7 +28,8 @@
   },
   "fix": {
     "lead": "¿Se nos pasó",
-    "body": "La cámara puede equivocarse. Agrega lo que falte y toca lo que esté mal para quitarlo."
+    "body": "La cámara puede equivocarse. Agrega lo que falte y toca lo que esté mal para quitarlo.",
+    "typeBody": "Agrega tres o más. Sepáralos con comas para agregar varios a la vez."
   },
   "mood": {
     "lead": "¿Qué se te",
@@ -53,18 +56,23 @@
     "servings": "Porciones",
     "kcal": "kcal por porción",
     "per": "Por porción: {{macros}}",
-    "method": "Preparación"
+    "method": "Preparación",
+    "addMissing": "Agregar a la lista del súper",
+    "onList": "En tu lista del súper",
+    "sharedFrom": "Hecho con lo que había en el refri, con CookCan.",
+    "report": "Reportar un problema"
   },
   "you": {
     "languageNote": "Cámbialo en Configuración del iPhone",
-    "monthLeft": "Escaneos restantes este mes: {{n}}"
+    "monthLeft": "Escaneos restantes este mes: {{n}}",
+    "manage": "Administrar o cancelar"
   },
   "common": {
     "failed": "No funcionó. Inténtalo de nuevo.",
     "loading": "Cargando"
   },
   "unlock": {
-    "notYetBody": "Las compras aún no están disponibles en esta versión. No se te cobró nada.",
+    "notYetBody": "Inténtalo de nuevo en un momento. No se te cobró nada.",
     "scansMonth": "{{n}} escaneos al mes",
     "unlimitedScans": "Escaneos ilimitados",
     "popular": "El más popular",
@@ -72,5 +80,22 @@
     "body": "Elige el plan que encaje con lo que cocinas. Sin anuncios.",
     "b1": "Escribir los ingredientes no gasta ningún escaneo",
     "done": "Listo"
+  },
+  "onb": {
+    "how1": "Toma una foto de tu refri",
+    "readyBody": "Crea tu cuenta para guardar tus preferencias y escanea tu refri. Tus 3 primeros escaneos son gratis."
+  },
+  "list": {
+    "title": "Lista del súper",
+    "emptyBody": "Cuando a una receta le falte algo, agrégalo aquí con un toque.",
+    "add": "Agregar un producto"
+  },
+  "avoid": {
+    "nuts": "Nueces",
+    "shellfish": "Mariscos",
+    "sesame": "Ajonjolí"
+  },
+  "demo": {
+    "eggs": "Huevos"
   }
 }

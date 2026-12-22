@@ -11,7 +11,7 @@
   "auth": {
     "lead": "Connecte-toi pour",
     "poster": "passer en cuisine.",
-    "body": "Tes recettes et ton achat restent en sécurité sur tous tes appareils.",
+    "body": "Tes recettes et ta formule te suivent sur tous tes iPhone.",
     "freeTitle": "Tes 3 premiers scans sont offerts",
     "freeBody": "Essaie sur ton propre frigo avant de payer.",
     "apple": "Continuer avec Apple",
@@ -23,7 +23,13 @@
     "sent": "Saisis le code à 6 chiffres envoyé à {{email}}.",
     "verify": "Vérifier",
     "emailInvalid": "Saisis une adresse e-mail valide, par exemple nom@example.com.",
-    "codeLabel": "Code de connexion"
+    "codeLabel": "Code de connexion",
+    "resend": "Renvoyer un code",
+    "resendIn": "Nouveau code dans {{n}} s",
+    "codeWrong": "Ce code est incorrect ou a expiré. Vérifie-le ou demandes-en un nouveau.",
+    "tooMany": "Trop de tentatives. Patiente quelques minutes, puis demande un nouveau code.",
+    "emailFailed": "Impossible d’envoyer un e-mail à cette adresse. Vérifie-la ou connecte-toi avec Apple.",
+    "spam": "Pas d’e-mail ? Regarde dans tes indésirables."
   },
   "home": {
     "lead": "Aujourd’hui, qu’y a-t-il",
@@ -57,7 +63,6 @@
     "hint": "Idéal avec au moins trois ingrédients",
     "photos": "Photos",
     "looking": "On fouille dans ton frigo…",
-    "allow": "Autoriser l’appareil photo",
     "allowBody": "CookCan a besoin de l’appareil photo pour photographier ton frigo.",
     "flash": "Flash",
     "shutter": "Prendre la photo",
@@ -69,7 +74,9 @@
     "found_many": "{{count}} ingrédients trouvés",
     "found_one": "{{count}} ingrédient trouvé",
     "found_other": "{{count}} ingrédients trouvés",
-    "type": "Saisir à la place"
+    "type": "Saisir à la place",
+    "noneTitle": "Aucun aliment repéré",
+    "noneBody": "Réessaie avec la porte grande ouverte et la lumière allumée, ou écris ce que tu as."
   },
   "pick": {
     "step": "Étape 2 sur 3",
@@ -106,7 +113,10 @@
     "yours": "Tes ingrédients",
     "done": "Terminé",
     "remove": "Retirer {{name}}",
-    "restore": "Remettre {{name}}"
+    "restore": "Remettre {{name}}",
+    "typeLead": "Qu’as-tu",
+    "typePoster": "sous la main ?",
+    "typeBody": "Ajoute au moins trois ingrédients. Sépare-les par des virgules pour en ajouter plusieurs à la fois."
   },
   "mood": {
     "step": "Étape 3 sur 3",
@@ -166,7 +176,8 @@
     "unlock_one": "Ajoute un ingrédient pour débloquer {{count}} plat de plus",
     "unlock_other": "Ajoute un ingrédient pour débloquer {{count}} plats de plus",
     "refine": "Modifier les préférences",
-    "limit": "Tu as atteint la limite du jour. Réessaie demain."
+    "limit": "Tu as atteint la limite du jour. Réessaie demain.",
+    "more": "D’autres idées"
   },
   "recipe": {
     "total": "Temps total",
@@ -178,7 +189,11 @@
     "start": "Commencer la recette",
     "disclaimer": "Les valeurs nutritionnelles sont des estimations. En cas d’allergie, vérifie les étiquettes.",
     "have": "Tu l’as",
-    "need": "À acheter"
+    "need": "À acheter",
+    "addMissing": "Ajouter à la liste de courses",
+    "onList": "Sur ta liste de courses",
+    "sharedFrom": "Fait avec ce qu’il y avait dans le frigo, grâce à CookCan.",
+    "report": "Signaler un problème"
   },
   "unlock": {
     "lead": "C’était ton dernier scan gratuit.",
@@ -206,13 +221,21 @@
     "disclosure": "Renouvellement automatique. Résiliation possible à tout moment dans les Réglages.",
     "close": "Fermer",
     "plans": "Choisis une formule",
-    "notYetTitle": "Les abonnements arrivent bientôt",
-    "notYetBody": "Les achats ne sont pas encore disponibles dans cette version. Rien n’a été débité.",
+    "notYetTitle": "L’App Store ne répond pas",
+    "notYetBody": "Réessaie dans un instant. Rien n’a été débité.",
     "scansMonth": "{{n}} scans par mois",
     "unlimitedScans": "Scans illimités",
     "popular": "Le plus populaire",
     "leadQuota": "Tu as utilisé les scans de ce mois-ci.",
-    "done": "Terminé"
+    "done": "Terminé",
+    "current": "Ta formule",
+    "choose": "Choisis ta formule.",
+    "chooseLead": "Cuisine aussi souvent que tu veux.",
+    "pendingTitle": "On y est presque",
+    "pendingBody": "Ton paiement est en cours de confirmation. Ta formule s’active dès que c’est fait.",
+    "claimed": "Cet abonnement est lié à un autre compte CookCan. Connecte-toi avec celui-là.",
+    "restored": "Ta formule est de nouveau active.",
+    "nothing": "Aucun abonnement actif pour ce compte Apple."
   },
   "you": {
     "title": "Profil",
@@ -239,7 +262,13 @@
     "scansLeft_many": "{{count}} scans gratuits restants",
     "scansLeft_one": "{{count}} scan gratuit restant",
     "scansLeft_other": "{{count}} scans gratuits restants",
-    "monthLeft": "Scans restants ce mois-ci : {{n}}"
+    "monthLeft": "Scans restants ce mois-ci : {{n}}",
+    "changePlan": "Changer de formule",
+    "manage": "Gérer ou résilier",
+    "usual": "Régimes, allergies et temps",
+    "help": "Aide",
+    "contact": "Nous contacter",
+    "deleteBody": "Cela efface définitivement ton compte, tes recettes et ton historique. Un abonnement continue jusqu’à ce que tu le résilies auprès d’Apple."
   },
   "common": {
     "failed": "Ça n’a pas fonctionné. Réessaie.",
@@ -247,7 +276,10 @@
     "close": "Fermer",
     "save": "Enregistrer",
     "share": "Partager",
-    "loading": "Chargement"
+    "loading": "Chargement",
+    "offline": "Tu es hors ligne. Vérifie ta connexion et réessaie.",
+    "continue": "Continuer",
+    "cancel": "Annuler"
   },
   "saved": {
     "emptyTitle": "Rien d’enregistré pour l’instant",
@@ -269,5 +301,58 @@
     "timerRunning": "Encore {{time}}. Touche pour annuler",
     "timerDone": "Minuteur terminé. Touche pour réinitialiser",
     "timesUp": "C’est l’heure"
+  },
+  "onb": {
+    "step": "{{n}} sur {{total}}",
+    "skip": "Passer",
+    "howLead": "Une photo,",
+    "howPoster": "de vrais dîners.",
+    "how1": "Photographie ton frigo",
+    "how2": "Coche ce que tu veux utiliser",
+    "how3": "Cuisine, étape par étape",
+    "dietLead": "Comment aimes-tu",
+    "dietPoster": "manger ?",
+    "dietBody": "Choisis ce qui te correspond. Tu peux changer à tout moment.",
+    "anything": "Je mange de tout",
+    "avoidLead": "Que faut-il",
+    "avoidPoster": "éviter ?",
+    "avoidBody": "On demande des recettes sans ces ingrédients. En cas d’allergie, vérifie toujours les étiquettes.",
+    "nothing": "Rien à éviter",
+    "usualLead": "Un soir",
+    "usualPoster": "de semaine.",
+    "people": "Nombre de personnes",
+    "fewer": "Une personne de moins",
+    "more": "Une personne de plus",
+    "readyLead": "C’est prêt.",
+    "readyPoster": "Ta cuisine t’attend.",
+    "readyBody": "Crée ton compte pour garder tes choix, puis scanne ton frigo. Tes 3 premiers scans sont offerts.",
+    "readyCta": "Créer mon compte"
+  },
+  "avoid": {
+    "nuts": "Fruits à coque",
+    "eggs": "Œufs",
+    "fish": "Poisson",
+    "shellfish": "Crustacés et coquillages",
+    "soy": "Soja",
+    "sesame": "Sésame",
+    "pork": "Porc",
+    "alcohol": "Alcool"
+  },
+  "demo": {
+    "tomatoes": "Tomates",
+    "eggs": "Œufs",
+    "feta": "Feta",
+    "spinach": "Épinards",
+    "dish": "Œufs au four à la feta"
+  },
+  "list": {
+    "title": "Liste de courses",
+    "count_one": "{{count}} article à acheter",
+    "count_other": "{{count}} articles à acheter",
+    "count_many": "{{count}} articles à acheter",
+    "empty": "Rien à acheter",
+    "emptyBody": "Quand il manque un ingrédient à une recette, ajoute-le ici d’un geste.",
+    "add": "Ajouter un article",
+    "clear": "Effacer les articles cochés"
   }
 }

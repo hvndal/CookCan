@@ -11,7 +11,7 @@
   "auth": {
     "lead": "Entre e",
     "poster": "comece a cozinhar.",
-    "body": "Suas receitas e sua compra ficam seguras em todos os seus aparelhos.",
+    "body": "Suas receitas e seu plano acompanham você em qualquer iPhone.",
     "freeTitle": "Seus 3 primeiros scans são grátis",
     "freeBody": "Teste na sua própria geladeira antes de pagar.",
     "apple": "Continuar com a Apple",
@@ -23,7 +23,13 @@
     "sent": "Digite o código de 6 dígitos que enviamos para {{email}}.",
     "verify": "Verificar",
     "emailInvalid": "Digite um e-mail válido, como nome@example.com.",
-    "codeLabel": "Código de login"
+    "codeLabel": "Código de login",
+    "resend": "Enviar outro código",
+    "resendIn": "Novo código em {{n}} s",
+    "codeWrong": "O código está errado ou expirou. Confira ou peça outro.",
+    "tooMany": "Muitas tentativas. Espere alguns minutos e peça outro código.",
+    "emailFailed": "Não conseguimos enviar um e-mail para esse endereço. Confira ou entre com a Apple.",
+    "spam": "Não chegou? Veja a pasta de spam."
   },
   "home": {
     "lead": "O que tem hoje",
@@ -57,7 +63,6 @@
     "hint": "Com três ingredientes ou mais funciona melhor",
     "photos": "Fotos",
     "looking": "Dando uma olhada na sua geladeira…",
-    "allow": "Permitir câmera",
     "allowBody": "O CookCan precisa da câmera para fotografar sua geladeira.",
     "flash": "Flash",
     "shutter": "Tirar foto",
@@ -69,7 +74,9 @@
     "found_many": "{{count}} ingredientes encontrados",
     "found_one": "{{count}} ingrediente encontrado",
     "found_other": "{{count}} ingredientes encontrados",
-    "type": "Digitar em vez disso"
+    "type": "Digitar em vez disso",
+    "noneTitle": "Nenhum alimento encontrado",
+    "noneBody": "Tente de novo com a porta bem aberta e a luz acesa, ou digite o que você tem."
   },
   "pick": {
     "step": "Etapa 2 de 3",
@@ -106,7 +113,10 @@
     "yours": "Seus ingredientes",
     "done": "Pronto",
     "remove": "Remover {{name}}",
-    "restore": "Adicionar {{name}} de volta"
+    "restore": "Adicionar {{name}} de volta",
+    "typeLead": "O que você",
+    "typePoster": "tem em casa?",
+    "typeBody": "Adicione três ou mais. Separe por vírgulas para incluir vários de uma vez."
   },
   "mood": {
     "step": "Etapa 3 de 3",
@@ -166,7 +176,8 @@
     "unlock_one": "Adicione um ingrediente e desbloqueie mais {{count}} prato",
     "unlock_other": "Adicione um ingrediente e desbloqueie mais {{count}} pratos",
     "refine": "Alterar preferências",
-    "limit": "Você atingiu o limite de hoje. Tente novamente amanhã."
+    "limit": "Você atingiu o limite de hoje. Tente novamente amanhã.",
+    "more": "Ver outras ideias"
   },
   "recipe": {
     "total": "Tempo total",
@@ -178,7 +189,11 @@
     "start": "Começar a cozinhar",
     "disclaimer": "As informações nutricionais são estimativas. Se você tem alergia, confira os rótulos.",
     "have": "Você tem",
-    "need": "Você precisa comprar"
+    "need": "Você precisa comprar",
+    "addMissing": "Adicionar à lista de compras",
+    "onList": "Na sua lista de compras",
+    "sharedFrom": "Feito com o que tinha na geladeira, com o CookCan.",
+    "report": "Relatar um problema"
   },
   "unlock": {
     "lead": "Esse foi seu último scan grátis.",
@@ -206,13 +221,21 @@
     "disclosure": "Renova automaticamente. Cancele quando quiser em Ajustes.",
     "close": "Fechar",
     "plans": "Escolha um plano",
-    "notYetTitle": "As assinaturas abrem em breve",
-    "notYetBody": "As compras ainda não estão disponíveis nesta versão. Nada foi cobrado.",
+    "notYetTitle": "A App Store não está respondendo",
+    "notYetBody": "Tente de novo daqui a pouco. Nada foi cobrado.",
     "scansMonth": "{{n}} escaneamentos por mês",
     "unlimitedScans": "Escaneamentos ilimitados",
     "popular": "Mais popular",
     "leadQuota": "Você usou os escaneamentos deste mês.",
-    "done": "Concluído"
+    "done": "Concluído",
+    "current": "Seu plano",
+    "choose": "Escolha seu plano.",
+    "chooseLead": "Cozinhe sempre que quiser.",
+    "pendingTitle": "Quase lá",
+    "pendingBody": "Seu pagamento está sendo confirmado. O plano abre assim que terminar.",
+    "claimed": "Esta assinatura pertence a outra conta do CookCan. Entre com ela.",
+    "restored": "Seu plano está ativo de novo.",
+    "nothing": "Nenhuma assinatura ativa nesta conta Apple."
   },
   "you": {
     "title": "Perfil",
@@ -239,7 +262,13 @@
     "scansLeft_many": "{{count}} scans grátis restantes",
     "scansLeft_one": "{{count}} scan grátis restante",
     "scansLeft_other": "{{count}} scans grátis restantes",
-    "monthLeft": "Escaneamentos restantes neste mês: {{n}}"
+    "monthLeft": "Escaneamentos restantes neste mês: {{n}}",
+    "changePlan": "Mudar de plano",
+    "manage": "Gerenciar ou cancelar",
+    "usual": "Dietas, alergias e tempo",
+    "help": "Ajuda",
+    "contact": "Fale com a gente",
+    "deleteBody": "Isso apaga para sempre sua conta, suas receitas e seu histórico. A assinatura continua sendo renovada até você cancelar com a Apple."
   },
   "common": {
     "failed": "Não deu certo. Tente de novo.",
@@ -247,7 +276,10 @@
     "close": "Fechar",
     "save": "Salvar",
     "share": "Compartilhar",
-    "loading": "Carregando"
+    "loading": "Carregando",
+    "offline": "Você está sem conexão. Confira a internet e tente de novo.",
+    "continue": "Continuar",
+    "cancel": "Cancelar"
   },
   "saved": {
     "emptyTitle": "Nada salvo ainda",
@@ -269,5 +301,58 @@
     "timerRunning": "Faltam {{time}}. Toque para cancelar",
     "timerDone": "Timer encerrado. Toque para reiniciar",
     "timesUp": "O tempo acabou"
+  },
+  "onb": {
+    "step": "{{n}} de {{total}}",
+    "skip": "Pular",
+    "howLead": "Uma foto,",
+    "howPoster": "jantares de verdade.",
+    "how1": "Fotografe sua geladeira",
+    "how2": "Marque o que quer usar",
+    "how3": "Cozinhe passo a passo",
+    "dietLead": "Como você",
+    "dietPoster": "gosta de comer?",
+    "dietBody": "Escolha o que combina com você. Dá para mudar quando quiser.",
+    "anything": "Eu como de tudo",
+    "avoidLead": "O que devemos",
+    "avoidPoster": "deixar de fora?",
+    "avoidBody": "Pedimos receitas sem esses ingredientes. Se tiver alergia, confira sempre os rótulos.",
+    "nothing": "Nada a evitar",
+    "usualLead": "Uma noite",
+    "usualPoster": "de semana.",
+    "people": "Pessoas",
+    "fewer": "Uma pessoa a menos",
+    "more": "Uma pessoa a mais",
+    "readyLead": "Tudo pronto.",
+    "readyPoster": "Sua cozinha espera você.",
+    "readyBody": "Crie sua conta para guardar suas escolhas e escaneie sua geladeira. Os 3 primeiros scans são grátis.",
+    "readyCta": "Criar minha conta"
+  },
+  "avoid": {
+    "nuts": "Nozes e castanhas",
+    "eggs": "Ovos",
+    "fish": "Peixe",
+    "shellfish": "Frutos do mar",
+    "soy": "Soja",
+    "sesame": "Gergelim",
+    "pork": "Porco",
+    "alcohol": "Álcool"
+  },
+  "demo": {
+    "tomatoes": "Tomates",
+    "eggs": "Ovos",
+    "feta": "Feta",
+    "spinach": "Espinafre",
+    "dish": "Ovos assados com feta"
+  },
+  "list": {
+    "title": "Lista de compras",
+    "count_one": "{{count}} item para comprar",
+    "count_other": "{{count}} itens para comprar",
+    "count_many": "{{count}} itens para comprar",
+    "empty": "Nada para comprar",
+    "emptyBody": "Quando faltar algo em uma receita, adicione aqui com um toque.",
+    "add": "Adicionar item",
+    "clear": "Limpar marcados"
   }
 }

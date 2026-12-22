@@ -20,6 +20,7 @@ function Routes() {
     <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: c.cream } }}>
       <Stack.Protected guard={!signedIn}>
         <Stack.Screen name="welcome" />
+        <Stack.Screen name="onboarding" />
         <Stack.Screen name="sign-in" options={{ presentation: 'formSheet', sheetAllowedDetents: [0.58, 0.94], sheetGrabberVisible: true, sheetCornerRadius: 32, contentStyle: { backgroundColor: c.cream } }} />
       </Stack.Protected>
       <Stack.Protected guard={signedIn}>
@@ -31,8 +32,11 @@ function Routes() {
         <Stack.Screen name="cook/results" />
         <Stack.Screen name="cook/recipe/[id]" />
         <Stack.Screen name="cook/cooking" options={{ presentation: 'fullScreenModal', animation: 'fade' }} />
+        <Stack.Screen name="list" options={{ presentation: 'modal' }} />
+        <Stack.Screen name="preferences" options={{ presentation: 'modal' }} />
         <Stack.Screen name="unlock" options={{ presentation: 'modal' }} />
       </Stack.Protected>
+      <Stack.Screen name="legal/[doc]" options={{ presentation: 'modal' }} />
     </Stack>
   );
 }

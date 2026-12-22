@@ -1,0 +1,5 @@
+{
+  "ios": {
+    "NSCameraUsageDescription": "O CookCan precisa da câmara para fotografar o teu frigorífico."
+  }
+}

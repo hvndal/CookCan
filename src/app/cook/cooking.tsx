@@ -2,6 +2,7 @@ import * as Haptics from 'expo-haptics';
 import { GlassView, isLiquidGlassAvailable } from 'expo-glass-effect';
 import { useKeepAwake } from 'expo-keep-awake';
 import { Image } from 'expo-image';
+import * as StoreReview from 'expo-store-review';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
@@ -116,13 +117,13 @@ export default function Cooking() {
   useKeepAwake();
   const { t } = useTranslation();
   const { id } = useLocalSearchParams<{ id: string }>();
-  const { recipes } = useStore();
+  const { allRecipes, cooked, set } = useStore();
   const { width: W } = useWindowDimensions();
   const inset = useSafeAreaInsets();
   const reduced = useReducedMotion();
   const rtl = I18nManager.isRTL;
   const dir = rtl ? -1 : 1;
-  const x = recipes.find((q) => q.id === id);
+  const x = allRecipes.find((q) => q.id === id);
   const n = x?.steps.length ?? 0;
   const last = n; // index of the "Enjoy!" page
   const pos = useSharedValue(0);
@@ -139,6 +140,18 @@ export default function Cooking() {
     AccessibilityInfo.announceForAccessibility(index >= n ? t('cook.done') : `${t('cook.step', { n: index + 1, total: n })}. ${stepText ?? ''}`);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [index]);
+
+  // Finishing a dish is the happiest moment in the app, so that is when Apple's rating sheet may appear: after the 2nd and the 10th dish.
+  const counted = useRef(false);
+  useEffect(() => {
+    if (index !== n || !n || counted.current) return;
+    counted.current = true;
+    set({ cooked: cooked + 1 });
+    if (cooked + 1 !== 2 && cooked + 1 !== 10) return;
+    const wait = setTimeout(() => { StoreReview.hasAction().then((ok) => (ok ? StoreReview.requestReview() : undefined)).catch(() => {}); }, 2500);
+    return () => clearTimeout(wait);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [index, n]);
 
   const goTo = (to: number) => {
     const i = Math.max(0, Math.min(last, to));

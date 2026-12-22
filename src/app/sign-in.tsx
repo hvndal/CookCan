@@ -1,8 +1,9 @@
 import * as AppleAuthentication from 'expo-apple-authentication';
 import { CircleAlert, Mail, Sparkles } from 'lucide-react-native';
-import { useState } from 'react';
+import { router } from 'expo-router';
+import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { AccessibilityInfo, Alert, Platform, ScrollView, TextInput, View } from 'react-native';
+import { AccessibilityInfo, Platform, Pressable, ScrollView, TextInput, useColorScheme, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Path } from 'react-native-svg';
 
@@ -22,23 +23,42 @@ export default function SignIn() {
   const { t } = useTranslation();
   const { set } = useStore();
   const inset = useSafeAreaInsets();
+  const dark = useColorScheme() === 'dark';
   const [step, setStep] = useState<'choose' | 'email' | 'code'>('choose');
   const [email, setEmail] = useState('');
   const [code, setCode] = useState('');
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   const [focus, setFocus] = useState(false);
+  const [wait, setWait] = useState(0);
+  const sending = useRef(false);
   const fail = (msg: string) => { setError(msg); AccessibilityInfo.announceForAccessibility(msg); };
-  const run = async (work: () => Promise<{ error: unknown } | void>, then?: () => void) => {
-    if (busy) return;
-    setBusy(true);
-    try { const out = await work(); if (out && out.error) throw out.error; then?.(); }
-    catch (e) { if ((e as { code?: string })?.code !== 'ERR_REQUEST_CANCELED') Alert.alert(t('common.failed')); }
-    finally { setBusy(false); }
+  // Counts down to when another code may be asked for; the account service refuses anything sooner than a minute.
+  useEffect(() => {
+    if (wait <= 0) return;
+    const id = setTimeout(() => setWait((n) => n - 1), 1000);
+    return () => clearTimeout(id);
+  }, [wait]);
+  /** Says what went wrong in words the person can act on, never a bare "error". */
+  const explain = (e: unknown) => {
+    const x = (e ?? {}) as { code?: string; status?: number; name?: string };
+    if (x.code === 'ERR_REQUEST_CANCELED') return;
+    if (x.name === 'AuthRetryableFetchError' || x.status === 0 || e instanceof TypeError) return fail(t('common.offline'));
+    if (x.code === 'otp_expired' || x.code === 'invalid_credentials') return fail(t('auth.codeWrong'));
+    if (x.status === 429 || x.code?.startsWith('over_')) return fail(t('auth.tooMany'));
+    if (x.code === 'email_address_invalid' || x.code === 'email_address_not_authorized' || x.code === 'validation_failed') return fail(t('auth.emailFailed'));
+    fail(t('common.failed'));
+  };
+  const run = async (work: () => Promise<{ error: unknown }>, then?: () => void) => {
+    if (sending.current) return;
+    sending.current = true; setBusy(true); setError('');
+    try { const out = await work(); if (out.error) explain(out.error); else then?.(); }
+    catch (e) { explain(e); }
+    finally { sending.current = false; setBusy(false); }
   };
   const apple = () => {
-    if (!supabase) return set({ signedIn: true });
-    if (Platform.OS !== 'ios') { Alert.alert(t('common.failed')); return; }
+    if (!supabase) return set({ signedIn: true, onboarded: true });
+    if (Platform.OS !== 'ios') return fail(t('common.failed'));
     run(async () => {
       const cred = await AppleAuthentication.signInAsync({ requestedScopes: [AppleAuthentication.AppleAuthenticationScope.EMAIL] });
       if (!cred.identityToken) throw new Error('No identity token');
@@ -47,12 +67,24 @@ export default function SignIn() {
   };
   const sendCode = () => {
     const address = email.trim().toLowerCase();
-    if (!/^\S+@\S+\.\S+$/.test(address)) return fail(t('auth.emailInvalid'));
-    setError('');
-    if (!supabase) return set({ signedIn: true });
-    run(() => supabase!.auth.signInWithOtp({ email: address, options: { shouldCreateUser: true } }), () => { setEmail(address); setStep('code'); });
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(address)) return fail(t('auth.emailInvalid'));
+    if (!supabase) return set({ signedIn: true, onboarded: true });
+    run(() => supabase!.auth.signInWithOtp({ email: address, options: { shouldCreateUser: true } }), () => { setEmail(address); setCode(''); setStep('code'); setWait(60); });
   };
-  const verify = () => { if (code.length >= 6) run(() => supabase!.auth.verifyOtp({ email, token: code.trim(), type: 'email' })); };
+  const verify = (value = code) => { if (value.length >= 6) run(() => supabase!.auth.verifyOtp({ email, token: value, type: 'email' })); };
+  // The sixth digit (typed, pasted or filled in from Mail) sends the code by itself.
+  const type6 = (v: string) => { const digits = v.replace(/\D/g, '').slice(0, 6); setCode(digits); if (error) setError(''); if (digits.length === 6 && digits !== code) verify(digits); };
+  const problem = error ? (
+    <View accessibilityRole="alert" style={{ flexDirection: 'row', alignItems: 'center', gap: s.sm }}>
+      <CircleAlert size={18} color={c.raspberry} strokeWidth={2} />
+      <Txt v="caption" color={c.raspberry} style={{ flex: 1 }}>{error}</Txt>
+    </View>
+  ) : null;
+  const legal = (doc: 'terms' | 'privacy') => (
+    <Pressable accessibilityRole="link" onPress={() => router.push(`/legal/${doc}`)} style={{ minHeight: 44, justifyContent: 'center', paddingHorizontal: s.md }}>
+      <Txt v="labelS" color={c.muted} style={{ textDecorationLine: 'underline' }}>{t(`unlock.${doc}`)}</Txt>
+    </Pressable>
+  );
   const field = { minHeight: 52, borderRadius: r.md, borderWidth: 1.5, backgroundColor: c.surface, paddingHorizontal: s.lg, fontSize: 17, color: c.ink, textAlign: 'auto' } as const;
   const edge = (bad: boolean) => ({ borderColor: bad ? c.raspberry : focus ? c.raspberry : FIELD_EDGE });
   const showApple = Platform.OS === 'ios' || !supabase;
@@ -81,33 +113,35 @@ export default function SignIn() {
             {step === 'choose' ? (
               <>
                 {Platform.OS === 'ios' ? (
-                  <AppleAuthentication.AppleAuthenticationButton buttonType={AppleAuthentication.AppleAuthenticationButtonType.CONTINUE} buttonStyle={AppleAuthentication.AppleAuthenticationButtonStyle.BLACK}
+                  <AppleAuthentication.AppleAuthenticationButton buttonType={AppleAuthentication.AppleAuthenticationButtonType.CONTINUE} buttonStyle={dark ? AppleAuthentication.AppleAuthenticationButtonStyle.WHITE : AppleAuthentication.AppleAuthenticationButtonStyle.BLACK}
                     cornerRadius={28} style={{ height: 56, width: '100%' }} onPress={apple} />
                 ) : showApple ? <Button kind="dark" label={t('auth.apple')} left={<Apple />} onPress={apple} disabled={busy} /> : null}
-                <Button kind="outline" label={t('auth.email')} left={<Mail size={20} color={c.ink} />} onPress={() => setStep('email')} disabled={busy} />
+                <Button kind="outline" label={t('auth.email')} left={<Mail size={20} color={c.ink} />} onPress={() => { setError(''); setStep('email'); }} disabled={busy} />
+                {problem}
               </>
             ) : step === 'email' ? (
               <>
                 <TextInput value={email} onChangeText={(v) => { setEmail(v); if (error) setError(''); }} onFocus={() => setFocus(true)} onBlur={() => setFocus(false)} onSubmitEditing={sendCode} placeholder={t('auth.emailHint')} placeholderTextColor={c.muted} accessibilityLabel={t('auth.emailHint')} accessibilityHint={error || undefined}
                   autoFocus autoCapitalize="none" autoCorrect={false} keyboardType="email-address" textContentType="emailAddress" autoComplete="email" returnKeyType="send" style={[field, edge(!!error)]} />
-                {error ? (
-                  <View accessibilityRole="alert" style={{ flexDirection: 'row', alignItems: 'center', gap: s.sm }}>
-                    <CircleAlert size={18} color={c.raspberry} strokeWidth={2} />
-                    <Txt v="caption" color={c.raspberry} style={{ flex: 1 }}>{error}</Txt>
-                  </View>
-                ) : null}
-                <Button label={t('auth.send')} onPress={sendCode} disabled={busy} />
+                {problem}
+                <Button label={t('auth.send')} onPress={sendCode} busy={busy} />
                 <Button kind="light" label={t('common.back')} onPress={() => { setError(''); setStep('choose'); }} />
               </>
             ) : (
               <>
-                <TextInput value={code} onChangeText={(v) => setCode(v.replace(/\D/g, '').slice(0, 8))} onSubmitEditing={verify} onFocus={() => setFocus(true)} onBlur={() => setFocus(false)} placeholder="000000" placeholderTextColor={c.muted} accessibilityLabel={t('auth.codeLabel')}
-                  autoFocus keyboardType="number-pad" textContentType="oneTimeCode" autoComplete="one-time-code" style={[field, edge(false), { letterSpacing: 6, textAlign: 'center', fontSize: 22 }]} />
-                <Button label={t('auth.verify')} onPress={verify} disabled={busy || code.length < 6} />
-                <Button kind="light" label={t('common.back')} onPress={() => { setCode(''); setStep('email'); }} />
+                <TextInput value={code} onChangeText={type6} onFocus={() => setFocus(true)} onBlur={() => setFocus(false)} placeholder="000000" placeholderTextColor={c.muted} accessibilityLabel={t('auth.codeLabel')}
+                  autoFocus keyboardType="number-pad" textContentType="oneTimeCode" autoComplete="one-time-code" style={[field, edge(!!error), { letterSpacing: 6, textAlign: 'center', fontSize: 22 }]} />
+                {problem}
+                <Button label={t('auth.verify')} onPress={() => verify()} busy={busy} disabled={code.length < 6} />
+                <Button kind="outline" label={wait > 0 ? t('auth.resendIn', { n: wait }) : t('auth.resend')} onPress={sendCode} disabled={busy || wait > 0} />
+                <Txt v="caption" center color={c.muted}>{t('auth.spam')}</Txt>
+                <Button kind="light" label={t('common.back')} onPress={() => { setCode(''); setError(''); setStep('email'); }} />
               </>
             )}
-            <Txt v="caption" center color={c.muted}>{t('auth.legal')}</Txt>
+            <View>
+              <Txt v="caption" center color={c.muted}>{t('auth.legal')}</Txt>
+              <View style={{ flexDirection: 'row', justifyContent: 'center' }}>{legal('terms')}{legal('privacy')}</View>
+            </View>
           </View>
         </ScrollView>
       </View>

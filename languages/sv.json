@@ -1,0 +1,5 @@
+{
+  "ios": {
+    "NSCameraUsageDescription": "CookCan behöver kameran för att fota ditt kylskåp."
+  }
+}

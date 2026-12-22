@@ -1,0 +1,5 @@
+{
+  "ios": {
+    "NSCameraUsageDescription": "冷蔵庫を撮影するために、CookCanにカメラへのアクセスを許可してください。"
+  }
+}

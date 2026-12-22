@@ -34,7 +34,6 @@
               "fr",
               "fr-CA",
               "de",
-              "it",
               "es",
               "es-MX",
               "es-419",
@@ -44,25 +43,8 @@
               "sv",
               "da",
               "nb",
-              "fi",
-              "pl",
-              "cs",
-              "sk",
-              "sl",
-              "hr",
-              "hu",
-              "ro",
-              "el",
-              "ca",
-              "ru",
-              "uk",
-              "tr",
-              "ar",
-              "he",
               "ja",
-              "ko",
-              "zh-Hans",
-              "zh-Hant"
+              "ko"
             ]
           }
         }
@@ -97,14 +79,27 @@
         }
       ],
       "expo-apple-authentication",
-      "expo-video"
+      "expo-video",
+      "expo-iap"
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
     },
-    "extra": {
-      "supportsRTL": true
+    "locales": {
+      "fr": "./languages/fr.json",
+      "fr-CA": "./languages/fr-CA.json",
+      "de": "./languages/de.json",
+      "es": "./languages/es.json",
+      "es-MX": "./languages/es-MX.json",
+      "pt-BR": "./languages/pt-BR.json",
+      "pt-PT": "./languages/pt-PT.json",
+      "nl": "./languages/nl.json",
+      "sv": "./languages/sv.json",
+      "da": "./languages/da.json",
+      "nb": "./languages/nb.json",
+      "ja": "./languages/ja.json",
+      "ko": "./languages/ko.json"
     }
   }
 }

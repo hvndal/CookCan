@@ -11,7 +11,7 @@
   "auth": {
     "lead": "Logg inn og",
     "poster": "lag mat.",
-    "body": "Oppskriftene og kjøpet ditt er trygt lagret på alle enhetene dine.",
+    "body": "Oppskriftene og abonnementet følger deg til enhver iPhone.",
     "freeTitle": "De 3 første skanningene er gratis",
     "freeBody": "Prøv det på ditt eget kjøleskap før du betaler.",
     "apple": "Fortsett med Apple",
@@ -23,7 +23,13 @@
     "sent": "Skriv inn den 6-sifrede koden vi sendte til {{email}}.",
     "verify": "Bekreft",
     "emailInvalid": "Skriv inn en gyldig e-postadresse, for eksempel navn@example.com.",
-    "codeLabel": "Påloggingskode"
+    "codeLabel": "Påloggingskode",
+    "resend": "Send en ny kode",
+    "resendIn": "Ny kode om {{n}} s",
+    "codeWrong": "Koden er feil eller utløpt. Sjekk den, eller be om en ny.",
+    "tooMany": "For mange forsøk. Vent noen minutter, og be så om en ny kode.",
+    "emailFailed": "Vi kunne ikke sende e-post til den adressen. Sjekk den, eller logg inn med Apple.",
+    "spam": "Ingen e-post? Se i søppelposten."
   },
   "home": {
     "lead": "Hva har du på",
@@ -55,7 +61,6 @@
     "hint": "Tre eller flere ingredienser fungerer best",
     "photos": "Bilder",
     "looking": "Kikker i kjøleskapet ditt…",
-    "allow": "Tillat kamera",
     "allowBody": "CookCan trenger kameraet for å ta bilde av kjøleskapet ditt.",
     "flash": "Blits",
     "shutter": "Ta bilde",
@@ -66,7 +71,9 @@
     "sample": "Prøv et eksempelkjøleskap",
     "found_one": "Fant {{count}} ingrediens",
     "found_other": "Fant {{count}} ingredienser",
-    "type": "Skriv i stedet"
+    "type": "Skriv i stedet",
+    "noneTitle": "Fant ingen mat",
+    "noneBody": "Prøv igjen med døren helt åpen og lyset på, eller skriv hva du har."
   },
   "pick": {
     "step": "Trinn 2 av 3",
@@ -99,7 +106,10 @@
     "yours": "Ingrediensene dine",
     "done": "Ferdig",
     "remove": "Fjern {{name}}",
-    "restore": "Legg til {{name}} igjen"
+    "restore": "Legg til {{name}} igjen",
+    "typeLead": "Hva har du",
+    "typePoster": "hjemme?",
+    "typeBody": "Legg til tre eller flere. Skill dem med komma for å legge til flere samtidig."
   },
   "mood": {
     "step": "Trinn 3 av 3",
@@ -156,7 +166,8 @@
     "unlock_one": "Legg til én ingrediens og lås opp {{count}} rett til",
     "unlock_other": "Legg til én ingrediens og lås opp {{count}} retter til",
     "refine": "Endre preferanser",
-    "limit": "Du har nådd dagens grense. Prøv igjen i morgen."
+    "limit": "Du har nådd dagens grense. Prøv igjen i morgen.",
+    "more": "Vis andre ideer"
   },
   "recipe": {
     "total": "Total tid",
@@ -168,7 +179,11 @@
     "start": "Begynn å lage",
     "disclaimer": "Næringsinnholdet er et anslag. Sjekk emballasjen hvis du har en allergi.",
     "have": "Du har det",
-    "need": "Du må kjøpe det"
+    "need": "Du må kjøpe det",
+    "addMissing": "Legg til i handlelisten",
+    "onList": "Står på handlelisten",
+    "sharedFrom": "Laget av det som var i kjøleskapet, med CookCan.",
+    "report": "Rapporter et problem"
   },
   "unlock": {
     "lead": "Det var den siste gratis skanningen din.",
@@ -196,13 +211,21 @@
     "disclosure": "Fornyes automatisk. Si opp når som helst i Innstillinger.",
     "close": "Lukk",
     "plans": "Velg en plan",
-    "notYetTitle": "Abonnementer åpner snart",
-    "notYetBody": "Kjøp er ikke tilgjengelige i denne versjonen ennå. Ingenting er belastet.",
+    "notYetTitle": "App Store svarer ikke",
+    "notYetBody": "Prøv igjen om litt. Ingenting er belastet.",
     "scansMonth": "{{n}} skanninger i måneden",
     "unlimitedScans": "Ubegrenset skanning",
     "popular": "Mest populær",
     "leadQuota": "Du har brukt denne månedens skanninger.",
-    "done": "Ferdig"
+    "done": "Ferdig",
+    "current": "Ditt abonnement",
+    "choose": "Velg abonnement.",
+    "chooseLead": "Lag mat så ofte du vil.",
+    "pendingTitle": "Nesten ferdig",
+    "pendingBody": "Betalingen din bekreftes. Abonnementet åpnes så snart det er klart.",
+    "claimed": "Abonnementet tilhører en annen CookCan-konto. Logg inn med den.",
+    "restored": "Abonnementet er aktivt igjen.",
+    "nothing": "Fant ikke noe aktivt abonnement for denne Apple-kontoen."
   },
   "you": {
     "title": "Deg",
@@ -228,7 +251,13 @@
     "dangerZone": "Kontohandlinger",
     "scansLeft_one": "{{count}} gratis skanning igjen",
     "scansLeft_other": "{{count}} gratis skanninger igjen",
-    "monthLeft": "Skanninger igjen denne måneden: {{n}}"
+    "monthLeft": "Skanninger igjen denne måneden: {{n}}",
+    "changePlan": "Bytt abonnement",
+    "manage": "Administrer eller avslutt",
+    "usual": "Kosthold, allergier og tid",
+    "help": "Hjelp",
+    "contact": "Kontakt oss",
+    "deleteBody": "Kontoen, oppskriftene og historikken din slettes for godt. Et abonnement fornyes til du avslutter det hos Apple."
   },
   "common": {
     "failed": "Det gikk ikke. Prøv igjen.",
@@ -236,7 +265,10 @@
     "close": "Lukk",
     "save": "Lagre",
     "share": "Del",
-    "loading": "Laster"
+    "loading": "Laster",
+    "offline": "Du er frakoblet. Sjekk tilkoblingen og prøv igjen.",
+    "continue": "Fortsett",
+    "cancel": "Avbryt"
   },
   "saved": {
     "emptyTitle": "Ingenting lagret ennå",
@@ -257,5 +289,57 @@
     "timerRunning": "{{time}} igjen. Trykk for å avbryte",
     "timerDone": "Timeren er ferdig. Trykk for å nullstille",
     "timesUp": "Tiden er ute"
+  },
+  "onb": {
+    "step": "{{n}} av {{total}}",
+    "skip": "Hopp over",
+    "howLead": "Ett bilde,",
+    "howPoster": "ekte middager.",
+    "how1": "Ta bilde av kjøleskapet",
+    "how2": "Velg det du vil bruke",
+    "how3": "Lag det steg for steg",
+    "dietLead": "Hvordan liker du",
+    "dietPoster": "å spise?",
+    "dietBody": "Velg det som passer. Du kan endre det når som helst.",
+    "anything": "Jeg spiser alt",
+    "avoidLead": "Hva skal vi",
+    "avoidPoster": "utelate?",
+    "avoidBody": "Vi ber om oppskrifter uten disse ingrediensene. Sjekk alltid etiketten hvis du har allergi.",
+    "nothing": "Ingenting å unngå",
+    "usualLead": "En vanlig",
+    "usualPoster": "hverdagskveld.",
+    "people": "Antall personer",
+    "fewer": "Én person færre",
+    "more": "Én person til",
+    "readyLead": "Alt er klart.",
+    "readyPoster": "Kjøkkenet venter.",
+    "readyBody": "Opprett kontoen din for å beholde valgene, og skann kjøleskapet. De 3 første skanningene er gratis.",
+    "readyCta": "Opprett konto"
+  },
+  "avoid": {
+    "nuts": "Nøtter",
+    "eggs": "Egg",
+    "fish": "Fisk",
+    "shellfish": "Skalldyr",
+    "soy": "Soya",
+    "sesame": "Sesam",
+    "pork": "Svinekjøtt",
+    "alcohol": "Alkohol"
+  },
+  "demo": {
+    "tomatoes": "Tomater",
+    "eggs": "Egg",
+    "feta": "Feta",
+    "spinach": "Spinat",
+    "dish": "Ovnsbakte egg med feta"
+  },
+  "list": {
+    "title": "Handleliste",
+    "count_one": "{{count}} ting å kjøpe",
+    "count_other": "{{count}} ting å kjøpe",
+    "empty": "Ingenting å kjøpe",
+    "emptyBody": "Mangler en oppskrift én ting, legger du den til her med ett trykk.",
+    "add": "Legg til en vare",
+    "clear": "Fjern avkryssede"
   }
 }

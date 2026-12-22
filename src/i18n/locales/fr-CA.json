@@ -3,7 +3,9 @@
     "email": "Continuer par courriel",
     "emailHint": "Ton adresse courriel",
     "send": "Recevoir un code par courriel",
-    "emailInvalid": "Saisis une adresse courriel valide, par exemple nom@example.com."
+    "emailInvalid": "Saisis une adresse courriel valide, par exemple nom@example.com.",
+    "emailFailed": "Impossible d’envoyer un courriel à cette adresse. Vérifie-la ou connecte-toi avec Apple.",
+    "spam": "Pas de courriel ? Regarde dans tes indésirables."
   },
   "diet": {
     "vegan": "Végane",
@@ -23,5 +25,18 @@
   },
   "you": {
     "monthLeft": "Scans restants ce mois-ci : {{n}}"
+  },
+  "list": {
+    "title": "Liste d’épicerie"
+  },
+  "recipe": {
+    "addMissing": "Ajouter à la liste d’épicerie",
+    "onList": "Sur ta liste d’épicerie"
+  },
+  "onb": {
+    "howPoster": "de vrais soupers."
+  },
+  "avoid": {
+    "nuts": "Noix"
   }
 }
