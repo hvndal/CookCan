@@ -26,7 +26,7 @@ const uses = (names: string[], x: Recipe) => names.filter((u) => x.ingredients.s
 
 export default function Results() {
   const { t, i18n } = useTranslation();
-  const { ingredients, cuisine, diets, avoid, time, servings, basics, recipes, saved, toggleSaved, set, signOut } = useStore();
+  const { ingredients, cuisine, diets, avoid, time, servings, basics, recipes, saved, toggleSaved, set, signOut, refresh } = useStore();
   const [loading, setLoading] = useState(true);
   const [failed, setFailed] = useState<false | 'error' | 'limit' | 'offline'>(false);
   const [attempt, setAttempt] = useState(0);
@@ -36,8 +36,8 @@ export default function Results() {
   const shortY = useRef(0);
   const names = ingredients.filter((i) => i.selected).map((i) => i.name);
   // The request reads the latest inputs through a ref, so the effect below depends only on the retry counter.
-  const latest = useRef({ names, cuisine, diets, avoid, time, servings, basics, lang: i18n.language, set, signOut });
-  useEffect(() => { latest.current = { names, cuisine, diets, avoid, time, servings, basics, lang: i18n.language, set, signOut }; });
+  const latest = useRef({ names, cuisine, diets, avoid, time, servings, basics, lang: i18n.language, set, signOut, refresh });
+  useEffect(() => { latest.current = { names, cuisine, diets, avoid, time, servings, basics, lang: i18n.language, set, signOut, refresh }; });
   useEffect(() => {
     let live = true;
     const { names: n, cuisine: cu, diets: di, avoid: av, time: ti, servings: sv, basics: ba, lang } = latest.current;
@@ -47,7 +47,8 @@ export default function Results() {
         if (!live) return;
         latest.current.set({ recipes: [] });
         if (e instanceof ServerRefusal && e.status === 401) { latest.current.signOut(); return; }
-        if (e instanceof ServerRefusal && e.status === 402) { router.replace('/unlock'); return; }
+        // No plan: refresh() asks Apple about a renewal first; if there is none, the plan screen takes over by itself.
+        if (e instanceof ServerRefusal && e.status === 402) latest.current.refresh();
         setFailed(e instanceof Offline ? 'offline' : e instanceof ServerRefusal && e.status === 429 ? 'limit' : 'error');
       })
       .finally(() => { if (live) setLoading(false); });

@@ -12,8 +12,6 @@
     "lead": "ログインして、",
     "poster": "料理をはじめよう。",
     "body": "保存したレシピとプランは、どのiPhoneでも使えます。",
-    "freeTitle": "最初の3回のスキャンは無料",
-    "freeBody": "まずはご自宅の冷蔵庫でお試しください。",
     "apple": "Appleで続ける",
     "google": "Googleで続ける",
     "legal": "続けることで、利用規約とプライバシーポリシーに同意したものとみなされます。スキャンした写真は、食材を認識するためにAIパートナーに送信されます。",
@@ -37,7 +35,6 @@
     "scanTitle": "冷蔵庫をスキャン",
     "scanBody": "写真を撮って、作れる料理をチェック。",
     "open": "カメラを開く",
-    "left_other": "無料スキャン 残り{{count}}回",
     "saved": "保存したレシピ",
     "savedCount_other": "お気に入り{{count}}件",
     "again": "もう一度作る",
@@ -179,7 +176,6 @@
     "report": "問題を報告"
   },
   "unlock": {
-    "lead": "無料スキャンを使い切りました。",
     "poster": "料理を続けよう。",
     "body": "料理の頻度に合うプランを選べます。広告なし。",
     "b1": "材料を入力してもスキャンは消費されません",
@@ -224,7 +220,6 @@
   "you": {
     "title": "マイページ",
     "plan": "プラン",
-    "free": "無料",
     "pro": "Pro",
     "language": "言語",
     "languageNote": "iPhoneの「設定」で変更できます",
@@ -234,16 +229,13 @@
     "subscription": "サブスクリプション",
     "proActive": "CookCan Pro",
     "proNote": "スキャンもレシピも無制限",
-    "scansUsed": "無料スキャン {{total}}回中{{used}}回使用",
     "upgrade": "Proにする",
-    "upgradeNote": "月額{{price}}から（年額でのお支払い）",
     "preferences": "環境設定",
     "privacyRow": "プライバシーポリシー",
     "termsRow": "利用規約",
     "legal": "このアプリについて",
     "signedIn": "ログイン中",
     "dangerZone": "アカウントの操作",
-    "scansLeft_other": "無料スキャン 残り{{count}}回",
     "monthLeft": "今月の残りスキャン数：{{n}}",
     "changePlan": "プランを変更",
     "manage": "管理・解約",
@@ -305,7 +297,7 @@
     "more": "1人増やす",
     "readyLead": "準備完了。",
     "readyPoster": "さあ、キッチンへ。",
-    "readyBody": "アカウントを作成して設定を保存し、冷蔵庫をスキャンしましょう。最初の3回は無料です。",
+    "readyBody": "アカウントを作成して設定を保存し、プランを選びましょう。",
     "readyCta": "アカウントを作成"
   },
   "avoid": {

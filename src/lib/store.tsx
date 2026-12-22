@@ -3,7 +3,7 @@ import { createContext, type ReactNode, use, useCallback, useEffect, useMemo, us
 import { AppState } from 'react-native';
 
 import { syncPlan } from './billing';
-import { FREE_SCANS, type Ingredient, type ListItem, monthKey, type Recipe, type TierKey, TIERS } from './data';
+import { type Ingredient, type ListItem, monthKey, type Recipe, type TierKey, TIERS } from './data';
 import { supabase } from './supabase';
 
 /** Choices that carry over from one cook to the next. */
@@ -85,12 +85,14 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     if (!supabase || !now.current.signedIn) return;
     const read = async () => {
       const { data } = await supabase!.rpc('my_usage');
-      if (data) setState((s) => ({ ...s, pro: !!data.pro, tier: data.tier ?? null, scansUsed: Number(data.scansUsed) || 0, month: monthKey() }));
-      return data as { pro: boolean; tier: TierKey | null } | null;
+      return data as { pro: boolean; tier: TierKey | null; scansUsed: number } | null;
     };
+    const keep = (d: Awaited<ReturnType<typeof read>>) => { if (d) setState((s) => ({ ...s, pro: !!d.pro, tier: d.tier ?? null, scansUsed: Number(d.scansUsed) || 0, month: monthKey() })); };
     try {
       const have = await read();
-      if (have && (await syncPlan(have.tier))) await read();
+      if (have?.pro) keep(have);
+      // A plan that looks over may simply have renewed. Ask Apple before believing it, because without a plan the whole app closes.
+      if (have) keep((await syncPlan(have.tier)) ? await read() : have);
     } catch { /* offline: what the phone remembers stands until the next try */ }
   }, []);
 
@@ -125,7 +127,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const value = useMemo<Store>(() => {
     // Paid plans count scans per calendar month: a new month starts the count again.
     const used = state.pro && state.month !== monthKey() ? 0 : state.scansUsed;
-    const cap = !state.pro ? FREE_SCANS : state.tier ? TIERS[state.tier].scans : null; // null = unlimited
+    const cap = !state.pro ? 0 : state.tier ? TIERS[state.tier].scans : null; // null = unlimited
     const scansLeft = cap === null ? Infinity : Math.max(0, cap - used);
     return {
       ...state, ready, scansUsed: used, scansLeft, canScan: scansLeft > 0, refresh,

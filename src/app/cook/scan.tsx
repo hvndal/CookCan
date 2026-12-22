@@ -94,7 +94,7 @@ function Sweep({ reduced }: { reduced: boolean }) {
 
 export default function Scan() {
   const { t, i18n } = useTranslation();
-  const { set, scansUsed, signOut } = useStore();
+  const { set, scansUsed, signOut, refresh } = useStore();
   const reduced = useReducedMotion();
   const typeIt = () => { set({ photo: null, ingredients: [], recipes: [] }); router.replace({ pathname: '/cook/fix', params: { from: 'scan' } }); };
   const cam = useRef<CameraView>(null);
@@ -158,7 +158,10 @@ export default function Scan() {
       working.current = false;
       if (!alive.current) return;
       setPhase('live'); setShot(null);
-      if (e instanceof ServerRefusal && e.status === 402) { if (e.usage) set(e.usage); router.replace('/unlock'); }
+      if (e instanceof ServerRefusal && e.status === 402) {
+        // Out of scans: offer a bigger plan. No plan: refresh() asks Apple about a renewal first; if there is none, the plan screen takes over by itself.
+        if (e.usage?.pro) { set(e.usage); router.replace('/unlock'); } else refresh();
+      }
       else if (e instanceof ServerRefusal && e.status === 401) signOut();
       else Alert.alert(e instanceof Offline ? t('common.offline') : e instanceof ServerRefusal && e.status === 429 ? t('results.limit') : t('common.failed'));
     }

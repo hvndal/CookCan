@@ -10,7 +10,7 @@ import { accessToken } from './supabase';
  */
 const API = process.env.EXPO_PUBLIC_API_URL || (Platform.OS === 'web' ? '' : null);
 
-/** The server said no for a reason the app should act on: 401 sign in again, 402 free scans used, 429 daily limit. */
+/** The server said no for a reason the app should act on: 401 sign in again, 402 no plan or this month’s scans used, 429 daily limit. */
 export class ServerRefusal extends Error {
   constructor(public status: number, public usage?: Usage) { super(`Server answered ${status}`); }
 }

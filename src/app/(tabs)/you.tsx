@@ -3,14 +3,15 @@ import { router } from 'expo-router';
 import { ChevronRight, CreditCard, FileText, Globe, LogOut, type LucideIcon, Mail, RotateCcw, ShieldCheck, ShoppingBasket, SlidersHorizontal, Sparkles, Trash2, UserRound } from 'lucide-react-native';
 import { type ReactNode, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Alert, type ColorValue, I18nManager, Linking, Platform, Pressable, ScrollView, View } from 'react-native';
+import { type ColorValue, I18nManager, Linking, Platform, Pressable, ScrollView, View } from 'react-native';
 
-import { loadPrices, manage, restore } from '@/lib/billing';
-import { FREE_SCANS, SUPPORT_EMAIL, TIERS } from '@/lib/data';
+import { manage } from '@/lib/billing';
+import { SUPPORT_EMAIL, TIERS } from '@/lib/data';
 import { useStore } from '@/lib/store';
+import { useErase } from '@/ui/erase';
 import { useSettled, YouSkeleton } from '@/ui/skeleton';
 import { supabase } from '@/lib/supabase';
-import { Button, Headline, Screen, Txt } from '@/ui/kit';
+import { Headline, Screen, Txt } from '@/ui/kit';
 import { c, s, shadow } from '@/ui/theme';
 
 type Tone = 'blush' | 'herb' | 'sand';
@@ -59,37 +60,21 @@ function Item({ Icon, tone = 'sand', label, note, value, onPress, last, danger, 
 
 export default function You() {
   const { t, i18n } = useTranslation();
-  const { pro, tier, signedIn, scansLeft, signOut, wipe, refresh, list } = useStore();
-  const [from, setFrom] = useState<string | null>(null);
+  const { tier, signedIn, scansLeft, signOut, list } = useStore();
   const [email, setEmail] = useState<string | null>(null);
   useEffect(() => {
     let live = true;
-    if (!pro) loadPrices().then((x) => { if (live && x) setFrom(x.cook.yearly.perMonth); });
     supabase?.auth.getSession().then(({ data }) => { if (live) setEmail(data.session?.user.email ?? null); }).catch(() => {});
     return () => { live = false; };
-  }, [pro, signedIn]);
-  const bringBack = async () => {
-    const out = await restore();
-    if (out === 'done') await refresh();
-    Alert.alert(t(out === 'done' ? 'unlock.restored' : out === 'none' ? 'unlock.nothing' : out === 'claimed' ? 'unlock.claimed' : 'unlock.notYetTitle'), out === 'unavailable' ? t('unlock.notYetBody') : undefined);
-  };
+  }, [signedIn]);
   /** The language's own name ("Deutsch"), not its tag; falls back to the tag where Intl.DisplayNames is missing. */
   const langName = (() => {
     try { const n = new Intl.DisplayNames([i18n.language], { type: 'language' }).of(i18n.language); return n ? n.charAt(0).toLocaleUpperCase(i18n.language) + n.slice(1) : i18n.language; }
     catch { return i18n.language; }
   })();
-  const used = Math.min(FREE_SCANS, FREE_SCANS - scansLeft);
   const left = list.filter((x) => !x.done).length;
   const settled = useSettled();
-  const erase = () => Alert.alert(t('you.delete'), t('you.deleteBody'), [
-    { text: t('common.cancel'), style: 'cancel' },
-    { text: t('you.delete'), style: 'destructive', onPress: async () => {
-      try {
-        const out = await supabase?.rpc('delete_account');
-        if (out?.error) Alert.alert(t('common.failed')); else wipe();
-      } catch { Alert.alert(t('common.failed')); }
-    } },
-  ]);
+  const erase = useErase();
   if (!settled) return (<Screen pad={false}><ScrollView scrollEnabled={false} contentContainerStyle={{ padding: s.xxl }}><YouSkeleton /></ScrollView></Screen>);
   return (
     <Screen pad={false}>
@@ -97,30 +82,9 @@ export default function You() {
         <Headline poster={t('you.title')} />
 
         <Group title={t('you.subscription')}>
-          {pro ? (
-            <>
-              <Item Icon={Sparkles} tone="herb" label={tier ? `CookCan ${TIERS[tier].name}` : t('you.proActive')} note={tier && TIERS[tier].scans !== null ? t('you.monthLeft', { n: scansLeft }) : t('unlock.unlimitedScans')} chevron={false} />
-              <Item Icon={RotateCcw} label={t('you.changePlan')} onPress={() => router.push('/unlock')} />
-              <Item Icon={CreditCard} label={t('you.manage')} onPress={manage} last />
-            </>
-          ) : (
-            <View style={{ padding: s.lg, gap: s.md }}>
-              <View style={{ flexDirection: 'row', alignItems: 'center', gap: s.md }}>
-                <View style={{ width: 32, height: 32, borderRadius: 9, backgroundColor: c.blush, alignItems: 'center', justifyContent: 'center' }}><Sparkles size={18} color={c.raspberry} strokeWidth={1.9} /></View>
-                <View style={{ flex: 1 }}>
-                  <Txt v="body">{t('you.free')}</Txt>
-                  <Txt v="caption" color={c.muted}>{t('you.scansLeft', { count: scansLeft })}</Txt>
-                </View>
-              </View>
-              <View accessible accessibilityRole="progressbar" accessibilityLabel={t('you.scansUsed', { used, total: FREE_SCANS })} accessibilityValue={{ min: 0, max: FREE_SCANS, now: used }}
-                style={{ height: 8, borderRadius: 4, backgroundColor: c.sand, overflow: 'hidden' }}>
-                <View style={{ width: `${(used / FREE_SCANS) * 100}%`, height: 8, borderRadius: 4, backgroundColor: c.raspberry }} />
-              </View>
-              {from ? <Txt v="caption" color={c.muted}>{t('you.upgradeNote', { price: from })}</Txt> : null}
-              <Button label={t('unlock.plans')} onPress={() => router.push('/unlock')} />
-              <Pressable accessibilityRole="button" onPress={bringBack} style={{ minHeight: 44, justifyContent: 'center' }}><Txt v="labelM" center color={c.muted}>{t('unlock.restore')}</Txt></Pressable>
-            </View>
-          )}
+          <Item Icon={Sparkles} tone="herb" label={tier ? `CookCan ${TIERS[tier].name}` : t('you.proActive')} note={tier && TIERS[tier].scans !== null ? t('you.monthLeft', { n: scansLeft }) : t('unlock.unlimitedScans')} chevron={false} />
+          <Item Icon={RotateCcw} label={t('you.changePlan')} onPress={() => router.push('/unlock')} />
+          <Item Icon={CreditCard} label={t('you.manage')} onPress={manage} last />
         </Group>
 
         <Group title={t('you.preferences')}>

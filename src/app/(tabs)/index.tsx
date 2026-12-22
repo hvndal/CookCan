@@ -23,7 +23,7 @@ const IDEAS = [
 
 export default function Home() {
   const { t } = useTranslation();
-  const { canScan, pro, tier, scansLeft, saved, savedRecipes, list, set } = useStore();
+  const { canScan, tier, scansLeft, saved, savedRecipes, list, set } = useStore();
   const rise = useRise();
   const press = usePress(0.98);
   /** Diet and cuisine first, then the camera, so the first thing after the photo is dinner. */
@@ -72,7 +72,7 @@ export default function Home() {
                 <Camera size={20} color={c.raspberry} strokeWidth={1.75} />
                 <Txt v="label" color={c.raspberry}>{t('home.open')}</Txt>
               </View>
-              {!pro ? <Txt v="caption" color="rgba(250,243,232,0.72)">{t('home.left', { count: scansLeft })}</Txt> : tier && Number.isFinite(scansLeft) ? <Txt v="caption" color="rgba(250,243,232,0.72)">{t('you.monthLeft', { n: scansLeft })}</Txt> : null}
+              {tier && Number.isFinite(scansLeft) ? <Txt v="caption" color="rgba(250,243,232,0.72)">{t('you.monthLeft', { n: scansLeft })}</Txt> : null}
             </View>
           </Pressable>
         </Animated.View>

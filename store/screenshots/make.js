@@ -17,7 +17,7 @@ async function screens(b, k) {
   // The iPhone's status bar takes the top 54 points; the browser has none, so the page is pushed down by that much.
   const top = (await b.newContext({ viewport: { width: 393, height: 822 }, locale: m.app, deviceScaleFactor: 3 }));
   const q = await top.newPage(); await x.close();
-  const store = (extra) => JSON.stringify({ signedIn: true, onboarded: true, cuisine: 'mediterranean', diets: ['vegetarian'], time: '30', ...extra });
+  const store = (extra) => JSON.stringify({ signedIn: true, onboarded: true, pro: true, tier: 'chef', cuisine: 'mediterranean', diets: ['vegetarian'], time: '30', ...extra });
   await q.goto('http://localhost:4173/legal/terms'); await q.evaluate((s) => localStorage.setItem('cookcan.v1', s), store({})); await q.goto('http://localhost:4173/');
   await q.waitForTimeout(900);
   const words = JSON.parse(fs.readFileSync(D + '/words.json'))[k], demo = words.slice(0, 4), oz = k === 'en-US';

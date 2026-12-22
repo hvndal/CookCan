@@ -9,7 +9,7 @@
       "en-US": {
         "title": "CookCan: Fridge Recipe Scanner",
         "subtitle": "Cook meals with what you have",
-        "description": "Take a photo of your fridge and see the dinners already inside it.\n\nCookCan names the food in your photo. You tap what you want to use, pick a cuisine and a time, and get dishes you can cook now, each with exact amounts and clear steps. If a dish is one ingredient short, it says which one.\n\n• One photo instead of typing a list. Typing works too, and never uses a scan.\n• Dishes you can make right now come first. No long shopping list.\n• 13 diets, including keto, carnivore, vegetarian, vegan, pescatarian, gluten-free, halal and kosher.\n• Leave out nuts, eggs, fish, shellfish, soy, sesame, pork or alcohol.\n• 11 cuisines, from Italian and Mexican to Thai and Korean.\n• Step-by-step cooking in large type, with timers built into the steps.\n• Change the servings and every amount changes with them.\n• Save the dishes you love. Add what is missing to your grocery list.\n• No ads.\n\nYour first 3 scans are free. After that, choose a plan by how often you cook: monthly, 6 months or yearly. Plans renew until you cancel in Settings. Recipes are written by AI, so always check labels if you have an allergy.\nTerms:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+        "description": "Take a photo of your fridge and see the dinners already inside it.\n\nCookCan names the food in your photo. You tap what you want to use, pick a cuisine and a time, and get dishes you can cook now, each with exact amounts and clear steps. If a dish is one ingredient short, it says which one.\n\n• One photo instead of typing a list. Typing works too, and never uses a scan.\n• Dishes you can make right now come first. No long shopping list.\n• 13 diets, including keto, carnivore, vegetarian, vegan, pescatarian, gluten-free, halal and kosher.\n• Leave out nuts, eggs, fish, shellfish, soy, sesame, pork or alcohol.\n• 11 cuisines, from Italian and Mexican to Thai and Korean.\n• Step-by-step cooking in large type, with timers built into the steps.\n• Change the servings and every amount changes with them.\n• Save the dishes you love. Add what is missing to your grocery list.\n• No ads.\n\nCookCan needs a paid plan. Choose one by how often you cook: monthly, 6 months or yearly. Plans renew until you cancel in Settings. Recipes are written by AI, so always check labels if you have an allergy.\nTerms:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
         "keywords": [
           "ingredients",
           "ai",
@@ -26,7 +26,7 @@
           "keto",
           "snap"
         ],
-        "promoText": "Take one photo of your fridge. CookCan names the food, then shows the dinners you can cook tonight with what is already there. Your first 3 scans are free.",
+        "promoText": "Take one photo of your fridge. CookCan names the food, then shows the dinners you can cook tonight with what is already there.",
         "releaseNotes": "The first version of CookCan. Scan your fridge and cook what you find.",
         "supportUrl": "https://REPLACE-WITH-YOUR-SITE",
         "privacyPolicyUrl": "https://REPLACE-WITH-YOUR-SITE/legal/privacy"
@@ -34,7 +34,7 @@
       "en-CA": {
         "title": "CookCan: Fridge to Supper",
         "subtitle": "Scan food, get recipe ideas",
-        "description": "Supper is already in your fridge. One photo shows you what it could be.\n\nCookCan names the food in your photo. Tap what you want to use up, choose a cuisine and a time, and get dishes you can cook now, with cups or grams, whichever your phone uses.\n\n• One photo instead of typing a list. Typing works too, and never uses a scan.\n• Use up what you bought before it goes to waste.\n• Dishes you can make right now come first. If one thing is missing, you see which.\n• 13 diets, including keto, carnivore, vegetarian, gluten-free, dairy-free and halal.\n• Leave out nuts, eggs, fish, shellfish, soy, sesame, pork or alcohol.\n• 11 cuisines for every craving.\n• Large, clear steps with timers built in.\n• Your favourites, saved. Your grocery list, one tap away.\n• In English and Canadian French. No ads.\n\nYour first 3 scans are free. After that, choose a plan by how often you cook: monthly, 6 months or yearly. Plans renew until you cancel in Settings. Recipes are written by AI, so always check labels if you have an allergy.\nTerms:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+        "description": "Supper is already in your fridge. One photo shows you what it could be.\n\nCookCan names the food in your photo. Tap what you want to use up, choose a cuisine and a time, and get dishes you can cook now, with cups or grams, whichever your phone uses.\n\n• One photo instead of typing a list. Typing works too, and never uses a scan.\n• Use up what you bought before it goes to waste.\n• Dishes you can make right now come first. If one thing is missing, you see which.\n• 13 diets, including keto, carnivore, vegetarian, gluten-free, dairy-free and halal.\n• Leave out nuts, eggs, fish, shellfish, soy, sesame, pork or alcohol.\n• 11 cuisines for every craving.\n• Large, clear steps with timers built in.\n• Your favourites, saved. Your grocery list, one tap away.\n• In English and Canadian French. No ads.\n\nCookCan needs a paid plan. Choose one by how often you cook: monthly, 6 months or yearly. Plans renew until you cancel in Settings. Recipes are written by AI, so always check labels if you have an allergy.\nTerms:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
         "keywords": [
           "ingredient",
           "pantry",
@@ -51,7 +51,7 @@
           "family",
           "keto"
         ],
-        "promoText": "Supper is already in your fridge. Take one photo, pick what to use, and cook it step by step. No extra trip to the grocery store. Your first 3 scans are free.",
+        "promoText": "Supper is already in your fridge. Take one photo, pick what to use, and cook it step by step. No extra trip to the grocery store.",
         "releaseNotes": "The first version of CookCan. Scan your fridge and cook what you find.",
         "supportUrl": "https://REPLACE-WITH-YOUR-SITE",
         "privacyPolicyUrl": "https://REPLACE-WITH-YOUR-SITE/legal/privacy"
@@ -59,7 +59,7 @@
       "en-GB": {
         "title": "CookCan: What Can I Cook?",
         "subtitle": "Fridge scan to recipe, by AI",
-        "description": "What’s for tea? Take one photo of your fridge and find out.\n\nCookCan names the food it sees. Tick what you want to use, choose a cuisine and a time, and get dishes you can cook now, in grams and Celsius, with clear steps. If a dish is one ingredient short, it tells you which.\n\n• One photo instead of typing a list. Typing works too, and never uses a scan.\n• Use up what’s in the fridge before it ends up in the bin.\n• Dishes you can make right now come first. No special trip to the shops.\n• 13 diets, including vegetarian, vegan, pescatarian, gluten-free, high-protein and halal.\n• Leave out nuts, eggs, fish, shellfish, soya, sesame, pork or alcohol.\n• 11 cuisines, so midweek never tastes the same twice.\n• Large, clear steps with timers built in.\n• Change the servings and every amount follows.\n• Save your favourites and keep a shopping list. No ads.\n\nYour first 3 scans are free. After that, choose a plan by how often you cook: monthly, 6 months or yearly. Plans renew until you cancel in Settings. Recipes are written by AI, so always check labels if you have an allergy.\nTerms:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+        "description": "What’s for tea? Take one photo of your fridge and find out.\n\nCookCan names the food it sees. Tick what you want to use, choose a cuisine and a time, and get dishes you can cook now, in grams and Celsius, with clear steps. If a dish is one ingredient short, it tells you which.\n\n• One photo instead of typing a list. Typing works too, and never uses a scan.\n• Use up what’s in the fridge before it ends up in the bin.\n• Dishes you can make right now come first. No special trip to the shops.\n• 13 diets, including vegetarian, vegan, pescatarian, gluten-free, high-protein and halal.\n• Leave out nuts, eggs, fish, shellfish, soya, sesame, pork or alcohol.\n• 11 cuisines, so midweek never tastes the same twice.\n• Large, clear steps with timers built in.\n• Change the servings and every amount follows.\n• Save your favourites and keep a shopping list. No ads.\n\nCookCan needs a paid plan. Choose one by how often you cook: monthly, 6 months or yearly. Plans renew until you cancel in Settings. Recipes are written by AI, so always check labels if you have an allergy.\nTerms:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
         "keywords": [
           "ingredients",
           "leftovers",
@@ -76,7 +76,7 @@
           "vegan",
           "cooking"
         ],
-        "promoText": "What’s for tea? Take one photo of your fridge and find out. CookCan turns what you’ve got in into proper dinners, step by step. Your first 3 scans are free.",
+        "promoText": "What’s for tea? Take one photo of your fridge and find out. CookCan turns what you’ve got in into proper dinners, step by step.",
         "releaseNotes": "The first version of CookCan. Scan your fridge and cook what you find.",
         "supportUrl": "https://REPLACE-WITH-YOUR-SITE",
         "privacyPolicyUrl": "https://REPLACE-WITH-YOUR-SITE/legal/privacy"
@@ -84,7 +84,7 @@
       "en-AU": {
         "title": "CookCan: Recipes From Fridge",
         "subtitle": "Snap, pick and cook tonight",
-        "description": "Dinner’s sorted. Take one photo of your fridge and cook what’s in it.\n\nCookCan names the food in your photo. Tap what you want to use, choose a cuisine and a time, and get dishes you can cook now, in grams and Celsius. If a dish is one ingredient short, it tells you which.\n\n• One photo instead of typing a list. Typing works too, and never uses a scan.\n• Dishes you can make right now come first. No extra trip to the shops.\n• 13 diets, including high-protein, carnivore, low-carb, vegetarian, gluten-free and halal.\n• Leave out nuts, eggs, fish, shellfish, soy, sesame, pork or alcohol.\n• 11 cuisines, from Greek and Thai to Mexican and Korean.\n• Large, clear steps with timers built in.\n• Change the servings and every amount follows.\n• Save your favourites and keep a shopping list. No ads.\n\nYour first 3 scans are free. After that, choose a plan by how often you cook: monthly, 6 months or yearly. Plans renew until you cancel in Settings. Recipes are written by AI, so always check labels if you have an allergy.\nTerms:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+        "description": "Dinner’s sorted. Take one photo of your fridge and cook what’s in it.\n\nCookCan names the food in your photo. Tap what you want to use, choose a cuisine and a time, and get dishes you can cook now, in grams and Celsius. If a dish is one ingredient short, it tells you which.\n\n• One photo instead of typing a list. Typing works too, and never uses a scan.\n• Dishes you can make right now come first. No extra trip to the shops.\n• 13 diets, including high-protein, carnivore, low-carb, vegetarian, gluten-free and halal.\n• Leave out nuts, eggs, fish, shellfish, soy, sesame, pork or alcohol.\n• 11 cuisines, from Greek and Thai to Mexican and Korean.\n• Large, clear steps with timers built in.\n• Change the servings and every amount follows.\n• Save your favourites and keep a shopping list. No ads.\n\nCookCan needs a paid plan. Choose one by how often you cook: monthly, 6 months or yearly. Plans renew until you cancel in Settings. Recipes are written by AI, so always check labels if you have an allergy.\nTerms:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
         "keywords": [
           "recipe",
           "meal",
@@ -99,7 +99,7 @@
           "vegetarian",
           "protein"
         ],
-        "promoText": "Dinner’s sorted. Take one photo of your fridge, pick what to use and cook it step by step, with no extra trip to the shops. Your first 3 scans are free.",
+        "promoText": "Dinner’s sorted. Take one photo of your fridge, pick what to use and cook it step by step, with no extra trip to the shops.",
         "releaseNotes": "The first version of CookCan. Scan your fridge and cook what you find.",
         "supportUrl": "https://REPLACE-WITH-YOUR-SITE",
         "privacyPolicyUrl": "https://REPLACE-WITH-YOUR-SITE/legal/privacy"
@@ -107,7 +107,7 @@
       "fr-FR": {
         "title": "CookCan : recettes du frigo",
         "subtitle": "Une photo et le dîner est prêt",
-        "description": "Photographie ton frigo et découvre les dîners qui s’y cachent.\n\nCookCan reconnaît les aliments sur la photo. Tu touches ceux à utiliser, tu choisis une cuisine et un temps, et tu obtiens des plats réalisables tout de suite, avec les quantités exactes et des étapes claires. S’il manque un ingrédient, il te dit lequel.\n\n• Une photo au lieu d’une liste à taper. Tu peux aussi écrire, sans utiliser de scan.\n• D’abord les plats que tu peux faire maintenant, sans passer au magasin.\n• Tes restes finissent dans l’assiette, pas à la poubelle.\n• 13 régimes, dont végétarien, végan, pescétarien, sans gluten, keto, carnivore, halal et casher.\n• Écarte noix, œufs, poisson, crustacés, soja, sésame, porc ou alcool.\n• 11 cuisines du monde.\n• Des étapes en grand, avec minuteurs intégrés.\n• Change le nombre de personnes, les quantités suivent.\n• Favoris et liste de courses. Sans publicité.\n\nTes 3 premiers scans sont offerts. Ensuite, choisis une formule selon ton rythme : 1 mois, 6 mois ou 1 an. L’abonnement se renouvelle jusqu’à son annulation dans Réglages. Les recettes sont rédigées par une IA : en cas d’allergie, vérifie toujours les étiquettes.\nConditions :\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+        "description": "Photographie ton frigo et découvre les dîners qui s’y cachent.\n\nCookCan reconnaît les aliments sur la photo. Tu touches ceux à utiliser, tu choisis une cuisine et un temps, et tu obtiens des plats réalisables tout de suite, avec les quantités exactes et des étapes claires. S’il manque un ingrédient, il te dit lequel.\n\n• Une photo au lieu d’une liste à taper. Tu peux aussi écrire, sans utiliser de scan.\n• D’abord les plats que tu peux faire maintenant, sans passer au magasin.\n• Tes restes finissent dans l’assiette, pas à la poubelle.\n• 13 régimes, dont végétarien, végan, pescétarien, sans gluten, keto, carnivore, halal et casher.\n• Écarte noix, œufs, poisson, crustacés, soja, sésame, porc ou alcool.\n• 11 cuisines du monde.\n• Des étapes en grand, avec minuteurs intégrés.\n• Change le nombre de personnes, les quantités suivent.\n• Favoris et liste de courses. Sans publicité.\n\nCookCan fonctionne avec un abonnement payant. Choisis une formule selon ton rythme : 1 mois, 6 mois ou 1 an. L’abonnement se renouvelle jusqu’à son annulation dans Réglages. Les recettes sont rédigées par une IA : en cas d’allergie, vérifie toujours les étiquettes.\nConditions :\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
         "keywords": [
           "recette",
           "ingrédients",
@@ -124,7 +124,7 @@
           "rapide",
           "régime"
         ],
-        "promoText": "Une photo de ton frigo suffit. CookCan reconnaît les aliments et propose les plats à cuisiner ce soir avec ce que tu as. Tes 3 premiers scans sont offerts.",
+        "promoText": "Une photo de ton frigo suffit. CookCan reconnaît les aliments et propose les plats à cuisiner ce soir avec ce que tu as.",
         "releaseNotes": "Première version de CookCan. Scanne ton frigo et cuisine ce qu’il contient.",
         "supportUrl": "https://REPLACE-WITH-YOUR-SITE",
         "privacyPolicyUrl": "https://REPLACE-WITH-YOUR-SITE/legal/privacy"
@@ -132,7 +132,7 @@
       "fr-CA": {
         "title": "CookCan : souper du frigo",
         "subtitle": "Recettes avec ce que tu as",
-        "description": "Le souper est déjà dans ton frigo. Une photo te montre quoi en faire.\n\nCookCan reconnaît les aliments sur la photo. Tu touches ceux à passer, tu choisis une cuisine et un temps, et tu obtiens des plats faisables tout de suite. S’il manque un ingrédient, il te dit lequel.\n\n• Une photo au lieu d’une liste à taper. Tu peux aussi écrire, sans utiliser de scan.\n• Passe tes restants avant qu’ils se perdent.\n• D’abord les plats que tu peux faire maintenant, sans détour à l’épicerie.\n• 13 régimes, dont végétarien, carnivore, sans gluten, sans produits laitiers, keto et halal.\n• Écarte noix, œufs, poisson, fruits de mer, soya, sésame, porc ou alcool.\n• 11 cuisines du monde.\n• Des étapes en gros caractères, avec minuteries intégrées.\n• Tes favoris et ta liste d’épicerie au même endroit.\n• En français d’ici et en anglais. Sans publicité.\n\nTes 3 premiers scans sont gratuits. Ensuite, choisis un forfait selon ton rythme : 1 mois, 6 mois ou 1 an. L’abonnement se renouvelle jusqu’à son annulation dans Réglages. Les recettes sont rédigées par une IA : en cas d’allergie, vérifie toujours les étiquettes.\nConditions :\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+        "description": "Le souper est déjà dans ton frigo. Une photo te montre quoi en faire.\n\nCookCan reconnaît les aliments sur la photo. Tu touches ceux à passer, tu choisis une cuisine et un temps, et tu obtiens des plats faisables tout de suite. S’il manque un ingrédient, il te dit lequel.\n\n• Une photo au lieu d’une liste à taper. Tu peux aussi écrire, sans utiliser de scan.\n• Passe tes restants avant qu’ils se perdent.\n• D’abord les plats que tu peux faire maintenant, sans détour à l’épicerie.\n• 13 régimes, dont végétarien, carnivore, sans gluten, sans produits laitiers, keto et halal.\n• Écarte noix, œufs, poisson, fruits de mer, soya, sésame, porc ou alcool.\n• 11 cuisines du monde.\n• Des étapes en gros caractères, avec minuteries intégrées.\n• Tes favoris et ta liste d’épicerie au même endroit.\n• En français d’ici et en anglais. Sans publicité.\n\nCookCan fonctionne avec un abonnement payant. Choisis un forfait selon ton rythme : 1 mois, 6 mois ou 1 an. L’abonnement se renouvelle jusqu’à son annulation dans Réglages. Les recettes sont rédigées par une IA : en cas d’allergie, vérifie toujours les étiquettes.\nConditions :\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
         "keywords": [
           "recette",
           "ingrédients",
@@ -148,7 +148,7 @@
           "rapide",
           "lunch"
         ],
-        "promoText": "Le souper est déjà dans ton frigo. Prends une photo, choisis quoi utiliser et cuisine étape par étape, sans détour à l’épicerie. Tes 3 premiers scans sont gratuits.",
+        "promoText": "Le souper est déjà dans ton frigo. Prends une photo, choisis quoi utiliser et cuisine étape par étape, sans détour à l’épicerie.",
         "releaseNotes": "Première version de CookCan. Scanne ton frigo et cuisine ce qu’il contient.",
         "supportUrl": "https://REPLACE-WITH-YOUR-SITE",
         "privacyPolicyUrl": "https://REPLACE-WITH-YOUR-SITE/legal/privacy"
@@ -156,7 +156,7 @@
       "de-DE": {
         "title": "CookCan: Kühlschrank Rezepte",
         "subtitle": "Foto machen, Gericht kochen",
-        "description": "Fotografiere deinen Kühlschrank und sieh, welche Gerichte schon drinstecken.\n\nCookCan erkennt die Lebensmittel auf dem Foto. Du tippst an, was weg soll, wählst Länderküche und Zeit und bekommst Gerichte, die du sofort kochen kannst, mit genauen Mengen und klaren Schritten. Fehlt eine Zutat, siehst du welche.\n\n• Ein Foto statt langer Eingabe. Tippen geht auch und verbraucht keinen Scan.\n• Zuerst kommen Gerichte, die du jetzt kochen kannst, ohne extra Einkauf.\n• Reste landen auf dem Teller statt im Müll.\n• 13 Ernährungsweisen, darunter vegetarisch, vegan, pescetarisch, glutenfrei, Keto, Carnivore, halal und koscher.\n• Lass Nüsse, Eier, Fisch, Meeresfrüchte, Soja, Sesam, Schwein oder Alkohol weg.\n• 11 Länderküchen.\n• Große, klare Schritte mit eingebauten Timern.\n• Personenzahl ändern, alle Mengen passen sich an.\n• Favoriten und Einkaufsliste. Keine Werbung.\n\nDie ersten 3 Scans sind gratis. Danach wählst du ein Abo, das zu dir passt: 1 Monat, 6 Monate oder 1 Jahr. Es verlängert sich, bis du es in den Einstellungen kündigst. Die Rezepte schreibt eine KI. Prüfe bei Allergien immer die Etiketten.\nNutzungsbedingungen:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+        "description": "Fotografiere deinen Kühlschrank und sieh, welche Gerichte schon drinstecken.\n\nCookCan erkennt die Lebensmittel auf dem Foto. Du tippst an, was weg soll, wählst Länderküche und Zeit und bekommst Gerichte, die du sofort kochen kannst, mit genauen Mengen und klaren Schritten. Fehlt eine Zutat, siehst du welche.\n\n• Ein Foto statt langer Eingabe. Tippen geht auch und verbraucht keinen Scan.\n• Zuerst kommen Gerichte, die du jetzt kochen kannst, ohne extra Einkauf.\n• Reste landen auf dem Teller statt im Müll.\n• 13 Ernährungsweisen, darunter vegetarisch, vegan, pescetarisch, glutenfrei, Keto, Carnivore, halal und koscher.\n• Lass Nüsse, Eier, Fisch, Meeresfrüchte, Soja, Sesam, Schwein oder Alkohol weg.\n• 11 Länderküchen.\n• Große, klare Schritte mit eingebauten Timern.\n• Personenzahl ändern, alle Mengen passen sich an.\n• Favoriten und Einkaufsliste. Keine Werbung.\n\nFür CookCan brauchst du ein kostenpflichtiges Abo. Wähle eins, das zu dir passt: 1 Monat, 6 Monate oder 1 Jahr. Es verlängert sich, bis du es in den Einstellungen kündigst. Die Rezepte schreibt eine KI. Prüfe bei Allergien immer die Etiketten.\nNutzungsbedingungen:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
         "keywords": [
           "ki",
           "zutaten",
@@ -171,7 +171,7 @@
           "gesund",
           "vegan"
         ],
-        "promoText": "Ein Foto vom Kühlschrank genügt. CookCan erkennt die Zutaten und zeigt, was du heute Abend daraus kochen kannst. Die ersten 3 Scans sind gratis.",
+        "promoText": "Ein Foto vom Kühlschrank genügt. CookCan erkennt die Zutaten und zeigt, was du heute Abend daraus kochen kannst.",
         "releaseNotes": "Die erste Version von CookCan. Scanne deinen Kühlschrank und koch, was drin ist.",
         "supportUrl": "https://REPLACE-WITH-YOUR-SITE",
         "privacyPolicyUrl": "https://REPLACE-WITH-YOUR-SITE/legal/privacy"
@@ -179,7 +179,7 @@
       "es-ES": {
         "title": "CookCan: recetas de tu nevera",
         "subtitle": "Una foto y la cena resuelta",
-        "description": "Haz una foto a tu nevera y descubre las cenas que ya tienes dentro.\n\nCookCan reconoce los alimentos de la foto. Tocas lo que quieres usar, eliges cocina y tiempo, y recibes platos que puedes preparar ya, con cantidades exactas y pasos claros. Si falta un ingrediente, te dice cuál.\n\n• Una foto en vez de escribir una lista. También puedes escribir, sin gastar escaneos.\n• Primero, los platos que puedes hacer ahora mismo, sin bajar al súper.\n• Las sobras acaban en el plato, no en la basura.\n• 13 dietas, como vegetariana, vegana, pescetariana, sin gluten, keto, carnívora, halal y kosher.\n• Quita frutos secos, huevo, pescado, marisco, soja, sésamo, cerdo o alcohol.\n• 11 cocinas del mundo.\n• Pasos en letra grande, con temporizadores.\n• Cambia los comensales y se ajustan las cantidades.\n• Favoritos y lista de la compra. Sin anuncios.\n\nLos 3 primeros escaneos son gratis. Después, elige un plan según lo que cocines: 1 mes, 6 meses o 1 año. Se renueva hasta que lo canceles en Ajustes. Las recetas las escribe una IA: si tienes alergias, revisa siempre las etiquetas.\nCondiciones:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+        "description": "Haz una foto a tu nevera y descubre las cenas que ya tienes dentro.\n\nCookCan reconoce los alimentos de la foto. Tocas lo que quieres usar, eliges cocina y tiempo, y recibes platos que puedes preparar ya, con cantidades exactas y pasos claros. Si falta un ingrediente, te dice cuál.\n\n• Una foto en vez de escribir una lista. También puedes escribir, sin gastar escaneos.\n• Primero, los platos que puedes hacer ahora mismo, sin bajar al súper.\n• Las sobras acaban en el plato, no en la basura.\n• 13 dietas, como vegetariana, vegana, pescetariana, sin gluten, keto, carnívora, halal y kosher.\n• Quita frutos secos, huevo, pescado, marisco, soja, sésamo, cerdo o alcohol.\n• 11 cocinas del mundo.\n• Pasos en letra grande, con temporizadores.\n• Cambia los comensales y se ajustan las cantidades.\n• Favoritos y lista de la compra. Sin anuncios.\n\nCookCan funciona con una suscripción de pago. Elige un plan según lo que cocines: 1 mes, 6 meses o 1 año. Se renueva hasta que lo canceles en Ajustes. Las recetas las escribe una IA: si tienes alergias, revisa siempre las etiquetas.\nCondiciones:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
         "keywords": [
           "cocina",
           "ingredientes",
@@ -196,7 +196,7 @@
           "sana",
           "vegana"
         ],
-        "promoText": "Haz una foto a tu nevera. CookCan reconoce los alimentos y te enseña qué puedes cocinar esta noche con lo que ya tienes. Los 3 primeros escaneos son gratis.",
+        "promoText": "Haz una foto a tu nevera. CookCan reconoce los alimentos y te enseña qué puedes cocinar esta noche con lo que ya tienes.",
         "releaseNotes": "La primera versión de CookCan. Escanea tu nevera y cocina lo que hay.",
         "supportUrl": "https://REPLACE-WITH-YOUR-SITE",
         "privacyPolicyUrl": "https://REPLACE-WITH-YOUR-SITE/legal/privacy"
@@ -204,7 +204,7 @@
       "es-MX": {
         "title": "CookCan: recetas con tu refri",
         "subtitle": "Una foto y sabes qué cocinar",
-        "description": "Tómale una foto a tu refri y descubre qué puedes cocinar hoy.\n\nCookCan reconoce la comida de la foto. Tocas lo que quieres usar, eliges cocina y tiempo, y recibes platillos que puedes preparar ya, con cantidades exactas y pasos claros. Si falta un ingrediente, te dice cuál.\n\n• Una foto en lugar de escribir una lista. También puedes escribir, sin gastar escaneos.\n• Primero, los platillos que puedes hacer ahora, sin ir al súper.\n• Aprovecha las sobras antes de que se echen a perder.\n• 13 dietas, como keto, carnívora, alta en proteína, vegetariana, vegana, sin gluten, halal y kosher.\n• Quita nueces, huevo, pescado, mariscos, soya, ajonjolí, cerdo o alcohol.\n• 11 cocinas del mundo.\n• Pasos en letra grande, con temporizadores.\n• Cambia las porciones y se ajustan las cantidades.\n• Favoritos y lista del súper. Sin anuncios.\n\nTus primeros 3 escaneos son gratis. Después, elige un plan según cuánto cocines: 1 mes, 6 meses o 1 año. Se renueva hasta que lo canceles en Configuración. Las recetas las escribe una IA: si tienes alergias, revisa siempre las etiquetas.\nTérminos:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+        "description": "Tómale una foto a tu refri y descubre qué puedes cocinar hoy.\n\nCookCan reconoce la comida de la foto. Tocas lo que quieres usar, eliges cocina y tiempo, y recibes platillos que puedes preparar ya, con cantidades exactas y pasos claros. Si falta un ingrediente, te dice cuál.\n\n• Una foto en lugar de escribir una lista. También puedes escribir, sin gastar escaneos.\n• Primero, los platillos que puedes hacer ahora, sin ir al súper.\n• Aprovecha las sobras antes de que se echen a perder.\n• 13 dietas, como keto, carnívora, alta en proteína, vegetariana, vegana, sin gluten, halal y kosher.\n• Quita nueces, huevo, pescado, mariscos, soya, ajonjolí, cerdo o alcohol.\n• 11 cocinas del mundo.\n• Pasos en letra grande, con temporizadores.\n• Cambia las porciones y se ajustan las cantidades.\n• Favoritos y lista del súper. Sin anuncios.\n\nCookCan funciona con una suscripción de pago. Elige un plan según cuánto cocines: 1 mes, 6 meses o 1 año. Se renueva hasta que lo canceles en Configuración. Las recetas las escribe una IA: si tienes alergias, revisa siempre las etiquetas.\nTérminos:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
         "keywords": [
           "ingredientes",
           "ia",
@@ -220,7 +220,7 @@
           "saludable",
           "keto"
         ],
-        "promoText": "Tómale una foto a tu refri. CookCan reconoce la comida y te dice qué puedes cocinar hoy con lo que ya tienes. Tus primeros 3 escaneos son gratis.",
+        "promoText": "Tómale una foto a tu refri. CookCan reconoce la comida y te dice qué puedes cocinar hoy con lo que ya tienes.",
         "releaseNotes": "La primera versión de CookCan. Escanea tu refri y cocina lo que hay.",
         "supportUrl": "https://REPLACE-WITH-YOUR-SITE",
         "privacyPolicyUrl": "https://REPLACE-WITH-YOUR-SITE/legal/privacy"
@@ -228,7 +228,7 @@
       "pt-BR": {
         "title": "CookCan: receitas da geladeira",
         "subtitle": "Tire a foto e veja o que fazer",
-        "description": "Tire uma foto da geladeira e veja os jantares que já estão lá dentro.\n\nO CookCan reconhece os alimentos da foto. Você toca no que quer usar, escolhe a culinária e o tempo, e recebe pratos para fazer agora, com medidas exatas e passos claros. Se faltar um ingrediente, ele diz qual.\n\n• Uma foto em vez de digitar uma lista. Digitar também funciona e não gasta scan.\n• Primeiro, os pratos que dá para fazer agora, sem ir ao mercado.\n• Aproveite as sobras antes que estraguem.\n• 13 dietas, como low carb, keto, carnívora, vegetariana, vegana, sem glúten, halal e kosher.\n• Tire castanhas, ovo, peixe, frutos do mar, soja, gergelim, porco ou álcool.\n• 11 culinárias do mundo.\n• Passos em letras grandes, com timer.\n• Mude as porções e as medidas se ajustam.\n• Favoritos e lista de compras. Sem anúncios.\n\nOs 3 primeiros scans são grátis. Depois, escolha um plano conforme o quanto você cozinha: 1 mês, 6 meses ou 1 ano. Ele se renova até você cancelar em Ajustes. As receitas são escritas por IA: se tiver alergia, confira sempre os rótulos.\nTermos:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+        "description": "Tire uma foto da geladeira e veja os jantares que já estão lá dentro.\n\nO CookCan reconhece os alimentos da foto. Você toca no que quer usar, escolhe a culinária e o tempo, e recebe pratos para fazer agora, com medidas exatas e passos claros. Se faltar um ingrediente, ele diz qual.\n\n• Uma foto em vez de digitar uma lista. Digitar também funciona e não gasta scan.\n• Primeiro, os pratos que dá para fazer agora, sem ir ao mercado.\n• Aproveite as sobras antes que estraguem.\n• 13 dietas, como low carb, keto, carnívora, vegetariana, vegana, sem glúten, halal e kosher.\n• Tire castanhas, ovo, peixe, frutos do mar, soja, gergelim, porco ou álcool.\n• 11 culinárias do mundo.\n• Passos em letras grandes, com timer.\n• Mude as porções e as medidas se ajustam.\n• Favoritos e lista de compras. Sem anúncios.\n\nO CookCan funciona com uma assinatura paga. Escolha um plano conforme o quanto você cozinha: 1 mês, 6 meses ou 1 ano. Ele se renova até você cancelar em Ajustes. As receitas são escritas por IA: se tiver alergia, confira sempre os rótulos.\nTermos:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
         "keywords": [
           "ingredientes",
           "ia",
@@ -244,7 +244,7 @@
           "saudavel",
           "fitness"
         ],
-        "promoText": "Tire uma foto da geladeira. O CookCan reconhece os alimentos e mostra o que dá para cozinhar hoje com o que você já tem. Os 3 primeiros scans são grátis.",
+        "promoText": "Tire uma foto da geladeira. O CookCan reconhece os alimentos e mostra o que dá para cozinhar hoje com o que você já tem.",
         "releaseNotes": "A primeira versão do CookCan. Escaneie a geladeira e cozinhe o que tem.",
         "supportUrl": "https://REPLACE-WITH-YOUR-SITE",
         "privacyPolicyUrl": "https://REPLACE-WITH-YOUR-SITE/legal/privacy"
@@ -252,7 +252,7 @@
       "pt-PT": {
         "title": "CookCan: Receitas Frigorífico",
         "subtitle": "Uma foto e jantar decidido",
-        "description": "Tira uma foto ao frigorífico e vê os jantares que já lá estão.\n\nA CookCan reconhece os alimentos da foto. Tocas no que queres usar, escolhes a cozinha e o tempo, e recebes pratos para fazer já, com quantidades exatas e passos claros. Se faltar um ingrediente, diz-te qual.\n\n• Uma foto em vez de escrever uma lista. Também podes escrever, sem gastar leituras.\n• Primeiro, os pratos que podes fazer agora, sem ir ao supermercado.\n• As sobras acabam no prato, não no lixo.\n• 13 dietas, como vegetariana, vegan, pescetariana, sem glúten, keto, carnívora, halal e kosher.\n• Retira frutos secos, ovo, peixe, marisco, soja, sésamo, porco ou álcool.\n• 11 cozinhas do mundo.\n• Passos em letra grande, com temporizadores.\n• Muda as doses e as quantidades ajustam-se.\n• Favoritos e lista de compras. Sem anúncios.\n\nAs 3 primeiras leituras são grátis. Depois, escolhe um plano conforme o que cozinhas: 1 mês, 6 meses ou 1 ano. Renova-se até cancelares nas Definições. As receitas são escritas por IA: se tiveres alergias, confirma sempre os rótulos.\nTermos:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+        "description": "Tira uma foto ao frigorífico e vê os jantares que já lá estão.\n\nA CookCan reconhece os alimentos da foto. Tocas no que queres usar, escolhes a cozinha e o tempo, e recebes pratos para fazer já, com quantidades exatas e passos claros. Se faltar um ingrediente, diz-te qual.\n\n• Uma foto em vez de escrever uma lista. Também podes escrever, sem gastar leituras.\n• Primeiro, os pratos que podes fazer agora, sem ir ao supermercado.\n• As sobras acabam no prato, não no lixo.\n• 13 dietas, como vegetariana, vegan, pescetariana, sem glúten, keto, carnívora, halal e kosher.\n• Retira frutos secos, ovo, peixe, marisco, soja, sésamo, porco ou álcool.\n• 11 cozinhas do mundo.\n• Passos em letra grande, com temporizadores.\n• Muda as doses e as quantidades ajustam-se.\n• Favoritos e lista de compras. Sem anúncios.\n\nA CookCan funciona com uma subscrição paga. Escolhe um plano conforme o que cozinhas: 1 mês, 6 meses ou 1 ano. Renova-se até cancelares nas Definições. As receitas são escritas por IA: se tiveres alergias, confirma sempre os rótulos.\nTermos:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
         "keywords": [
           "ingredientes",
           "ia",
@@ -267,7 +267,7 @@
           "rápida",
           "saudável"
         ],
-        "promoText": "Tira uma foto ao frigorífico. A CookCan reconhece os alimentos e mostra o que podes cozinhar hoje com o que já tens. As 3 primeiras leituras são grátis.",
+        "promoText": "Tira uma foto ao frigorífico. A CookCan reconhece os alimentos e mostra o que podes cozinhar hoje com o que já tens.",
         "releaseNotes": "A primeira versão da CookCan. Fotografa o frigorífico e cozinha o que tens.",
         "supportUrl": "https://REPLACE-WITH-YOUR-SITE",
         "privacyPolicyUrl": "https://REPLACE-WITH-YOUR-SITE/legal/privacy"
@@ -275,7 +275,7 @@
       "ja": {
         "title": "CookCan - 冷蔵庫を撮るだけの献立レシピ",
         "subtitle": "写真1枚で、あるもので作れる料理がわかる",
-        "description": "冷蔵庫を撮るだけで、今夜作れる料理がわかります。\n\n写真に写った食材をAIが見分けます。使いたいものを選び、料理のジャンルと時間を決めると、今すぐ作れるレシピが分量と手順つきで届きます。あと1つ足りないときは、何が必要かも表示します。\n\n• 食材を1つずつ入力する手間なし。入力もでき、スキャン回数は減りません。\n• 今あるもので作れる料理を先に表示。買い足しは最小限。\n• 余りがちな食材をおいしく使い切り。\n• 13の食事スタイルに対応。糖質オフ、ケト、カーニボア、高たんぱく、ベジタリアン、ヴィーガン、グルテンフリー、減塩など。\n• ナッツ、卵、魚、甲殻類・貝、大豆、ごま、豚肉、アルコールを除外可能。\n• 和食、韓国料理、イタリアンなど11ジャンル。\n• 大きな文字の手順とタイマーで、迷わず調理。\n• 人数を変えると分量も自動で調整。\n• お気に入り保存と買い物リスト。広告なし。\n\n最初の3回のスキャンは無料です。その後は料理の頻度に合わせて1か月、6か月、1年のプランから選べます。設定で解約するまで自動更新されます。レシピはAIが作成します。アレルギーのある方は必ず食品表示をご確認ください。\n利用規約：\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+        "description": "冷蔵庫を撮るだけで、今夜作れる料理がわかります。\n\n写真に写った食材をAIが見分けます。使いたいものを選び、料理のジャンルと時間を決めると、今すぐ作れるレシピが分量と手順つきで届きます。あと1つ足りないときは、何が必要かも表示します。\n\n• 食材を1つずつ入力する手間なし。入力もでき、スキャン回数は減りません。\n• 今あるもので作れる料理を先に表示。買い足しは最小限。\n• 余りがちな食材をおいしく使い切り。\n• 13の食事スタイルに対応。糖質オフ、ケト、カーニボア、高たんぱく、ベジタリアン、ヴィーガン、グルテンフリー、減塩など。\n• ナッツ、卵、魚、甲殻類・貝、大豆、ごま、豚肉、アルコールを除外可能。\n• 和食、韓国料理、イタリアンなど11ジャンル。\n• 大きな文字の手順とタイマーで、迷わず調理。\n• 人数を変えると分量も自動で調整。\n• お気に入り保存と買い物リスト。広告なし。\n\nご利用には有料プランへの登録が必要です。料理の頻度に合わせて1か月、6か月、1年のプランから選べます。設定で解約するまで自動更新されます。レシピはAIが作成します。アレルギーのある方は必ず食品表示をご確認ください。\n利用規約：\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
         "keywords": [
           "食材",
           "AI",
@@ -297,7 +297,7 @@
           "糖質制限",
           "高たんぱく"
         ],
-        "promoText": "冷蔵庫の写真を1枚撮るだけ。写っている食材をAIが見分けて、今あるもので作れる料理を提案します。最初の3回のスキャンは無料です。",
+        "promoText": "冷蔵庫の写真を1枚撮るだけ。写っている食材をAIが見分けて、今あるもので作れる料理を提案します。",
         "releaseNotes": "CookCanの最初のバージョンです。冷蔵庫を撮って、あるもので作りましょう。",
         "supportUrl": "https://REPLACE-WITH-YOUR-SITE",
         "privacyPolicyUrl": "https://REPLACE-WITH-YOUR-SITE/legal/privacy"
@@ -305,7 +305,7 @@
       "ko": {
         "title": "CookCan: 냉장고 파먹기 레시피",
         "subtitle": "사진 한 장으로 오늘 저녁 메뉴 추천",
-        "description": "냉장고를 찍으면 오늘 저녁에 만들 수 있는 요리가 보여요.\n\n사진 속 재료를 AI가 알아봐요. 쓰고 싶은 재료를 고르고 요리 종류와 시간을 정하면, 지금 바로 만들 수 있는 레시피를 정확한 분량과 쉬운 순서로 알려 드려요. 재료가 하나 부족하면 무엇인지도 알려 줘요.\n\n• 재료를 일일이 입력할 필요 없이 사진 한 장. 직접 입력해도 되고, 스캔 횟수는 줄지 않아요.\n• 지금 만들 수 있는 요리부터 보여 줘요. 장을 새로 볼 필요가 없어요.\n• 남은 재료를 버리지 않고 맛있게.\n• 13가지 식단: 저탄수, 키토, 카니보어, 고단백, 채식, 비건, 글루텐 프리, 저염 등.\n• 견과류, 달걀, 생선, 갑각류·조개, 콩, 참깨, 돼지고기, 술을 뺄 수 있어요.\n• 한식, 일식, 이탈리아 요리 등 11가지.\n• 큰 글씨 조리 순서와 타이머.\n• 인원을 바꾸면 분량도 바뀌어요.\n• 즐겨찾기와 장보기 목록. 광고 없음.\n\n처음 3번의 스캔은 무료예요. 그다음에는 요리하는 횟수에 맞춰 1개월, 6개월, 1년 요금제 중에서 고르세요. 설정에서 해지할 때까지 자동으로 갱신돼요. 레시피는 AI가 작성해요. 알레르기가 있다면 꼭 식품 표시를 확인하세요.\n이용 약관:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+        "description": "냉장고를 찍으면 오늘 저녁에 만들 수 있는 요리가 보여요.\n\n사진 속 재료를 AI가 알아봐요. 쓰고 싶은 재료를 고르고 요리 종류와 시간을 정하면, 지금 바로 만들 수 있는 레시피를 정확한 분량과 쉬운 순서로 알려 드려요. 재료가 하나 부족하면 무엇인지도 알려 줘요.\n\n• 재료를 일일이 입력할 필요 없이 사진 한 장. 직접 입력해도 되고, 스캔 횟수는 줄지 않아요.\n• 지금 만들 수 있는 요리부터 보여 줘요. 장을 새로 볼 필요가 없어요.\n• 남은 재료를 버리지 않고 맛있게.\n• 13가지 식단: 저탄수, 키토, 카니보어, 고단백, 채식, 비건, 글루텐 프리, 저염 등.\n• 견과류, 달걀, 생선, 갑각류·조개, 콩, 참깨, 돼지고기, 술을 뺄 수 있어요.\n• 한식, 일식, 이탈리아 요리 등 11가지.\n• 큰 글씨 조리 순서와 타이머.\n• 인원을 바꾸면 분량도 바뀌어요.\n• 즐겨찾기와 장보기 목록. 광고 없음.\n\nCookCan은 유료 구독이 필요해요. 요리하는 횟수에 맞춰 1개월, 6개월, 1년 요금제 중에서 고르세요. 설정에서 해지할 때까지 자동으로 갱신돼요. 레시피는 AI가 작성해요. 알레르기가 있다면 꼭 식품 표시를 확인하세요.\n이용 약관:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
         "keywords": [
           "재료",
           "요리",
@@ -327,7 +327,7 @@
           "장보기",
           "뭐먹지"
         ],
-        "promoText": "냉장고 사진 한 장이면 충분해요. AI가 재료를 알아보고, 지금 있는 재료로 만들 수 있는 요리를 알려 드려요. 처음 3번의 스캔은 무료예요.",
+        "promoText": "냉장고 사진 한 장이면 충분해요. AI가 재료를 알아보고, 지금 있는 재료로 만들 수 있는 요리를 알려 드려요.",
         "releaseNotes": "CookCan의 첫 버전이에요. 냉장고를 찍고 있는 재료로 요리해 보세요.",
         "supportUrl": "https://REPLACE-WITH-YOUR-SITE",
         "privacyPolicyUrl": "https://REPLACE-WITH-YOUR-SITE/legal/privacy"
@@ -335,7 +335,7 @@
       "nl-NL": {
         "title": "CookCan: koelkast recepten",
         "subtitle": "Maak een foto, kook je eten",
-        "description": "Maak een foto van je koelkast en zie welke maaltijden er al in liggen.\n\nCookCan herkent het eten op de foto. Je tikt aan wat je wilt gebruiken, kiest een keuken en een tijd, en krijgt gerechten die je nu kunt maken, met precieze hoeveelheden en duidelijke stappen. Mist er één ingrediënt, dan zie je welk.\n\n• Eén foto in plaats van een lijst typen. Typen kan ook en kost geen scan.\n• Eerst de gerechten die je nu kunt maken, zonder extra boodschappen.\n• Restjes op je bord in plaats van in de prullenbak.\n• 13 diëten, zoals vegetarisch, veganistisch, pescotarisch, glutenvrij, keto, carnivoor, halal en koosjer.\n• Laat noten, ei, vis, schaaldieren, soja, sesam, varkensvlees of alcohol weg.\n• 11 wereldkeukens.\n• Grote, duidelijke stappen met timers.\n• Pas het aantal personen aan en de hoeveelheden volgen.\n• Favorieten en een boodschappenlijst. Geen reclame.\n\nDe eerste 3 scans zijn gratis. Daarna kies je een abonnement dat bij je past: 1 maand, 6 maanden of 1 jaar. Het wordt verlengd tot je opzegt in Instellingen. De recepten worden geschreven door AI. Controleer bij een allergie altijd het etiket.\nVoorwaarden:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+        "description": "Maak een foto van je koelkast en zie welke maaltijden er al in liggen.\n\nCookCan herkent het eten op de foto. Je tikt aan wat je wilt gebruiken, kiest een keuken en een tijd, en krijgt gerechten die je nu kunt maken, met precieze hoeveelheden en duidelijke stappen. Mist er één ingrediënt, dan zie je welk.\n\n• Eén foto in plaats van een lijst typen. Typen kan ook en kost geen scan.\n• Eerst de gerechten die je nu kunt maken, zonder extra boodschappen.\n• Restjes op je bord in plaats van in de prullenbak.\n• 13 diëten, zoals vegetarisch, veganistisch, pescotarisch, glutenvrij, keto, carnivoor, halal en koosjer.\n• Laat noten, ei, vis, schaaldieren, soja, sesam, varkensvlees of alcohol weg.\n• 11 wereldkeukens.\n• Grote, duidelijke stappen met timers.\n• Pas het aantal personen aan en de hoeveelheden volgen.\n• Favorieten en een boodschappenlijst. Geen reclame.\n\nVoor CookCan heb je een betaald abonnement nodig. Kies er een dat bij je past: 1 maand, 6 maanden of 1 jaar. Het wordt verlengd tot je opzegt in Instellingen. De recepten worden geschreven door AI. Controleer bij een allergie altijd het etiket.\nVoorwaarden:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
         "keywords": [
           "recept",
           "ingrediënten",
@@ -350,7 +350,7 @@
           "gezond",
           "snel"
         ],
-        "promoText": "Eén foto van je koelkast is genoeg. CookCan herkent het eten en laat zien wat je vanavond kunt koken met wat je al hebt. De eerste 3 scans zijn gratis.",
+        "promoText": "Eén foto van je koelkast is genoeg. CookCan herkent het eten en laat zien wat je vanavond kunt koken met wat je al hebt.",
         "releaseNotes": "De eerste versie van CookCan. Scan je koelkast en kook wat erin ligt.",
         "supportUrl": "https://REPLACE-WITH-YOUR-SITE",
         "privacyPolicyUrl": "https://REPLACE-WITH-YOUR-SITE/legal/privacy"
@@ -358,7 +358,7 @@
       "sv": {
         "title": "CookCan: recept från kylskåpet",
         "subtitle": "Fota kylen, laga middag ikväll",
-        "description": "Fota kylen och se vilka middagar som redan finns där.\n\nCookCan känner igen maten på bilden. Du trycker på det du vill använda, väljer kök och tid, och får rätter du kan laga nu, med exakta mått och tydliga steg. Saknas en ingrediens ser du vilken.\n\n• Ett foto i stället för att skriva en lista. Du kan också skriva, utan att använda en skanning.\n• Först rätter du kan laga nu, utan att gå till affären.\n• Resterna hamnar på tallriken, inte i soporna.\n• 13 kosthållningar, bland annat vegetariskt, veganskt, pescetariskt, glutenfritt, keto, karnivor, halal och kosher.\n• Välj bort nötter, ägg, fisk, skaldjur, soja, sesam, fläsk eller alkohol.\n• 11 kök från hela världen.\n• Stora, tydliga steg med timer.\n• Ändra antal portioner så följer måtten med.\n• Favoriter och inköpslista. Ingen reklam.\n\nDe första 3 skanningarna är gratis. Sedan väljer du ett abonnemang efter hur ofta du lagar mat: 1 månad, 6 månader eller 1 år. Det förnyas tills du säger upp det i Inställningar. Recepten skrivs av AI. Läs alltid innehållsförteckningen om du har en allergi.\nVillkor:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+        "description": "Fota kylen och se vilka middagar som redan finns där.\n\nCookCan känner igen maten på bilden. Du trycker på det du vill använda, väljer kök och tid, och får rätter du kan laga nu, med exakta mått och tydliga steg. Saknas en ingrediens ser du vilken.\n\n• Ett foto i stället för att skriva en lista. Du kan också skriva, utan att använda en skanning.\n• Först rätter du kan laga nu, utan att gå till affären.\n• Resterna hamnar på tallriken, inte i soporna.\n• 13 kosthållningar, bland annat vegetariskt, veganskt, pescetariskt, glutenfritt, keto, karnivor, halal och kosher.\n• Välj bort nötter, ägg, fisk, skaldjur, soja, sesam, fläsk eller alkohol.\n• 11 kök från hela världen.\n• Stora, tydliga steg med timer.\n• Ändra antal portioner så följer måtten med.\n• Favoriter och inköpslista. Ingen reklam.\n\nCookCan kräver ett betalt abonnemang. Välj ett efter hur ofta du lagar mat: 1 månad, 6 månader eller 1 år. Det förnyas tills du säger upp det i Inställningar. Recepten skrivs av AI. Läs alltid innehållsförteckningen om du har en allergi.\nVillkor:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
         "keywords": [
           "ingredienser",
           "ai",
@@ -373,7 +373,7 @@
           "vegetarisk",
           "matsvinn"
         ],
-        "promoText": "Ett foto av kylen räcker. CookCan känner igen maten och visar vad du kan laga ikväll av det du redan har. De första 3 skanningarna är gratis.",
+        "promoText": "Ett foto av kylen räcker. CookCan känner igen maten och visar vad du kan laga ikväll av det du redan har.",
         "releaseNotes": "Den första versionen av CookCan. Skanna kylen och laga det du hittar.",
         "supportUrl": "https://REPLACE-WITH-YOUR-SITE",
         "privacyPolicyUrl": "https://REPLACE-WITH-YOUR-SITE/legal/privacy"
@@ -381,7 +381,7 @@
       "da": {
         "title": "CookCan: Køleskab til opskrift",
         "subtitle": "Tag et foto, lav aftensmad",
-        "description": "Tag et foto af køleskabet, og se den aftensmad, der allerede er i det.\n\nCookCan genkender maden på billedet. Du trykker på det, du vil bruge, vælger køkken og tid og får retter, du kan lave nu, med præcise mængder og tydelige trin. Mangler der én ingrediens, kan du se hvilken.\n\n• Ét foto i stedet for at skrive en liste. Du kan også skrive, og det bruger ingen scanning.\n• Først de retter, du kan lave nu, uden en ekstra tur i butikken.\n• Resterne ender på tallerkenen, ikke i skraldespanden.\n• 13 kostformer, blandt andet vegetarisk, vegansk, pescetarisk, glutenfri, keto, karnivor, halal og kosher.\n• Udelad nødder, æg, fisk, skaldyr, soja, sesam, svinekød eller alkohol.\n• 11 køkkener fra hele verden.\n• Store, tydelige trin med timer.\n• Skift antal personer, så følger mængderne med.\n• Favoritter og indkøbsliste. Ingen reklamer.\n\nDe første 3 scanninger er gratis. Derefter vælger du et abonnement efter, hvor ofte du laver mad: 1 måned, 6 måneder eller 1 år. Det fornyes, indtil du opsiger det i Indstillinger. Opskrifterne er skrevet af AI. Læs altid varedeklarationen, hvis du har allergi.\nVilkår:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+        "description": "Tag et foto af køleskabet, og se den aftensmad, der allerede er i det.\n\nCookCan genkender maden på billedet. Du trykker på det, du vil bruge, vælger køkken og tid og får retter, du kan lave nu, med præcise mængder og tydelige trin. Mangler der én ingrediens, kan du se hvilken.\n\n• Ét foto i stedet for at skrive en liste. Du kan også skrive, og det bruger ingen scanning.\n• Først de retter, du kan lave nu, uden en ekstra tur i butikken.\n• Resterne ender på tallerkenen, ikke i skraldespanden.\n• 13 kostformer, blandt andet vegetarisk, vegansk, pescetarisk, glutenfri, keto, karnivor, halal og kosher.\n• Udelad nødder, æg, fisk, skaldyr, soja, sesam, svinekød eller alkohol.\n• 11 køkkener fra hele verden.\n• Store, tydelige trin med timer.\n• Skift antal personer, så følger mængderne med.\n• Favoritter og indkøbsliste. Ingen reklamer.\n\nCookCan kræver et betalt abonnement. Vælg et efter, hvor ofte du laver mad: 1 måned, 6 måneder eller 1 år. Det fornyes, indtil du opsiger det i Indstillinger. Opskrifterne er skrevet af AI. Læs altid varedeklarationen, hvis du har allergi.\nVilkår:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
         "keywords": [
           "opskrifter",
           "ingredienser",
@@ -397,7 +397,7 @@
           "nem",
           "hurtig"
         ],
-        "promoText": "Ét foto af køleskabet er nok. CookCan genkender maden og viser, hvad du kan lave i aften af det, du allerede har. De første 3 scanninger er gratis.",
+        "promoText": "Ét foto af køleskabet er nok. CookCan genkender maden og viser, hvad du kan lave i aften af det, du allerede har.",
         "releaseNotes": "Den første version af CookCan. Scan køleskabet, og lav det, du finder.",
         "supportUrl": "https://REPLACE-WITH-YOUR-SITE",
         "privacyPolicyUrl": "https://REPLACE-WITH-YOUR-SITE/legal/privacy"
@@ -405,7 +405,7 @@
       "no": {
         "title": "CookCan: Kjøleskap-oppskrifter",
         "subtitle": "Ta bilde og lag middag i kveld",
-        "description": "Ta bilde av kjøleskapet og se middagene som allerede ligger der.\n\nCookCan kjenner igjen maten på bildet. Du trykker på det du vil bruke, velger kjøkken og tid, og får retter du kan lage nå, med nøyaktige mengder og tydelige trinn. Mangler én ingrediens, ser du hvilken.\n\n• Ett bilde i stedet for å skrive en liste. Du kan også skrive, og det bruker ingen skanning.\n• Først rettene du kan lage nå, uten en ekstra tur på butikken.\n• Restene havner på tallerkenen, ikke i søpla.\n• 13 kosthold, blant annet vegetarisk, vegansk, pescetarisk, glutenfritt, keto, karnivor, halal og kosher.\n• Utelat nøtter, egg, fisk, skalldyr, soya, sesam, svin eller alkohol.\n• 11 kjøkken fra hele verden.\n• Store, tydelige trinn med tidtaker.\n• Endre antall porsjoner, så følger mengdene med.\n• Favoritter og handleliste. Ingen reklame.\n\nDe første 3 skanningene er gratis. Deretter velger du et abonnement etter hvor ofte du lager mat: 1 måned, 6 måneder eller 1 år. Det fornyes til du sier det opp i Innstillinger. Oppskriftene er skrevet av AI. Les alltid innholdslisten hvis du har allergi.\nVilkår:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+        "description": "Ta bilde av kjøleskapet og se middagene som allerede ligger der.\n\nCookCan kjenner igjen maten på bildet. Du trykker på det du vil bruke, velger kjøkken og tid, og får retter du kan lage nå, med nøyaktige mengder og tydelige trinn. Mangler én ingrediens, ser du hvilken.\n\n• Ett bilde i stedet for å skrive en liste. Du kan også skrive, og det bruker ingen skanning.\n• Først rettene du kan lage nå, uten en ekstra tur på butikken.\n• Restene havner på tallerkenen, ikke i søpla.\n• 13 kosthold, blant annet vegetarisk, vegansk, pescetarisk, glutenfritt, keto, karnivor, halal og kosher.\n• Utelat nøtter, egg, fisk, skalldyr, soya, sesam, svin eller alkohol.\n• 11 kjøkken fra hele verden.\n• Store, tydelige trinn med tidtaker.\n• Endre antall porsjoner, så følger mengdene med.\n• Favoritter og handleliste. Ingen reklame.\n\nCookCan krever et betalt abonnement. Velg et etter hvor ofte du lager mat: 1 måned, 6 måneder eller 1 år. Det fornyes til du sier det opp i Innstillinger. Oppskriftene er skrevet av AI. Les alltid innholdslisten hvis du har allergi.\nVilkår:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
         "keywords": [
           "oppskrift",
           "ingredienser",
@@ -422,7 +422,7 @@
           "rask",
           "keto"
         ],
-        "promoText": "Ett bilde av kjøleskapet er nok. CookCan kjenner igjen maten og viser hva du kan lage i kveld av det du allerede har. De første 3 skanningene er gratis.",
+        "promoText": "Ett bilde av kjøleskapet er nok. CookCan kjenner igjen maten og viser hva du kan lage i kveld av det du allerede har.",
         "releaseNotes": "Den første versjonen av CookCan. Skann kjøleskapet og lag det du finner.",
         "supportUrl": "https://REPLACE-WITH-YOUR-SITE",
         "privacyPolicyUrl": "https://REPLACE-WITH-YOUR-SITE/legal/privacy"

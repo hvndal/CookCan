@@ -4,7 +4,6 @@
     "body": "Toma una foto de lo que tienes. Encontramos los platillos que se esconden ahí."
   },
   "auth": {
-    "freeBody": "Pruébalo con tu propio refri antes de pagar.",
     "sent": "Ingresa el código de 6 dígitos que te enviamos a {{email}}.",
     "emailInvalid": "Ingresa un correo electrónico válido, como nombre@example.com.",
     "codeWrong": "El código es incorrecto o ya venció. Revísalo o pide otro.",
@@ -83,8 +82,7 @@
     "done": "Listo"
   },
   "onb": {
-    "how1": "Toma una foto de tu refri",
-    "readyBody": "Crea tu cuenta para guardar tus preferencias y escanea tu refri. Tus 3 primeros escaneos son gratis."
+    "how1": "Toma una foto de tu refri"
   },
   "list": {
     "title": "Lista del súper",

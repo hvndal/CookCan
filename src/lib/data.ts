@@ -1,4 +1,3 @@
-export const FREE_SCANS = 3;
 /** Subscription tiers. `scans` is per month (null = unlimited, still behind the server's daily fair-use ceiling). Names are brand names, not translated. */
 export const TIERS = {
   cook: { name: 'Cook', scans: 20 },
