@@ -69,7 +69,8 @@
     "lead": "O que te",
     "poster": "apetece hoje?",
     "cuisine": "Cozinha",
-    "go": "Mostrar o que posso fazer"
+    "go": "Mostrar o que posso fazer",
+    "without": "Sem: {{list}}"
   },
   "cuisine": {
     "surprise": "Surpreende-me",

@@ -28,7 +28,7 @@ export default function Fix() {
           <Row gap={s.sm} style={{ backgroundColor: c.surface, borderRadius: r.xl, paddingStart: s.lg, paddingEnd: s.sm, minHeight: 56, ...shadow.card }}>
             <Search size={20} color={c.muted} />
             <TextInput value={text} onChangeText={setText} onSubmitEditing={add} submitBehavior="submit" placeholder={t('fix.placeholder')} placeholderTextColor={c.muted} returnKeyType="done" autoFocus
-              style={{ flex: 1, fontSize: 17, color: c.ink, paddingVertical: s.md }} accessibilityLabel={t('fix.placeholder')} />
+              style={{ flex: 1, minWidth: 0, fontSize: 17, color: c.ink, paddingVertical: s.md }} accessibilityLabel={t('fix.placeholder')} />
             <IconBtn label={t('pick.add')} onPress={add}><Plus size={22} color={c.raspberry} /></IconBtn>
           </Row>
           {ingredients.length ? <View style={{ gap: s.md }}>
@@ -41,7 +41,7 @@ export default function Fix() {
             </View>
           </View> : null}
         </ScrollView>
-        <View style={{ padding: s.xxl, paddingTop: s.md }}><Button label={t(typed ? 'pick.next' : 'fix.done')} disabled={typed && !ingredients.some((i) => i.selected)} onPress={() => (typed ? router.replace('/cook/pick') : router.back())} /></View>
+        <View style={{ padding: s.xxl, paddingTop: s.md }}><Button label={t(typed ? 'pick.next' : 'fix.done')} disabled={typed && ingredients.length < 3} onPress={() => (typed ? router.replace('/cook/mood') : router.back())} /></View>
       </KeyboardAvoidingView>
     </Screen>
   );

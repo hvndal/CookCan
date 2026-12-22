@@ -117,14 +117,14 @@ export default function You() {
                 <View style={{ width: `${(used / FREE_SCANS) * 100}%`, height: 8, borderRadius: 4, backgroundColor: c.raspberry }} />
               </View>
               {from ? <Txt v="caption" color={c.muted}>{t('you.upgradeNote', { price: from })}</Txt> : null}
-              <Button label={t('you.upgrade')} onPress={() => router.push('/unlock')} />
+              <Button label={t('unlock.plans')} onPress={() => router.push('/unlock')} />
               <Pressable accessibilityRole="button" onPress={bringBack} style={{ minHeight: 44, justifyContent: 'center' }}><Txt v="labelM" center color={c.muted}>{t('unlock.restore')}</Txt></Pressable>
             </View>
           )}
         </Group>
 
         <Group title={t('you.preferences')}>
-          <Item Icon={SlidersHorizontal} tone="herb" label={t('you.preferences')} note={t('you.usual')} onPress={() => router.push('/preferences')} />
+          <Item Icon={SlidersHorizontal} tone="herb" label={t('you.usual')} onPress={() => router.push('/preferences')} />
           <Item Icon={ShoppingBasket} tone="blush" label={t('list.title')} value={left ? String(left) : undefined} onPress={() => router.push('/list')} last />
         </Group>
 

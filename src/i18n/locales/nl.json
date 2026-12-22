@@ -121,7 +121,8 @@
     "go": "Laat zien wat ik kan maken",
     "min": "{{n}} min",
     "any": "Maakt niet uit",
-    "summaryHint": "Je keuze: {{summary}}"
+    "summaryHint": "Je keuze: {{summary}}",
+    "without": "Zonder: {{list}}"
   },
   "cuisine": {
     "surprise": "Verras me",

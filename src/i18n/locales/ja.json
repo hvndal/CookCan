@@ -114,7 +114,8 @@
     "go": "作れる料理を見る",
     "min": "{{n}}分",
     "any": "指定なし",
-    "summaryHint": "選択中：{{summary}}"
+    "summaryHint": "選択中：{{summary}}",
+    "without": "除外：{{list}}"
   },
   "cuisine": {
     "surprise": "おまかせ",

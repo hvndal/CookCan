@@ -128,7 +128,8 @@
     "go": "Enséñame qué puedo preparar",
     "min": "{{n}} min",
     "any": "Cualquiera",
-    "summaryHint": "Tu selección: {{summary}}"
+    "summaryHint": "Tu selección: {{summary}}",
+    "without": "Sin: {{list}}"
   },
   "cuisine": {
     "surprise": "Sorpréndeme",

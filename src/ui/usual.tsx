@@ -1,39 +1,68 @@
+import * as Haptics from 'expo-haptics';
 import { Minus, Plus } from 'lucide-react-native';
+import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { ScrollView } from 'react-native';
+import { Platform, Pressable, ScrollView } from 'react-native';
+import Animated from 'react-native-reanimated';
 
 import { AVOIDS, CUISINE_PHOTOS, CUISINES, DIETS, TIMES } from '@/lib/data';
 import { useStore } from '@/lib/store';
 
 import { Chip, CuisineCard, IconBtn, Row, Segmented, Txt } from './kit';
+import { usePress } from './motion';
 import { c, f, s, shadow } from './theme';
 
 /** The controls for someone's usual cook. Onboarding shows them one step at a time, Preferences shows them all, and Mood reuses the stepper. */
-export function DietChips({ none }: { none?: boolean }) {
+const DIET_ART: Record<string, string> = { none: '🍽️', keto: '🥑', vegetarian: '🥕', vegan: '🌱', glutenFree: '🌾', dairyFree: '🥛', highProtein: '🍗', lowCarb: '🥦', halal: '🌙' };
+const AVOID_ART: Record<string, string> = { none: '👍', nuts: '🥜', eggs: '🥚', fish: '🐟', shellfish: '🦐', soy: '🫘', sesame: '🥯', pork: '🥓', alcohol: '🍷' };
+
+/** A picture tile, two to a row: easier to scan than a cloud of chips, and big enough to hit with a wet thumb. `struck` marks things being left out. */
+function Tile({ art, label, on, struck, onPress }: { art: string; label: string; on: boolean; struck?: boolean; onPress: () => void }) {
+  const p = usePress(0.96);
+  return (
+    <Animated.View style={[p.style, on ? shadow.card : shadow.soft, { width: '47.8%', borderRadius: 22, backgroundColor: c.surface }]}>
+      <Pressable accessibilityRole="checkbox" accessibilityLabel={label} accessibilityState={{ checked: on }} onPress={() => { if (Platform.OS === 'ios') Haptics.selectionAsync().catch(() => {}); onPress(); }} onPressIn={p.onPressIn} onPressOut={p.onPressOut}
+        style={{ flexDirection: 'row', alignItems: 'center', gap: s.md, minHeight: 72, paddingVertical: s.md, paddingHorizontal: s.md, borderRadius: 22, borderWidth: 2, borderColor: on ? c.raspberry : 'transparent', backgroundColor: on ? c.blush : 'transparent' }}>
+        <Txt allowFontScaling={false} style={{ fontSize: 28, lineHeight: 36, opacity: on && struck ? 0.45 : 1 }}>{art}</Txt>
+        <Txt v="labelM" style={{ flex: 1, fontWeight: on ? '600' : '500', textDecorationLine: on && struck ? 'line-through' : 'none' }}>{label}</Txt>
+      </Pressable>
+    </Animated.View>
+  );
+}
+const flip = (list: string[], k: string) => (list.includes(k) ? list.filter((x) => x !== k) : [...list, k]);
+export function DietTiles() {
   const { t } = useTranslation();
   const { diets, set } = useStore();
   return (
-    <Row wrap gap={s.sm + 2}>
-      {none ? <Chip label={t('onb.anything')} selected={!diets.length} onPress={() => set({ diets: [] })} /> : null}
-      {DIETS.map((k) => <Chip key={k} label={t(`diet.${k}`)} selected={diets.includes(k)} onPress={() => set({ diets: diets.includes(k) ? diets.filter((x) => x !== k) : [...diets, k] })} />)}
+    <Row wrap gap={12} style={{ justifyContent: 'space-between' }}>
+      <Tile art={DIET_ART.none} label={t('onb.anything')} on={!diets.length} onPress={() => set({ diets: [] })} />
+      {DIETS.map((k) => <Tile key={k} art={DIET_ART[k]} label={t(`diet.${k}`)} on={diets.includes(k)} onPress={() => set({ diets: flip(diets, k) })} />)}
     </Row>
   );
 }
-export function AvoidChips({ none }: { none?: boolean }) {
+export function AvoidTiles() {
   const { t } = useTranslation();
   const { avoid, set } = useStore();
   return (
-    <Row wrap gap={s.sm + 2}>
-      {none ? <Chip label={t('onb.nothing')} selected={!avoid.length} onPress={() => set({ avoid: [] })} /> : null}
-      {AVOIDS.map((k) => <Chip key={k} label={t(`avoid.${k}`)} selected={avoid.includes(k)} onPress={() => set({ avoid: avoid.includes(k) ? avoid.filter((x) => x !== k) : [...avoid, k] })} />)}
+    <Row wrap gap={12} style={{ justifyContent: 'space-between' }}>
+      <Tile art={AVOID_ART.none} label={t('onb.nothing')} on={!avoid.length} onPress={() => set({ avoid: [] })} />
+      {AVOIDS.map((k) => <Tile key={k} art={AVOID_ART[k]} label={t(`avoid.${k}`)} on={avoid.includes(k)} struck onPress={() => set({ avoid: flip(avoid, k) })} />)}
     </Row>
   );
+}
+/** The compact version for the Mood screen, where diet is one choice among several. */
+export function DietChips() {
+  const { t } = useTranslation();
+  const { diets, set } = useStore();
+  return <Row wrap gap={s.sm + 2}>{DIETS.map((k) => <Chip key={k} label={t(`diet.${k}`)} selected={diets.includes(k)} onPress={() => set({ diets: flip(diets, k) })} />)}</Row>;
 }
 export function CuisineRail({ compact }: { compact?: boolean }) {
   const { t } = useTranslation();
   const { cuisine, set } = useStore();
+  // Opens with the current choice in view, a little of the one before it showing.
+  const [start] = useState(() => ({ x: Math.max(0, CUISINES.indexOf(cuisine as (typeof CUISINES)[number]) * (compact ? 134 : 160) - 40), y: 0 }));
   return (
-    <ScrollView horizontal showsHorizontalScrollIndicator={false} snapToInterval={compact ? 134 : 160} decelerationRate="fast" style={{ marginHorizontal: -s.xxl }} contentContainerStyle={{ paddingHorizontal: s.xxl, paddingVertical: s.sm, gap: 12 }}>
+    <ScrollView horizontal contentOffset={start} showsHorizontalScrollIndicator={false} snapToInterval={compact ? 134 : 160} decelerationRate="fast" style={{ marginHorizontal: -s.xxl }} contentContainerStyle={{ paddingHorizontal: s.xxl, paddingVertical: s.sm, gap: 12 }}>
       {CUISINES.map((k) => <CuisineCard key={k} label={t(`cuisine.${k}`)} image={CUISINE_PHOTOS[k]} compact={compact} selected={cuisine === k} onPress={() => set({ cuisine: k })} />)}
     </ScrollView>
   );

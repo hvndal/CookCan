@@ -128,7 +128,8 @@
     "go": "Montre-moi ce que je peux cuisiner",
     "min": "{{n}} min",
     "any": "Peu importe",
-    "summaryHint": "Ta sélection : {{summary}}"
+    "summaryHint": "Ta sélection : {{summary}}",
+    "without": "Sans : {{list}}"
   },
   "cuisine": {
     "surprise": "Surprends-moi",

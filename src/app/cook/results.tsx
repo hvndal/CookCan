@@ -79,7 +79,10 @@ export default function Results() {
             <ListSkeleton />
           </View>
         ) : failed ? (
-          <View style={{ paddingVertical: 72, alignItems: 'center', gap: s.xl }}>
+          <View style={{ paddingTop: s.xxl, alignItems: 'center', gap: s.xl }}>
+            <View style={[shadow.card, { width: 160, height: 160, borderRadius: 80, backgroundColor: c.blush }]}>
+              <Image source={TEXTURES.pantry} style={{ width: 160, height: 160, borderRadius: 80 }} contentFit="cover" accessible={false} />
+            </View>
             <Txt v="titleL" center>{failed === 'limit' ? t('results.limit') : failed === 'offline' ? t('common.offline') : t('common.failed')}</Txt>
             <Button kind="light" label={t('results.retry')} onPress={retry} left={<RotateCcw size={22} color={c.raspberry} />} />
           </View>

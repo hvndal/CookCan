@@ -121,7 +121,8 @@
     "go": "Visa vad jag kan laga",
     "min": "{{n}} min",
     "any": "Valfritt",
-    "summaryHint": "Ditt val: {{summary}}"
+    "summaryHint": "Ditt val: {{summary}}",
+    "without": "Utan: {{list}}"
   },
   "cuisine": {
     "surprise": "Överraska mig",

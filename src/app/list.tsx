@@ -33,7 +33,7 @@ export default function ShoppingList() {
           </View>
           <Row gap={s.sm} style={{ backgroundColor: c.surface, borderRadius: r.xl, paddingStart: s.lg, paddingEnd: s.sm, minHeight: 56, ...shadow.card }}>
             <TextInput value={text} onChangeText={setText} onSubmitEditing={add} submitBehavior="submit" placeholder={t('list.add')} placeholderTextColor={c.muted} returnKeyType="done"
-              style={{ flex: 1, fontSize: 17, color: c.ink, paddingVertical: s.md }} accessibilityLabel={t('list.add')} />
+              style={{ flex: 1, minWidth: 0, fontSize: 17, color: c.ink, paddingVertical: s.md }} accessibilityLabel={t('list.add')} />
             <IconBtn label={t('list.add')} onPress={add}><Plus size={22} color={c.raspberry} /></IconBtn>
           </Row>
           {sorted.length ? (

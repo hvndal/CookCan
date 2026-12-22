@@ -11,7 +11,7 @@ import { TEXTURES } from '@/lib/data';
 import { Row, Txt } from './kit';
 import { c, fixed, r, s, shadow } from './theme';
 
-const SPOTS = [{ k: 'tomatoes', top: '20%', start: '8%' }, { k: 'eggs', top: '36%', start: '54%' }, { k: 'feta', top: '56%', start: '12%' }, { k: 'spinach', top: '70%', start: '50%' }] as const;
+const SPOTS = [{ k: 'tomatoes', top: '3%', start: '5%' }, { k: 'spinach', top: '3%', start: '50%' }, { k: 'feta', top: '28%', start: '53%' }, { k: 'eggs', top: '51%', start: '9%' }] as const;
 const HOLD = [2200, 2600, 3200];
 
 /**

@@ -121,7 +121,8 @@
     "go": "Vis meg hva jeg kan lage",
     "min": "{{n}} min",
     "any": "Valgfritt",
-    "summaryHint": "Ditt valg: {{summary}}"
+    "summaryHint": "Ditt valg: {{summary}}",
+    "without": "Uten: {{list}}"
   },
   "cuisine": {
     "surprise": "Overrask meg",

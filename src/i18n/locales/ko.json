@@ -114,7 +114,8 @@
     "go": "만들 수 있는 요리 보기",
     "min": "{{n}}분",
     "any": "상관없음",
-    "summaryHint": "선택: {{summary}}"
+    "summaryHint": "선택: {{summary}}",
+    "without": "제외: {{list}}"
   },
   "cuisine": {
     "surprise": "알아서 추천",

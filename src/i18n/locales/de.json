@@ -121,7 +121,8 @@
     "go": "Zeig mir, was ich kochen kann",
     "min": "{{n}} Min.",
     "any": "Egal",
-    "summaryHint": "Deine Auswahl: {{summary}}"
+    "summaryHint": "Deine Auswahl: {{summary}}",
+    "without": "Ohne: {{list}}"
   },
   "cuisine": {
     "surprise": "Überrasch mich",

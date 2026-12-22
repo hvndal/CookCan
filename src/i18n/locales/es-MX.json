@@ -34,7 +34,8 @@
   "mood": {
     "lead": "¿Qué se te",
     "poster": "antoja hoy?",
-    "go": "Muéstrame qué puedo preparar"
+    "go": "Muéstrame qué puedo preparar",
+    "without": "Sin: {{list}}"
   },
   "cuisine": {
     "middleEastern": "Medio Oriente"

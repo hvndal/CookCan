@@ -128,7 +128,8 @@
     "go": "Mostrar o que dá para fazer",
     "min": "{{n}} min",
     "any": "Tanto faz",
-    "summaryHint": "Sua seleção: {{summary}}"
+    "summaryHint": "Sua seleção: {{summary}}",
+    "without": "Sem: {{list}}"
   },
   "cuisine": {
     "surprise": "Me surpreenda",

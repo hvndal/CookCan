@@ -5,7 +5,7 @@ import { router } from 'expo-router';
 import { Bookmark, Check, Globe, Keyboard, X } from 'lucide-react-native';
 import { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Alert, I18nManager, Platform, Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
+import { Alert, Platform, Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
 import Animated, { useAnimatedStyle, useReducedMotion, useSharedValue, withSpring } from 'react-native-reanimated';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
@@ -36,7 +36,7 @@ function TierCard({ tier, plan, price, on, mine, onPress }: { tier: TierKey; pla
       <Pressable
         accessibilityRole="radio"
         accessibilityState={{ selected: on }}
-        accessibilityLabel={`${name}, ${amount}, ${perMonth}${save ? `, ${t('unlock.save', { percent: save })}` : ''}`}
+        accessibilityLabel={`${name}, ${amount}, ${plan === 'monthly' ? perMonth : `${t(PLAN_BILLED[plan], { price: price.price })}, ${perMonth}`}${save ? `, ${t('unlock.save', { percent: save })}` : ''}`}
         onPressIn={() => { if (!reduce) scale.set(withSpring(0.98, motion.spring)); }}
         onPressOut={() => { if (!reduce) scale.set(withSpring(1, motion.spring)); }}
         onPress={() => { if (Platform.OS === 'ios') Haptics.selectionAsync(); onPress(); }}
@@ -47,13 +47,15 @@ function TierCard({ tier, plan, price, on, mine, onPress }: { tier: TierKey; pla
         <View style={{ flex: 1, gap: 4 }}>
           <Row wrap gap={s.sm} style={{ alignItems: 'center' }}>
             <Txt v="label">{name}</Txt>
-            {mine ? <Tag tone="herb" label={t('unlock.current')} /> : null}
+            {mine ? <Tag tone="herb" label={t('unlock.current')} /> : tier === 'chef' ? <Tag label={t('unlock.popular')} /> : null}
           </Row>
           <Txt v="bodyM">{amount}</Txt>
-          <Txt v="caption" color={c.muted}>{t(PLAN_BILLED[plan], { price: price.price })}</Txt>
+          {plan === 'monthly' ? null : <Txt v="caption" color={c.muted}>{perMonth}</Txt>}
         </View>
-        <View style={{ alignItems: 'flex-end', flexShrink: 1, maxWidth: '36%' }}>
-          <Txt v="labelM" style={{ textAlign: I18nManager.isRTL ? 'left' : 'right' }}>{perMonth}</Txt>
+        {/* Apple wants the amount that is really charged to be the biggest price on the page. */}
+        <View style={{ alignItems: 'flex-end', flexShrink: 0, maxWidth: '40%' }}>
+          <Txt v="title" numberOfLines={1} adjustsFontSizeToFit>{price.price}</Txt>
+          <Txt v="caption" color={c.muted}>{t(PLAN_NAME[plan])}</Txt>
         </View>
       </Pressable>
     </Animated.View>

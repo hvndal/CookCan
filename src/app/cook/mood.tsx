@@ -28,7 +28,7 @@ export default function Mood() {
         <View style={{ gap: s.md }}>
           <Txt v="eyebrow" color={c.muted}>{t('mood.diet')}</Txt>
           <DietChips />
-          {avoid.length ? <Txt v="caption" color={c.muted}>{t('onb.avoidPoster')} {avoid.map((k) => t(`avoid.${k}`)).join(', ')}</Txt> : null}
+          {avoid.length ? <Txt v="caption" color={c.muted}>{t('mood.without', { list: avoid.map((k) => t(`avoid.${k}`)).join(', ') })}</Txt> : null}
         </View>
         <View style={{ gap: s.md }}>
           <Txt v="eyebrow" color={c.muted}>{t('mood.time')}</Txt>

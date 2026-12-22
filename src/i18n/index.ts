@@ -28,6 +28,8 @@ const favourite = { home: { savedCount_one: '{{count}} favourite', savedCount_ot
 const british = {
   ...favourite,
   auth: { legal: en.auth.legal.replace('recognize', 'recognise') },
+  list: { clear: 'Clear ticked items' },
+  fix: { typeLead: 'What have you', typePoster: 'got in?' },
   results: { shortNote: 'Worth a quick trip to the shops' },
 };
 const us = { ...en, list: { ...en.list, title: 'Grocery list' }, recipe: { ...en.recipe, addMissing: 'Add to grocery list', onList: 'On your grocery list' } };

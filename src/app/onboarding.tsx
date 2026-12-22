@@ -10,7 +10,7 @@ import Animated, { FadeIn, FadeInDown, useAnimatedStyle, useReducedMotion, useSh
 import { useStore } from '@/lib/store';
 import { Demo } from '@/ui/demo';
 import { GlassButton, Headline, IconBtn, Row, Screen, Txt } from '@/ui/kit';
-import { AvoidChips, CuisineRail, DietChips, PeopleStepper, TimePicker } from '@/ui/usual';
+import { AvoidTiles, CuisineRail, DietTiles, PeopleStepper, TimePicker } from '@/ui/usual';
 import { c, motion, r, s, shadow } from '@/ui/theme';
 
 const STEPS = 5;
@@ -65,11 +65,11 @@ export default function Onboarding() {
     </View>,
     <View key="diet" style={{ gap: s.xxl }}>
       {block(0, <View style={{ gap: s.sm }}><Headline lead={t('onb.dietLead')} poster={t('onb.dietPoster')} size={38} /><Txt color={c.muted}>{t('onb.dietBody')}</Txt></View>)}
-      {block(1, <DietChips none />)}
+      {block(1, <DietTiles />)}
     </View>,
     <View key="avoid" style={{ gap: s.xxl }}>
       {block(0, <View style={{ gap: s.sm }}><Headline lead={t('onb.avoidLead')} poster={t('onb.avoidPoster')} size={38} /><Txt color={c.muted}>{t('onb.avoidBody')}</Txt></View>)}
-      {block(1, <AvoidChips none />)}
+      {block(1, <AvoidTiles />)}
     </View>,
     <View key="usual" style={{ gap: s.xxl }}>
       {block(0, <Headline lead={t('onb.usualLead')} poster={t('onb.usualPoster')} size={38} />)}
