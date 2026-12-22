@@ -23,7 +23,7 @@ const IDEAS = [
 
 export default function Home() {
   const { t } = useTranslation();
-  const { canScan, tier, scansLeft, saved, savedRecipes, list, set } = useStore();
+  const { canScan, pro, tier, scansLeft, saved, savedRecipes, list, set } = useStore();
   const rise = useRise();
   const press = usePress(0.98);
   /** Diet and cuisine first, then the camera, so the first thing after the photo is dinner. */
@@ -42,7 +42,8 @@ export default function Home() {
   }, [calm, drift]);
   const kenBurns = useAnimatedStyle(() => ({ transform: [{ scale: 1 + drift.get() * 0.08 }, { translateX: drift.get() * -10 }] }));
   const left = list.filter((x) => !x.done).length;
-  const typeIt = () => { set({ photo: null, ingredients: [], recipes: [] }); router.push({ pathname: '/cook/mood', params: { next: 'type' } }); };
+  /** Free accounts get their scans and nothing else, so typing is part of a plan. */
+  const typeIt = () => { if (!pro) { router.push('/unlock'); return; } set({ photo: null, ingredients: [], recipes: [] }); router.push({ pathname: '/cook/mood', params: { next: 'type' } }); };
   const tile = (Icon: LucideIcon, label: string, note: string | null, onPress: () => void) => (
     <Pressable accessibilityRole="button" accessibilityLabel={[label, note].filter(Boolean).join(', ')} onPress={onPress}
       style={({ pressed }) => [shadow.soft, { flex: 1, backgroundColor: pressed ? c.sand : c.surface, borderRadius: 24, padding: s.lg, gap: s.md, minHeight: 108, justifyContent: 'space-between' }]}>
@@ -72,7 +73,7 @@ export default function Home() {
                 <Camera size={20} color={c.raspberry} strokeWidth={1.75} />
                 <Txt v="label" color={c.raspberry}>{t('home.open')}</Txt>
               </View>
-              {tier && Number.isFinite(scansLeft) ? <Txt v="caption" color="rgba(250,243,232,0.72)">{t('you.monthLeft', { n: scansLeft })}</Txt> : null}
+              {!pro ? <Txt v="caption" color="rgba(250,243,232,0.72)">{t('home.left', { count: scansLeft })}</Txt> : tier && Number.isFinite(scansLeft) ? <Txt v="caption" color="rgba(250,243,232,0.72)">{t('you.monthLeft', { n: scansLeft })}</Txt> : null}
             </View>
           </Pressable>
         </Animated.View>

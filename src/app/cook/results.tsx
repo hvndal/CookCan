@@ -26,7 +26,7 @@ const uses = (names: string[], x: Recipe) => names.filter((u) => x.ingredients.s
 
 export default function Results() {
   const { t, i18n } = useTranslation();
-  const { ingredients, cuisine, diets, avoid, time, servings, basics, recipes, saved, toggleSaved, set, signOut, refresh } = useStore();
+  const { ingredients, cuisine, diets, avoid, time, servings, basics, recipes, saved, toggleSaved, set, signOut, pro, refresh } = useStore();
   const [loading, setLoading] = useState(true);
   const [failed, setFailed] = useState<false | 'error' | 'limit' | 'offline'>(false);
   const [attempt, setAttempt] = useState(0);
@@ -36,8 +36,8 @@ export default function Results() {
   const shortY = useRef(0);
   const names = ingredients.filter((i) => i.selected).map((i) => i.name);
   // The request reads the latest inputs through a ref, so the effect below depends only on the retry counter.
-  const latest = useRef({ names, cuisine, diets, avoid, time, servings, basics, lang: i18n.language, set, signOut, refresh });
-  useEffect(() => { latest.current = { names, cuisine, diets, avoid, time, servings, basics, lang: i18n.language, set, signOut, refresh }; });
+  const latest = useRef({ names, cuisine, diets, avoid, time, servings, basics, lang: i18n.language, set, signOut, pro, refresh });
+  useEffect(() => { latest.current = { names, cuisine, diets, avoid, time, servings, basics, lang: i18n.language, set, signOut, pro, refresh }; });
   useEffect(() => {
     let live = true;
     const { names: n, cuisine: cu, diets: di, avoid: av, time: ti, servings: sv, basics: ba, lang } = latest.current;
@@ -47,8 +47,10 @@ export default function Results() {
         if (!live) return;
         latest.current.set({ recipes: [] });
         if (e instanceof ServerRefusal && e.status === 401) { latest.current.signOut(); return; }
-        // No plan: refresh() asks Apple about a renewal first; if there is none, the plan screen takes over by itself.
-        if (e instanceof ServerRefusal && e.status === 402) latest.current.refresh();
+        if (e instanceof ServerRefusal && e.status === 402) {
+          if (!latest.current.pro || e.usage?.pro) { router.replace('/unlock'); return; }
+          latest.current.refresh(); // perhaps only a renewal the server has not heard of: checked with Apple, then "try again" works
+        }
         setFailed(e instanceof Offline ? 'offline' : e instanceof ServerRefusal && e.status === 429 ? 'limit' : 'error');
       })
       .finally(() => { if (live) setLoading(false); });

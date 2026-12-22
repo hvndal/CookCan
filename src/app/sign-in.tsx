@@ -1,5 +1,5 @@
 import * as AppleAuthentication from 'expo-apple-authentication';
-import { CircleAlert, Mail } from 'lucide-react-native';
+import { CircleAlert, Mail, Sparkles } from 'lucide-react-native';
 import { router } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -99,6 +99,15 @@ export default function SignIn() {
               <Headline lead={t('auth.lead')} poster={t('auth.poster')} size={28} />
               <Txt v="bodyM" color={c.muted}>{step === 'code' ? t('auth.sent', { email }) : t('auth.body')}</Txt>
             </View>
+            {step === 'choose' ? (
+              <View style={{ flexDirection: 'row', gap: s.md, alignItems: 'center', backgroundColor: c.herbTint, borderRadius: r.lg, paddingVertical: s.md, paddingHorizontal: s.lg }}>
+                <View style={{ width: 36, height: 36, borderRadius: r.pill, backgroundColor: c.surface, alignItems: 'center', justifyContent: 'center' }}><Sparkles size={19} color={c.herbDeep} strokeWidth={1.75} /></View>
+                <View style={{ flex: 1, gap: 2 }}>
+                  <Txt v="labelM" color={c.herbDeep} style={{ fontWeight: '600' }}>{t('auth.freeTitle')}</Txt>
+                  <Txt v="caption" color={c.herbDeep}>{t('auth.freeBody')}</Txt>
+                </View>
+              </View>
+            ) : null}
           </View>
           <View style={{ gap: s.md }}>
             {step === 'choose' ? (

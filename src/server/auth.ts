@@ -48,7 +48,7 @@ export async function spend(request: Request, kind: 'scan' | 'recipes'): Promise
   if (!res.ok) return { ok: false, status: 502, error: 'Could not check your plan' };
   const v = (await res.json()) as { allowed: boolean; reason?: string; scansUsed: number; pro: boolean; tier: Usage['tier'] };
   const usage: Usage = { scansUsed: v.scansUsed, pro: v.pro, tier: v.tier ?? null };
-  if (!v.allowed) return { ok: false, status: v.reason === 'no_plan' || v.reason === 'quota' ? 402 : 429, error: v.reason === 'no_plan' ? 'A plan is needed' : v.reason === 'quota' ? 'This month\u2019s scans used' : 'Daily limit reached', usage };
+  if (!v.allowed) return { ok: false, status: v.reason === 'free_used' || v.reason === 'quota' ? 402 : 429, error: v.reason === 'free_used' ? 'Free scans used' : v.reason === 'quota' ? 'This month\u2019s scans used' : 'Daily limit reached', usage };
   const refund = async () => {
     if (kind !== 'scan') return null;
     const id = await whoIs(request);

@@ -94,9 +94,9 @@ function Sweep({ reduced }: { reduced: boolean }) {
 
 export default function Scan() {
   const { t, i18n } = useTranslation();
-  const { set, scansUsed, signOut, refresh } = useStore();
+  const { set, pro, scansUsed, signOut, refresh } = useStore();
   const reduced = useReducedMotion();
-  const typeIt = () => { set({ photo: null, ingredients: [], recipes: [] }); router.replace({ pathname: '/cook/fix', params: { from: 'scan' } }); };
+  const typeIt = () => { if (!pro) { router.push('/unlock'); return; } set({ photo: null, ingredients: [], recipes: [] }); router.replace({ pathname: '/cook/fix', params: { from: 'scan' } }); };
   const cam = useRef<CameraView>(null);
   const alive = useRef(true);
   const nav = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -158,10 +158,9 @@ export default function Scan() {
       working.current = false;
       if (!alive.current) return;
       setPhase('live'); setShot(null);
-      if (e instanceof ServerRefusal && e.status === 402) {
-        // Out of scans: offer a bigger plan. No plan: refresh() asks Apple about a renewal first; if there is none, the plan screen takes over by itself.
-        if (e.usage?.pro) { set(e.usage); router.replace('/unlock'); } else refresh();
-      }
+      const lapsed = pro && e instanceof ServerRefusal && e.status === 402 && !e.usage?.pro;
+      if (lapsed) refresh(); // perhaps only a renewal the server has not heard of: checked with Apple, then one more try
+      if (e instanceof ServerRefusal && e.status === 402 && !lapsed) { if (e.usage) set(e.usage); router.replace('/unlock'); }
       else if (e instanceof ServerRefusal && e.status === 401) signOut();
       else Alert.alert(e instanceof Offline ? t('common.offline') : e instanceof ServerRefusal && e.status === 429 ? t('results.limit') : t('common.failed'));
     }
