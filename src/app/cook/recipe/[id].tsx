@@ -86,7 +86,7 @@ export default function RecipeScreen() {
           <Row gap={s.sm} style={{ alignItems: 'stretch', paddingVertical: s.lg, borderTopWidth: 1, borderBottomWidth: 1, borderColor: c.line }}>
             {stat(Clock, t('mood.min', { n: x.minutes }), t('recipe.total'))}{stat(Flame, String(x.kcal), t('recipe.kcal'))}
           </Row>
-          <Txt v="caption" color={c.muted}>{t('recipe.per', { macros: iso(x.macros) })}</Txt>
+          {x.macros ? <Txt v="caption" color={c.muted}>{t('recipe.per', { macros: iso(x.macros) })}</Txt> : null}
           <View style={{ gap: s.md }}>
             <Txt v="titleL" accessibilityRole="header">{t('recipe.ingredients')}</Txt>
             <Stepper label={t('recipe.servings')} value={serves} onChange={setPeople} />

@@ -8,7 +8,10 @@ What to upload, why it is written this way, and what to measure. Researched 22 D
 | --- | --- |
 | `metadata.py` | Name, subtitle, keywords, promotional text and description for 17 storefront languages. Running it checks Apple's limits and wasted words, then writes `store.config.json`. |
 | `../store.config.json` | The file `eas metadata:push` uploads. Set `COOKCAN_SITE` to the real web address first. |
-| `screenshots/<language>/1.jpg, 2.jpg, 3.jpg` | Three 1320 × 2868 screenshots (6.9-inch iPhone, no transparency). |
+| `screenshots/<language>/1.jpg` to `3.jpg` | The three screenshots search shows: 1320 × 2868, 6.9-inch iPhone, no transparency. |
+| `screenshots/<language>/4.jpg` to `6.jpg` | Optional. They continue the same picture on the product page. |
+| `screenshots/<language>/search.jpg` | Optional search results image, 2880 × 1920 (3:2). |
+| `screenshots/header.png` | Product page header, 3840 × 1646. No words, so one file serves every language. |
 | `screenshots/make.js` | Makes them again from the real app after a design change. |
 
 ## Why people should pick CookCan
@@ -67,7 +70,7 @@ French, Spanish and Portuguese are split the same way: *frigo / dîner* and *fri
 
 The US storefront also reads other languages, among them Spanish (Mexico), French, Portuguese (Brazil) and Korean. All of those are filled in, so Spanish speakers in the US can find CookCan in Spanish.
 
-## The three screenshots
+## The screenshots
 
 Search results show the first three portrait screenshots when there is no preview video. Most people decide there, so three pictures have to do the whole job:
 
@@ -78,6 +81,14 @@ Search results show the first three portrait screenshots when there is no previe
 They are one picture cut in three. The raspberry wave runs through all of them, a bowl of raw tomatoes crosses the first edge, and the finished pan crosses the second. Raw on the left, cooked on the right. Each one also makes sense alone.
 
 The app screens are real, in each language. Only the status bar and the phone frame are drawn, and the dishes shown are examples.
+
+Screenshots 4 to 6 keep the chain going for people who scroll: **Made for your diet**, **One thing short?** (it goes on the grocery list) and **Dinner for two or eight** (amounts adjust). A dish is cut in half at every edge, so there is always a reason to swipe.
+
+### Header and search image (iOS 27 and later)
+
+- The **header** is the first thing people see on the product page. Use it from day one.
+- The **search image** takes the place of the three screenshots in search. Start without it, so search shows the chain, then test it with Product Page Optimization. Use one or the other, not a guess.
+- Both go in through App Store Connect's Asset Library. Check them in its preview tool, because devices crop the edges.
 
 **If you add a preview video, it takes the first place in search.** Launch without one, then test it.
 
@@ -97,4 +108,4 @@ The app screens are real, in each language. Only the status bar and the phone fr
 
 ## Sources
 
-Apple: [Search](https://developer.apple.com/app-store/search/), [Product page](https://developer.apple.com/app-store/product-page/), [Screenshot sizes](https://developer.apple.com/help/app-store-connect/reference/screenshot-specifications/), [Localizations](https://developer.apple.com/help/app-store-connect/reference/app-store-localizations/). Competitor numbers: Apple's public iTunes Search API. Some vendor blogs say Apple also reads the text inside screenshots; Apple has not confirmed it, so nothing here depends on it.
+Apple: [Creative asset sizes](https://developer.apple.com/help/app-store-connect/reference/app-information/creative-assets-specifications/), [Asset best practices](https://developer.apple.com/app-store/asset-best-practices/), [Search](https://developer.apple.com/app-store/search/), [Product page](https://developer.apple.com/app-store/product-page/), [Screenshot sizes](https://developer.apple.com/help/app-store-connect/reference/screenshot-specifications/), [Localizations](https://developer.apple.com/help/app-store-connect/reference/app-store-localizations/). Competitor numbers: Apple's public iTunes Search API. Some vendor blogs say Apple also reads the text inside screenshots; Apple has not confirmed it, so nothing here depends on it.

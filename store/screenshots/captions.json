@@ -1,19 +1,410 @@
 {
- "en-US":{"app":"en-US","h":["Snap your|fridge.","See what|you can make.","Cook it|tonight."],"s":["One photo. No typing.","From food you already have.","Step by step, for your diet."],"d":["Baked eggs with feta","Spinach and feta omelet"],"step":"Cook the tomatoes with garlic and oil for 10 minutes."},
- "en-CA":{"app":"en-CA","h":["Snap your|fridge.","Supper is|in there.","Cook it|tonight."],"s":["One photo. No typing.","No trip to the grocery store.","Step by step, for your diet."],"d":["Baked eggs with feta","Spinach and feta omelette"],"step":"Cook the tomatoes with garlic and oil for 10 minutes."},
- "en-GB":{"app":"en-GB","h":["Snap your|fridge.","See what’s|for tea.","Cook it|tonight."],"s":["One photo. No typing.","From what you’ve already got in.","Step by step, for your diet."],"d":["Baked eggs with feta","Spinach and feta omelette"],"step":"Cook the tomatoes with garlic and oil for 10 minutes."},
- "en-AU":{"app":"en-AU","h":["Snap your|fridge.","Dinner’s|sorted.","Cook it|tonight."],"s":["One photo. No typing.","From food you already have.","Step by step, for your diet."],"d":["Baked eggs with feta","Spinach and feta omelette"],"step":"Cook the tomatoes with garlic and oil for 10 minutes."},
- "fr-FR":{"app":"fr-FR","h":["Un frigo,|une photo.","Vois quoi|cuisiner.","À table|ce soir."],"s":["Sans rien taper.","Avec ce que tu as déjà.","Étape par étape, selon ton régime."],"d":["Œufs au four à la feta","Omelette épinards et feta"],"step":"Fais cuire les tomates avec l’ail et l’huile pendant 10 minutes."},
- "fr-CA":{"app":"fr-CA","h":["Un frigo,|une photo.","Le souper|est dedans.","À table|ce soir."],"s":["Sans rien taper.","Sans détour à l’épicerie.","Étape par étape, selon ton régime."],"d":["Œufs au four à la feta","Omelette épinards et feta"],"step":"Fais cuire les tomates avec l’ail et l’huile pendant 10 minutes."},
- "de-DE":{"app":"de-DE","h":["Kühlschrank|knipsen.","Gerichte|entdecken.","Heute noch|kochen."],"s":["Ein Foto. Kein Tippen.","Aus dem, was schon da ist.","Schritt für Schritt, für deine Ernährung."],"d":["Gebackene Eier mit Feta","Omelett mit Spinat und Feta"],"step":"Tomaten mit Knoblauch und Öl 10 Minuten schmoren."},
- "es-ES":{"app":"es-ES","h":["Foto a|tu nevera.","Mira qué|cocinar.","Cena lista|esta noche."],"s":["Sin escribir nada.","Con lo que ya tienes en casa.","Paso a paso, según tu dieta."],"d":["Huevos al horno con feta","Tortilla de espinacas y feta"],"step":"Cocina los tomates con ajo y aceite durante 10 minutos."},
- "es-MX":{"app":"es-MX","h":["Foto a|tu refri.","Mira qué|cocinar.","Prepáralo|hoy mismo."],"s":["Sin escribir nada.","Con lo que ya tienes en casa.","Paso a paso, según tu dieta."],"d":["Huevos al horno con feta","Omelette de espinaca y feta"],"step":"Cocina los jitomates con ajo y aceite durante 10 minutos."},
- "pt-BR":{"app":"pt-BR","h":["Foto da|geladeira.","Veja o que|cozinhar.","Faça hoje|à noite."],"s":["Sem digitar nada.","Com o que você já tem em casa.","Passo a passo, para a sua dieta."],"d":["Ovos assados com feta","Omelete de espinafre e feta"],"step":"Cozinhe os tomates com alho e azeite por 10 minutos."},
- "pt-PT":{"app":"pt-PT","h":["Foto ao|frigorífico.","Vê o que|cozinhar.","Jantar feito|hoje."],"s":["Sem escrever nada.","Com o que já tens em casa.","Passo a passo, para a tua dieta."],"d":["Ovos no forno com feta","Omelete de espinafres e feta"],"step":"Cozinha os tomates com alho e azeite durante 10 minutos."},
- "nl-NL":{"app":"nl-NL","h":["Foto van je|koelkast.","Zie wat je|kunt koken.","Vanavond|op tafel."],"s":["Niets typen.","Met wat je al in huis hebt.","Stap voor stap, voor jouw dieet."],"d":["Eieren uit de oven met feta","Omelet met spinazie en feta"],"step":"Bak de tomaten met knoflook en olie 10 minuten."},
- "sv":{"app":"sv-SE","h":["Fota|kylen.","Se vad du|kan laga.","Laga den|ikväll."],"s":["Ett foto. Inget skrivande.","Av det du redan har hemma.","Steg för steg, för din kost."],"d":["Ugnsbakade ägg med fetaost","Omelett med spenat och fetaost"],"step":"Stek tomaterna med vitlök och olja i 10 minuter."},
- "da":{"app":"da-DK","h":["Tag et foto|af køleskabet.","Se hvad du|kan lave.","Lav det|i aften."],"s":["Du skal ikke skrive noget.","Af det, du allerede har.","Trin for trin, til din kost."],"d":["Bagte æg med feta","Omelet med spinat og feta"],"step":"Steg tomaterne med hvidløg og olie i 10 minutter."},
- "no":{"app":"nb-NO","h":["Ta bilde av|kjøleskapet.","Se hva du|kan lage.","Lag det|i kveld."],"s":["Du slipper å skrive.","Av det du allerede har.","Trinn for trinn, for ditt kosthold."],"d":["Ovnsbakte egg med feta","Omelett med spinat og feta"],"step":"Stek tomatene med hvitløk og olje i 10 minutter."},
- "ja":{"app":"ja-JP","h":["冷蔵庫を|撮るだけ。","作れる料理が|わかる。","今夜、|作ろう。"],"s":["写真1枚。入力なし。","今ある食材だけで。","食事スタイルに合わせて手順を案内。"],"d":["フェタと卵のオーブン焼き","ほうれん草とフェタのオムレツ"],"step":"トマトをにんにくと油で10分煮ます。"},
- "ko":{"app":"ko-KR","h":["냉장고를|찍으세요.","만들 요리가|보여요.","오늘 저녁|바로 요리."],"s":["사진 한 장. 입력 없이.","지금 있는 재료로.","내 식단에 맞춰 차근차근."],"d":["페타 치즈 달걀 오븐구이","시금치 페타 오믈렛"],"step":"토마토를 마늘, 기름과 함께 10분 동안 익혀요."}
+ "en-US": {
+  "app": "en-US",
+  "h": [
+   "Snap your|fridge.",
+   "See what|you can make.",
+   "Cook it|tonight.",
+   "Made for|your diet.",
+   "One thing|short?",
+   "Dinner for|two or eight."
+  ],
+  "s": [
+   "One photo. No typing.",
+   "From food you already have.",
+   "Step by step, for your diet.",
+   "Keto, vegan, nut-free and more.",
+   "It goes on your grocery list.",
+   "Every amount adjusts itself."
+  ],
+  "d": [
+   "Baked eggs with feta",
+   "Spinach and feta omelet"
+  ],
+  "step": "Cook the tomatoes with garlic and oil for 10 minutes."
+ },
+ "en-CA": {
+  "app": "en-CA",
+  "h": [
+   "Snap your|fridge.",
+   "Supper is|in there.",
+   "Cook it|tonight.",
+   "Made for|your diet.",
+   "One thing|short?",
+   "Supper for|two or eight."
+  ],
+  "s": [
+   "One photo. No typing.",
+   "No trip to the grocery store.",
+   "Step by step, for your diet.",
+   "Keto, vegan, nut-free and more.",
+   "It goes on your grocery list.",
+   "Every amount adjusts itself."
+  ],
+  "d": [
+   "Baked eggs with feta",
+   "Spinach and feta omelette"
+  ],
+  "step": "Cook the tomatoes with garlic and oil for 10 minutes."
+ },
+ "en-GB": {
+  "app": "en-GB",
+  "h": [
+   "Snap your|fridge.",
+   "See what’s|for tea.",
+   "Cook it|tonight.",
+   "Made for|your diet.",
+   "One thing|short?",
+   "Tea for two|or eight."
+  ],
+  "s": [
+   "One photo. No typing.",
+   "From what you’ve already got in.",
+   "Step by step, for your diet.",
+   "Vegan, keto, nut-free and more.",
+   "It goes on your shopping list.",
+   "Every amount adjusts itself."
+  ],
+  "d": [
+   "Baked eggs with feta",
+   "Spinach and feta omelette"
+  ],
+  "step": "Cook the tomatoes with garlic and oil for 10 minutes."
+ },
+ "en-AU": {
+  "app": "en-AU",
+  "h": [
+   "Snap your|fridge.",
+   "Dinner’s|sorted.",
+   "Cook it|tonight.",
+   "Made for|your diet.",
+   "One thing|short?",
+   "Dinner for|two or eight."
+  ],
+  "s": [
+   "One photo. No typing.",
+   "From food you already have.",
+   "Step by step, for your diet.",
+   "Keto, vegan, nut-free and more.",
+   "It goes on your shopping list.",
+   "Every amount adjusts itself."
+  ],
+  "d": [
+   "Baked eggs with feta",
+   "Spinach and feta omelette"
+  ],
+  "step": "Cook the tomatoes with garlic and oil for 10 minutes."
+ },
+ "fr-FR": {
+  "app": "fr-FR",
+  "h": [
+   "Un frigo,|une photo.",
+   "Vois quoi|cuisiner.",
+   "À table|ce soir.",
+   "Selon ton|régime.",
+   "Il manque|un truc ?",
+   "Pour deux|ou pour huit."
+  ],
+  "s": [
+   "Sans rien taper.",
+   "Avec ce que tu as déjà.",
+   "Étape par étape, selon ton régime.",
+   "Végan, keto, sans noix et plus.",
+   "Il va sur ta liste de courses.",
+   "Les quantités s’adaptent."
+  ],
+  "d": [
+   "Œufs au four à la feta",
+   "Omelette épinards et feta"
+  ],
+  "step": "Fais cuire les tomates avec l’ail et l’huile pendant 10 minutes."
+ },
+ "fr-CA": {
+  "app": "fr-CA",
+  "h": [
+   "Un frigo,|une photo.",
+   "Le souper|est dedans.",
+   "À table|ce soir.",
+   "Selon ton|régime.",
+   "Il manque|un truc?",
+   "Pour deux|ou pour huit."
+  ],
+  "s": [
+   "Sans rien taper.",
+   "Sans détour à l’épicerie.",
+   "Étape par étape, selon ton régime.",
+   "Végane, keto, sans noix et plus.",
+   "Il va sur ta liste d’épicerie.",
+   "Les quantités s’adaptent."
+  ],
+  "d": [
+   "Œufs au four à la feta",
+   "Omelette épinards et feta"
+  ],
+  "step": "Fais cuire les tomates avec l’ail et l’huile pendant 10 minutes."
+ },
+ "de-DE": {
+  "app": "de-DE",
+  "h": [
+   "Kühlschrank|knipsen.",
+   "Gerichte|entdecken.",
+   "Heute noch|kochen.",
+   "Passt zu|dir.",
+   "Fehlt|etwas?",
+   "Für zwei|oder acht."
+  ],
+  "s": [
+   "Ein Foto. Kein Tippen.",
+   "Aus dem, was schon da ist.",
+   "Schritt für Schritt, für deine Ernährung.",
+   "Vegan, Keto, ohne Nüsse und mehr.",
+   "Kommt auf die Einkaufsliste.",
+   "Alle Mengen passen sich an."
+  ],
+  "d": [
+   "Gebackene Eier mit Feta",
+   "Omelett mit Spinat und Feta"
+  ],
+  "step": "Tomaten mit Knoblauch und Öl 10 Minuten schmoren."
+ },
+ "es-ES": {
+  "app": "es-ES",
+  "h": [
+   "Foto a|tu nevera.",
+   "Mira qué|cocinar.",
+   "Cena lista|esta noche.",
+   "A tu|medida.",
+   "¿Falta|algo?",
+   "Para dos|o para ocho."
+  ],
+  "s": [
+   "Sin escribir nada.",
+   "Con lo que ya tienes en casa.",
+   "Paso a paso, según tu dieta.",
+   "Vegana, keto, sin frutos secos y más.",
+   "Va a tu lista de la compra.",
+   "Las cantidades se ajustan solas."
+  ],
+  "d": [
+   "Huevos al horno con feta",
+   "Tortilla de espinacas y feta"
+  ],
+  "step": "Cocina los tomates con ajo y aceite durante 10 minutos."
+ },
+ "es-MX": {
+  "app": "es-MX",
+  "h": [
+   "Foto a|tu refri.",
+   "Mira qué|cocinar.",
+   "Prepáralo|hoy mismo.",
+   "A tu|medida.",
+   "¿Falta|algo?",
+   "Para dos|o para ocho."
+  ],
+  "s": [
+   "Sin escribir nada.",
+   "Con lo que ya tienes en casa.",
+   "Paso a paso, según tu dieta.",
+   "Keto, vegana, sin nueces y más.",
+   "Va a tu lista del súper.",
+   "Las cantidades se ajustan solas."
+  ],
+  "d": [
+   "Huevos al horno con feta",
+   "Omelette de espinaca y feta"
+  ],
+  "step": "Cocina los jitomates con ajo y aceite durante 10 minutos."
+ },
+ "pt-BR": {
+  "app": "pt-BR",
+  "h": [
+   "Foto da|geladeira.",
+   "Veja o que|cozinhar.",
+   "Faça hoje|à noite.",
+   "Do seu|jeito.",
+   "Faltou|algo?",
+   "Para dois|ou para oito."
+  ],
+  "s": [
+   "Sem digitar nada.",
+   "Com o que você já tem em casa.",
+   "Passo a passo, para a sua dieta.",
+   "Low carb, vegana, sem castanhas e mais.",
+   "Vai para a lista de compras.",
+   "As medidas se ajustam sozinhas."
+  ],
+  "d": [
+   "Ovos assados com feta",
+   "Omelete de espinafre e feta"
+  ],
+  "step": "Cozinhe os tomates com alho e azeite por 10 minutos."
+ },
+ "pt-PT": {
+  "app": "pt-PT",
+  "h": [
+   "Foto ao|frigorífico.",
+   "Vê o que|cozinhar.",
+   "Jantar feito|hoje.",
+   "À tua|medida.",
+   "Falta|algo?",
+   "Para dois|ou para oito."
+  ],
+  "s": [
+   "Sem escrever nada.",
+   "Com o que já tens em casa.",
+   "Passo a passo, para a tua dieta.",
+   "Vegan, keto, sem frutos secos e mais.",
+   "Vai para a lista de compras.",
+   "As quantidades ajustam-se sozinhas."
+  ],
+  "d": [
+   "Ovos no forno com feta",
+   "Omelete de espinafres e feta"
+  ],
+  "step": "Cozinha os tomates com alho e azeite durante 10 minutos."
+ },
+ "nl-NL": {
+  "app": "nl-NL",
+  "h": [
+   "Foto van je|koelkast.",
+   "Zie wat je|kunt koken.",
+   "Vanavond|op tafel.",
+   "Past bij|jouw dieet.",
+   "Mis je|iets?",
+   "Voor twee|of voor acht."
+  ],
+  "s": [
+   "Niets typen.",
+   "Met wat je al in huis hebt.",
+   "Stap voor stap, voor jouw dieet.",
+   "Vegan, keto, zonder noten en meer.",
+   "Het komt op je boodschappenlijst.",
+   "Alle hoeveelheden passen zich aan."
+  ],
+  "d": [
+   "Eieren uit de oven met feta",
+   "Omelet met spinazie en feta"
+  ],
+  "step": "Bak de tomaten met knoflook en olie 10 minuten."
+ },
+ "sv": {
+  "app": "sv-SE",
+  "h": [
+   "Fota|kylen.",
+   "Se vad du|kan laga.",
+   "Laga den|ikväll.",
+   "Efter|din kost.",
+   "Saknas|något?",
+   "För två|eller åtta."
+  ],
+  "s": [
+   "Ett foto. Inget skrivande.",
+   "Av det du redan har hemma.",
+   "Steg för steg, för din kost.",
+   "Veganskt, keto, utan nötter med mera.",
+   "Det hamnar på inköpslistan.",
+   "Alla mått följer med."
+  ],
+  "d": [
+   "Ugnsbakade ägg med fetaost",
+   "Omelett med spenat och fetaost"
+  ],
+  "step": "Stek tomaterna med vitlök och olja i 10 minuter."
+ },
+ "da": {
+  "app": "da-DK",
+  "h": [
+   "Tag et foto|af køleskabet.",
+   "Se hvad du|kan lave.",
+   "Lav det|i aften.",
+   "Passer til|din kost.",
+   "Mangler|du noget?",
+   "Til to|eller otte."
+  ],
+  "s": [
+   "Du skal ikke skrive noget.",
+   "Af det, du allerede har.",
+   "Trin for trin, til din kost.",
+   "Vegansk, keto, uden nødder og mere.",
+   "Det kommer på indkøbslisten.",
+   "Alle mængder følger med."
+  ],
+  "d": [
+   "Bagte æg med feta",
+   "Omelet med spinat og feta"
+  ],
+  "step": "Steg tomaterne med hvidløg og olie i 10 minutter."
+ },
+ "no": {
+  "app": "nb-NO",
+  "h": [
+   "Ta bilde av|kjøleskapet.",
+   "Se hva du|kan lage.",
+   "Lag det|i kveld.",
+   "Passer til|ditt kosthold.",
+   "Mangler|du noe?",
+   "Til to|eller åtte."
+  ],
+  "s": [
+   "Du slipper å skrive.",
+   "Av det du allerede har.",
+   "Trinn for trinn, for ditt kosthold.",
+   "Vegansk, keto, uten nøtter og mer.",
+   "Det havner på handlelisten.",
+   "Alle mengder følger med."
+  ],
+  "d": [
+   "Ovnsbakte egg med feta",
+   "Omelett med spinat og feta"
+  ],
+  "step": "Stek tomatene med hvitløk og olje i 10 minutter."
+ },
+ "ja": {
+  "app": "ja-JP",
+  "h": [
+   "冷蔵庫を|撮るだけ。",
+   "作れる料理が|わかる。",
+   "今夜、|作ろう。",
+   "食事スタイルに|合わせて。",
+   "あと1つ|足りない？",
+   "2人分でも|8人分でも。"
+  ],
+  "s": [
+   "写真1枚。入力なし。",
+   "今ある食材だけで。",
+   "食事スタイルに合わせて手順を案内。",
+   "糖質オフ、ヴィーガン、ナッツ抜きなど。",
+   "買い物リストに追加。",
+   "分量は自動で調整。"
+  ],
+  "d": [
+   "フェタと卵のオーブン焼き",
+   "ほうれん草とフェタのオムレツ"
+  ],
+  "step": "トマトをにんにくと油で10分煮ます。"
+ },
+ "ko": {
+  "app": "ko-KR",
+  "h": [
+   "냉장고를|찍으세요.",
+   "만들 요리가|보여요.",
+   "오늘 저녁|바로 요리.",
+   "내 식단에|딱 맞게.",
+   "재료가 하나|부족해요?",
+   "두 명이든|여덟 명이든."
+  ],
+  "s": [
+   "사진 한 장. 입력 없이.",
+   "지금 있는 재료로.",
+   "내 식단에 맞춰 차근차근.",
+   "저탄수, 비건, 견과류 제외까지.",
+   "장보기 목록에 담아요.",
+   "분량이 알아서 바뀌어요."
+  ],
+  "d": [
+   "페타 치즈 달걀 오븐구이",
+   "시금치 페타 오믈렛"
+  ],
+  "step": "토마토를 마늘, 기름과 함께 10분 동안 익혀요."
+ }
 }
