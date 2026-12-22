@@ -33,11 +33,11 @@ export default function Pick() {
       </View>
     );
   };
-  if (!settled) return (<Screen pad={false}><ScrollView scrollEnabled={false} contentContainerStyle={{ padding: s.xxl, paddingTop: s.sm, gap: s.xl }}><Nav step={t('pick.step')} back={t('common.back')} /><PickSkeleton /></ScrollView></Screen>);
+  if (!settled) return (<Screen pad={false}><ScrollView scrollEnabled={false} contentContainerStyle={{ padding: s.xxl, paddingTop: s.sm, gap: s.xl }}><Nav step={t('cook.step', { n: 3, total: 3 })} back={t('common.back')} /><PickSkeleton /></ScrollView></Screen>);
   return (
     <Screen pad={false}>
       <ScrollView contentContainerStyle={{ padding: s.xxl, paddingTop: s.sm, gap: s.xl }}>
-        <Nav step={t('pick.step')} back={t('common.back')} right={
+        <Nav step={t('cook.step', { n: 3, total: 3 })} back={t('common.back')} right={
           <Pressable accessibilityRole="button" accessibilityLabel={t('pick.rescan')} onPress={() => router.replace('/cook/scan')} style={{ minHeight: 44, flexDirection: 'row', alignItems: 'center', gap: 4 }}>
             <RotateCcw size={16} color={c.raspberry} /><Txt v="labelM" color={c.raspberry}>{t('pick.rescan')}</Txt>
           </Pressable>} />
@@ -72,7 +72,7 @@ export default function Pick() {
             </Txt>
           </View>
         </Row>
-        <Button label={t('pick.next')} disabled={count === 0} onPress={() => router.push('/cook/mood')} />
+        <Button label={t('mood.go')} disabled={count === 0} onPress={() => router.push('/cook/results')} />
       </View>
     </Screen>
   );

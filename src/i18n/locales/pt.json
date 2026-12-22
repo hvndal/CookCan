@@ -79,7 +79,6 @@
     "noneBody": "Tente de novo com a porta bem aberta e a luz acesa, ou digite o que você tem."
   },
   "pick": {
-    "step": "Etapa 2 de 3",
     "lead": "Olha só o que",
     "poster": "encontramos.",
     "body": "Toque no que você quer usar para cozinhar. Com três ou mais, as ideias ficam melhores.",
@@ -92,7 +91,6 @@
     "selected_other": "{{count}} selecionados",
     "selected_many": "{{count}} selecionados",
     "more": "Escolha três ou mais para ter as melhores ideias.",
-    "next": "Escolher a culinária",
     "rescan": "Escanear de novo",
     "basicsHint": "Itens básicos da despensa que presumimos que você tem",
     "dishes_many": "pratos que você pode fazer",
@@ -119,7 +117,6 @@
     "typeBody": "Adicione três ou mais. Separe por vírgulas para incluir vários de uma vez."
   },
   "mood": {
-    "step": "Etapa 3 de 3",
     "lead": "Está com",
     "poster": "vontade de quê?",
     "cuisine": "Culinária",
@@ -153,7 +150,12 @@
     "dairyFree": "Sem laticínios",
     "highProtein": "Rica em proteínas",
     "lowCarb": "Low carb",
-    "halal": "Halal"
+    "halal": "Halal",
+    "pescatarian": "Pescetariana",
+    "carnivore": "Carnívora",
+    "paleo": "Paleo",
+    "lowSodium": "Pouco sódio",
+    "kosher": "Kosher"
   },
   "results": {
     "lead": "Hoje à noite dá para fazer",
@@ -236,7 +238,8 @@
     "pendingBody": "Seu pagamento está sendo confirmado. O plano abre assim que terminar.",
     "claimed": "Esta assinatura pertence a outra conta do CookCan. Entre com ela.",
     "restored": "Seu plano está ativo de novo.",
-    "nothing": "Nenhuma assinatura ativa nesta conta Apple."
+    "nothing": "Nenhuma assinatura ativa nesta conta Apple.",
+    "fairUse": "*Ilimitado para uso pessoal razoável: até cerca de 40 vezes por dia."
   },
   "you": {
     "title": "Perfil",

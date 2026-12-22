@@ -5,7 +5,7 @@ import { useTranslation } from 'react-i18next';
 import { Platform, Pressable, ScrollView } from 'react-native';
 import Animated from 'react-native-reanimated';
 
-import { AVOIDS, CUISINE_PHOTOS, CUISINES, DIETS, TIMES } from '@/lib/data';
+import { AVOIDS, CUISINE_PHOTOS, CUISINES, DIETS, flipDiet, TIMES } from '@/lib/data';
 import { useStore } from '@/lib/store';
 
 import { Chip, CuisineCard, IconBtn, Row, Segmented, Txt } from './kit';
@@ -13,7 +13,7 @@ import { usePress } from './motion';
 import { c, f, s, shadow } from './theme';
 
 /** The controls for someone's usual cook. Onboarding shows them one step at a time, Preferences shows them all, and Mood reuses the stepper. */
-const DIET_ART: Record<string, string> = { none: '🍽️', keto: '🥑', vegetarian: '🥕', vegan: '🌱', glutenFree: '🌾', dairyFree: '🥛', highProtein: '🍗', lowCarb: '🥦', halal: '🌙' };
+const DIET_ART: Record<string, string> = { none: '🍽️', keto: '🥑', carnivore: '🥩', pescatarian: '🐟', paleo: '🍖', lowSodium: '🧂', kosher: '✡️', vegetarian: '🥕', vegan: '🌱', glutenFree: '🌾', dairyFree: '🥛', highProtein: '🍗', lowCarb: '🥦', halal: '🌙' };
 const AVOID_ART: Record<string, string> = { none: '👍', nuts: '🥜', eggs: '🥚', fish: '🐟', shellfish: '🦐', soy: '🫘', sesame: '🥯', pork: '🥓', alcohol: '🍷' };
 
 /** A picture tile, two to a row: easier to scan than a cloud of chips, and big enough to hit with a wet thumb. `struck` marks things being left out. */
@@ -36,7 +36,7 @@ export function DietTiles() {
   return (
     <Row wrap gap={12} style={{ justifyContent: 'space-between' }}>
       <Tile art={DIET_ART.none} label={t('onb.anything')} on={!diets.length} onPress={() => set({ diets: [] })} />
-      {DIETS.map((k) => <Tile key={k} art={DIET_ART[k]} label={t(`diet.${k}`)} on={diets.includes(k)} onPress={() => set({ diets: flip(diets, k) })} />)}
+      {DIETS.map((k) => <Tile key={k} art={DIET_ART[k]} label={t(`diet.${k}`)} on={diets.includes(k)} onPress={() => set({ diets: flipDiet(diets, k) })} />)}
     </Row>
   );
 }
@@ -54,7 +54,7 @@ export function AvoidTiles() {
 export function DietChips() {
   const { t } = useTranslation();
   const { diets, set } = useStore();
-  return <Row wrap gap={s.sm + 2}>{DIETS.map((k) => <Chip key={k} label={t(`diet.${k}`)} selected={diets.includes(k)} onPress={() => set({ diets: flip(diets, k) })} />)}</Row>;
+  return <Row wrap gap={s.sm + 2}>{DIETS.map((k) => <Chip key={k} label={t(`diet.${k}`)} selected={diets.includes(k)} onPress={() => set({ diets: flipDiet(diets, k) })} />)}</Row>;
 }
 export function CuisineRail({ compact }: { compact?: boolean }) {
   const { t } = useTranslation();

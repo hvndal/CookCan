@@ -29,7 +29,7 @@ function TierCard({ tier, plan, price, on, mine, onPress }: { tier: TierKey; pla
   const save = price.save;
   const scans = TIERS[tier].scans;
   const name = TIERS[tier].name;
-  const amount = scans === null ? t('unlock.unlimitedScans') : t('unlock.scansMonth', { n: scans });
+  const amount = scans === null ? `${t('unlock.unlimitedScans')}*` : t('unlock.scansMonth', { n: scans });
   const perMonth = t('unlock.perMonth', { price: price.perMonth });
   return (
     <Animated.View style={[anim, shadow.card, { borderRadius: r.lg }]}>
@@ -135,6 +135,7 @@ export default function Unlock() {
               {prices ? TIER_ORDER.map((k) => <TierCard key={k} tier={k} plan={plan} price={prices[k][plan]} on={tier === k} mine={mine === k} onPress={() => setTier(k)} />)
                 : <SkeletonGroup style={{ gap: s.md }}>{TIER_ORDER.map((k) => <Bone key={k} h={104} radius={r.lg} />)}</SkeletonGroup>}
             </View>
+            <Txt v="caption" color={c.muted}>{t('unlock.fairUse')}</Txt>
             <Txt v="bodyM" color={c.muted}>{t('unlock.body')}</Txt>
             <View style={{ gap: s.md }}>{benefit(Keyboard, t('unlock.b1'))}{benefit(Globe, t('unlock.b2'))}{benefit(Bookmark, t('unlock.b3'))}</View>
             <View style={{ gap: s.xs }}>

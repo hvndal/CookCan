@@ -76,7 +76,6 @@
     "noneBody": "Probeer het opnieuw met de deur wijd open en het licht aan, of typ wat je hebt."
   },
   "pick": {
-    "step": "Stap 2 van 3",
     "lead": "Dit hebben we",
     "poster": "gevonden.",
     "body": "Tik aan waarmee je wilt koken. Met drie of meer krijg je de beste ideeën.",
@@ -88,7 +87,6 @@
     "selected_one": "{{count}} geselecteerd",
     "selected_other": "{{count}} geselecteerd",
     "more": "Kies er drie of meer voor de beste ideeën.",
-    "next": "Kies een keuken",
     "rescan": "Opnieuw scannen",
     "basicsHint": "Voorraadkastklassiekers waarvan we uitgaan dat je ze hebt",
     "dishes_one": "gerecht dat je kunt maken",
@@ -112,7 +110,6 @@
     "typeBody": "Voeg er drie of meer toe. Scheid ze met komma’s om er meer tegelijk toe te voegen."
   },
   "mood": {
-    "step": "Stap 3 van 3",
     "lead": "Waar heb je",
     "poster": "zin in?",
     "cuisine": "Keuken",
@@ -146,7 +143,12 @@
     "dairyFree": "Zuivelvrij",
     "highProtein": "Eiwitrijk",
     "lowCarb": "Koolhydraatarm",
-    "halal": "Halal"
+    "halal": "Halal",
+    "pescatarian": "Pescotarisch",
+    "carnivore": "Carnivoor",
+    "paleo": "Paleo",
+    "lowSodium": "Zoutarm",
+    "kosher": "Koosjer"
   },
   "results": {
     "lead": "Vanavond kun je",
@@ -226,7 +228,8 @@
     "pendingBody": "Je betaling wordt bevestigd. Daarna is je abonnement meteen actief.",
     "claimed": "Dit abonnement hoort bij een ander CookCan-account. Log daarmee in.",
     "restored": "Je abonnement is weer actief.",
-    "nothing": "Geen actief abonnement gevonden voor dit Apple Account."
+    "nothing": "Geen actief abonnement gevonden voor dit Apple Account.",
+    "fairUse": "*Onbeperkt bij redelijk persoonlijk gebruik: tot ongeveer 40 keer per dag."
   },
   "you": {
     "title": "Profiel",

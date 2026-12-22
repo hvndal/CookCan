@@ -79,7 +79,6 @@
     "noneBody": "Réessaie avec la porte grande ouverte et la lumière allumée, ou écris ce que tu as."
   },
   "pick": {
-    "step": "Étape 2 sur 3",
     "lead": "Voici ce qu’on",
     "poster": "a trouvé.",
     "body": "Touche les ingrédients avec lesquels tu veux cuisiner. À partir de trois, les idées sont meilleures.",
@@ -92,7 +91,6 @@
     "selected_other": "{{count}} sélectionnés",
     "selected_many": "{{count}} sélectionnés",
     "more": "Choisis-en au moins trois pour de meilleures idées.",
-    "next": "Choisir une cuisine",
     "rescan": "Scanner à nouveau",
     "basicsHint": "Les basiques du garde-manger, que l’on suppose que tu as",
     "dishes_many": "plats à cuisiner",
@@ -119,7 +117,6 @@
     "typeBody": "Ajoute au moins trois ingrédients. Sépare-les par des virgules pour en ajouter plusieurs à la fois."
   },
   "mood": {
-    "step": "Étape 3 sur 3",
     "lead": "De quoi as-tu",
     "poster": "envie ?",
     "cuisine": "Cuisine",
@@ -153,7 +150,12 @@
     "dairyFree": "Sans produits laitiers",
     "highProtein": "Riche en protéines",
     "lowCarb": "Pauvre en glucides",
-    "halal": "Halal"
+    "halal": "Halal",
+    "pescatarian": "Pescétarien",
+    "carnivore": "Carnivore",
+    "paleo": "Paléo",
+    "lowSodium": "Pauvre en sel",
+    "kosher": "Casher"
   },
   "results": {
     "lead": "Tu peux préparer",
@@ -236,7 +238,8 @@
     "pendingBody": "Ton paiement est en cours de confirmation. Ta formule s’active dès que c’est fait.",
     "claimed": "Cet abonnement est lié à un autre compte CookCan. Connecte-toi avec celui-là.",
     "restored": "Ta formule est de nouveau active.",
-    "nothing": "Aucun abonnement actif pour ce compte Apple."
+    "nothing": "Aucun abonnement actif pour ce compte Apple.",
+    "fairUse": "*Illimité dans la limite d’un usage personnel raisonnable : environ 40 utilisations par jour."
   },
   "you": {
     "title": "Profil",

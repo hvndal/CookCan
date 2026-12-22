@@ -76,7 +76,6 @@
     "noneBody": "Prøv igjen med døren helt åpen og lyset på, eller skriv hva du har."
   },
   "pick": {
-    "step": "Trinn 2 av 3",
     "lead": "Dette er det",
     "poster": "vi fant.",
     "body": "Trykk på det du vil lage mat med. Tre eller flere gir de beste ideene.",
@@ -88,7 +87,6 @@
     "selected_one": "{{count}} valgt",
     "selected_other": "{{count}} valgt",
     "more": "Velg tre eller flere for de beste ideene.",
-    "next": "Velg kjøkken",
     "rescan": "Skann på nytt",
     "basicsHint": "Basisvarer fra spiskammeret som vi regner med at du har",
     "dishes_one": "rett du kan lage",
@@ -112,7 +110,6 @@
     "typeBody": "Legg til tre eller flere. Skill dem med komma for å legge til flere samtidig."
   },
   "mood": {
-    "step": "Trinn 3 av 3",
     "lead": "Hva har du",
     "poster": "lyst på?",
     "cuisine": "Kjøkken",
@@ -146,7 +143,12 @@
     "dairyFree": "Melkefri",
     "highProtein": "Proteinrik",
     "lowCarb": "Lavkarbo",
-    "halal": "Halal"
+    "halal": "Halal",
+    "pescatarian": "Pescetarisk",
+    "carnivore": "Karnivor",
+    "paleo": "Paleo",
+    "lowSodium": "Saltfattig",
+    "kosher": "Kosher"
   },
   "results": {
     "lead": "Du kan lage",
@@ -226,7 +228,8 @@
     "pendingBody": "Betalingen din bekreftes. Abonnementet åpnes så snart det er klart.",
     "claimed": "Abonnementet tilhører en annen CookCan-konto. Logg inn med den.",
     "restored": "Abonnementet er aktivt igjen.",
-    "nothing": "Fant ikke noe aktivt abonnement for denne Apple-kontoen."
+    "nothing": "Fant ikke noe aktivt abonnement for denne Apple-kontoen.",
+    "fairUse": "*Ubegrenset ved rimelig privat bruk: opptil ca. 40 ganger om dagen."
   },
   "you": {
     "title": "Deg",

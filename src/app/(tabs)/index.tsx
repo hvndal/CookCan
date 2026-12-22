@@ -26,7 +26,8 @@ export default function Home() {
   const { canScan, pro, tier, scansLeft, saved, savedRecipes, list, set } = useStore();
   const rise = useRise();
   const press = usePress(0.98);
-  const go = () => router.push(canScan ? '/cook/scan' : '/unlock');
+  /** Diet and cuisine first, then the camera, so the first thing after the photo is dinner. */
+  const go = () => (canScan ? router.push({ pathname: '/cook/mood', params: { next: 'scan' } }) : router.push('/unlock'));
   const hour = new Date().getHours();
   const greeting = hour < 12 ? t('home.goodMorning') : hour < 18 ? t('home.goodAfternoon') : t('home.goodEvening');
   const mine = useMemo(() => savedRecipes.filter((x) => saved.includes(x.id)).reverse().slice(0, 12), [savedRecipes, saved]);
@@ -41,7 +42,7 @@ export default function Home() {
   }, [calm, drift]);
   const kenBurns = useAnimatedStyle(() => ({ transform: [{ scale: 1 + drift.get() * 0.08 }, { translateX: drift.get() * -10 }] }));
   const left = list.filter((x) => !x.done).length;
-  const typeIt = () => { set({ photo: null, ingredients: [], recipes: [] }); router.push({ pathname: '/cook/fix', params: { from: 'scan' } }); };
+  const typeIt = () => { set({ photo: null, ingredients: [], recipes: [] }); router.push({ pathname: '/cook/mood', params: { next: 'type' } }); };
   const tile = (Icon: LucideIcon, label: string, note: string | null, onPress: () => void) => (
     <Pressable accessibilityRole="button" accessibilityLabel={[label, note].filter(Boolean).join(', ')} onPress={onPress}
       style={({ pressed }) => [shadow.soft, { flex: 1, backgroundColor: pressed ? c.sand : c.surface, borderRadius: 24, padding: s.lg, gap: s.md, minHeight: 108, justifyContent: 'space-between' }]}>

@@ -23,7 +23,10 @@ export const monthKey = (d = new Date()) => `${d.getFullYear()}-${String(d.getMo
 /** Shown under Help and in the legal pages. Set EXPO_PUBLIC_SUPPORT_EMAIL before release. */
 export const SUPPORT_EMAIL = process.env.EXPO_PUBLIC_SUPPORT_EMAIL || null;
 export const CUISINES = ['surprise', 'mediterranean', 'french', 'italian', 'mexican', 'indian', 'japanese', 'chinese', 'thai', 'middleEastern', 'korean', 'greek'] as const;
-export const DIETS = ['keto', 'vegetarian', 'vegan', 'glutenFree', 'dairyFree', 'highProtein', 'lowCarb', 'halal'] as const;
+export const DIETS = ['keto', 'carnivore', 'vegetarian', 'vegan', 'pescatarian', 'paleo', 'glutenFree', 'dairyFree', 'highProtein', 'lowCarb', 'lowSodium', 'halal', 'kosher'] as const;
+/** These answer the same question (how much meat?), so choosing one lets go of the others. */
+const ONE_OF = ['carnivore', 'vegetarian', 'vegan', 'pescatarian'];
+export const flipDiet = (list: string[], k: string) => (list.includes(k) ? list.filter((x) => x !== k) : [...list.filter((x) => !(ONE_OF.includes(k) && ONE_OF.includes(x))), k]);
 /** Things to keep out of every recipe: common allergens the diets above do not already cover, plus two everyday requests. */
 export const AVOIDS = ['nuts', 'eggs', 'fish', 'shellfish', 'soy', 'sesame', 'pork', 'alcohol'] as const;
 export const TIMES = ['15', '30', '45', 'any'] as const;

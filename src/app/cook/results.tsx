@@ -66,13 +66,14 @@ export default function Results() {
   };
   const ready = recipes.filter((x) => !x.missing), short = recipes.filter((x) => x.missing);
   const shown = useCountUp(loading || failed ? 0 : recipes.length);
+  const change = () => router.replace({ pathname: '/cook/mood', params: { next: 'results' } });
   const retry = () => { setLoading(true); setFailed(false); setAttempt((n) => n + 1); };
   /** Asks again, telling the server which dishes were already shown. Uses no scan. */
   const more = () => { seen.current = [...seen.current, ...recipes.map((x) => x.title)].slice(-12); scroll.current?.scrollTo({ y: 0, animated: false }); retry(); };
   return (
     <Screen pad={false}>
       <ScrollView ref={scroll} contentContainerStyle={{ padding: s.xxl, paddingTop: s.sm, paddingBottom: s.xxxl * 2, gap: s.xxl }} showsVerticalScrollIndicator={false}>
-        <Nav back={t('common.back')} right={<IconBtn label={t('results.refine')} onPress={() => router.back()}><SlidersHorizontal size={22} color={c.ink} /></IconBtn>} />
+        <Nav back={t('common.back')} right={<IconBtn label={t('results.refine')} onPress={change}><SlidersHorizontal size={22} color={c.ink} /></IconBtn>} />
         {loading ? (
           <View style={{ gap: s.lg }}>
             <Txt v="lead" color={c.muted}>{t('results.thinking')}</Txt>
@@ -95,7 +96,7 @@ export default function Results() {
               <Txt v="titleL" center accessibilityRole="header">{t('results.emptyTitle')}</Txt>
               <Txt color={c.muted} center>{t('results.emptyBody')}</Txt>
             </View>
-            <Button label={t('results.emptyCta')} onPress={() => router.back()} left={<SlidersHorizontal size={20} color={c.white} />} />
+            <Button label={t('results.emptyCta')} onPress={change} left={<SlidersHorizontal size={20} color={c.white} />} />
           </Animated.View>
         ) : (
           <>

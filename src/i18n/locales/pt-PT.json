@@ -44,7 +44,6 @@
     "noneBody": "Tenta de novo com a porta bem aberta e a luz acesa, ou escreve o que tens."
   },
   "pick": {
-    "step": "Passo 2 de 3",
     "lead": "Olha o que",
     "poster": "encontrámos.",
     "body": "Toca no que queres usar para cozinhar. Com três ou mais, as ideias são melhores.",
@@ -53,7 +52,6 @@
     "add": "Adicionar algo que nos escapou",
     "basics": "Também tenho sal, pimenta, óleo e água",
     "more": "Escolhe três ou mais para teres as melhores ideias.",
-    "next": "Escolher a cozinha",
     "rescan": "Novo scan"
   },
   "fix": {
@@ -65,7 +63,6 @@
     "typeBody": "Adiciona três ou mais. Separa-os por vírgulas para juntar vários de uma vez."
   },
   "mood": {
-    "step": "Passo 3 de 3",
     "lead": "O que te",
     "poster": "apetece hoje?",
     "cuisine": "Cozinha",

@@ -37,7 +37,7 @@ async function screens(b, k) {
   await q.goto('http://localhost:4173/cook/fix?from=scan'); await q.waitForTimeout(500);
   await q.locator('input:visible').first().fill(demo.join(',')); await q.keyboard.press('Enter'); await q.waitForTimeout(500);
   const last = async () => { const v = q.locator('[role=button]:visible'); await v.nth(await v.count() - 1).click(); };
-  await last(); await q.waitForTimeout(1300); await last(); await q.waitForTimeout(2800); const r = await shot();
+  await last(); await q.waitForTimeout(2800); const r = await shot();
   // 3. cooking
   await q.goto('http://localhost:4173/cook/cooking?id=c1'); await q.waitForTimeout(1500); const c = await shot();
   // 4. diets and foods to leave out, 5. the shopping list, 6. a recipe for eight instead of two

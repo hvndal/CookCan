@@ -76,7 +76,6 @@
     "noneBody": "Prøv igen med døren helt åben og lyset tændt, eller skriv, hvad du har."
   },
   "pick": {
-    "step": "Trin 2 af 3",
     "lead": "Her er, hvad",
     "poster": "vi fandt.",
     "body": "Tryk på det, du vil lave mad med. Tre eller flere giver de bedste idéer.",
@@ -88,7 +87,6 @@
     "selected_one": "{{count}} valgt",
     "selected_other": "{{count}} valgt",
     "more": "Vælg tre eller flere for at få de bedste idéer.",
-    "next": "Vælg køkken",
     "rescan": "Scan igen",
     "basicsHint": "Basisvarer fra spisekammeret, som vi går ud fra, du har",
     "dishes_one": "ret, du kan lave",
@@ -112,7 +110,6 @@
     "typeBody": "Tilføj tre eller flere. Adskil dem med komma for at tilføje flere på én gang."
   },
   "mood": {
-    "step": "Trin 3 af 3",
     "lead": "Hvad har du",
     "poster": "lyst til?",
     "cuisine": "Køkken",
@@ -146,7 +143,12 @@
     "dairyFree": "Mælkefri",
     "highProtein": "Proteinrig",
     "lowCarb": "Low carb",
-    "halal": "Halal"
+    "halal": "Halal",
+    "pescatarian": "Pescetarisk",
+    "carnivore": "Karnivor",
+    "paleo": "Palæo",
+    "lowSodium": "Saltfattig",
+    "kosher": "Kosher"
   },
   "results": {
     "lead": "Du kan lave",
@@ -226,7 +228,8 @@
     "pendingBody": "Din betaling bekræftes. Dit abonnement åbner, så snart det er klaret.",
     "claimed": "Abonnementet hører til en anden CookCan-konto. Log ind med den.",
     "restored": "Dit abonnement er aktivt igen.",
-    "nothing": "Intet aktivt abonnement på denne Apple-konto."
+    "nothing": "Intet aktivt abonnement på denne Apple-konto.",
+    "fairUse": "*Ubegrænset ved rimelig privat brug: op til ca. 40 gange om dagen."
   },
   "you": {
     "title": "Dig",

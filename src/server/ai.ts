@@ -72,6 +72,17 @@ export async function detectIngredients(image: { base64: string; mimeType: strin
 export type RecipeRequest = { ingredients: string[]; cuisine: string; diets: string[]; avoid: string[]; time: string; servings: number; basics: boolean; seen: string[]; locale: string; metric: boolean };
 const TEXTURE_NAMES: Texture[] = ['tomato', 'lemon', 'olive', 'herbs', 'pasta', 'toast', 'salad', 'pantry'];
 
+/** What each diet means, so "carnivore" or "kosher" is never left to guesswork. */
+const DIET_RULES: Record<string, string> = {
+  keto: 'keto (very low in carbohydrate, about 10 g net carbs or less per serving)',
+  carnivore: 'carnivore (only meat, fish, eggs and animal fats, with plain dairy if the cook has it; no vegetables, fruit, grains, legumes or plant oils, even if the cook has them)',
+  vegetarian: 'vegetarian (no meat, fish, gelatine or animal rennet)', vegan: 'vegan (nothing from animals, honey included)',
+  pescatarian: 'pescatarian (fish and seafood are fine, no other meat)', paleo: 'paleo (no grains, legumes, dairy or refined sugar)',
+  glutenFree: 'gluten-free', dairyFree: 'dairy-free', highProtein: 'high in protein (30 g or more per serving)', lowCarb: 'low in carbohydrate (30 g net carbs or less per serving)',
+  lowSodium: 'low in sodium (no added salt, no cured, brined or salty ingredients; season with herbs, spices and acid)',
+  halal: 'halal (no pork, no alcohol)', kosher: 'kosher in its ingredients (no pork or shellfish, never meat together with dairy)',
+};
+
 /** Dishes that can be cooked from the chosen ingredients, most of them needing nothing else. */
 export async function suggestRecipes(req: RecipeRequest): Promise<Recipe[]> {
   const ingredients = req.ingredients.map((i) => clean(i, 40)).filter(Boolean).slice(0, 40);
@@ -79,7 +90,7 @@ export async function suggestRecipes(req: RecipeRequest): Promise<Recipe[]> {
   const rules = [
     `The cook has: ${ingredients.join(', ')}. ${req.basics ? 'They also have salt, pepper, olive oil, neutral oil and water; never list those as missing.' : 'They have water but no salt, pepper or oil: treat those like any other ingredient.'}`,
     req.cuisine && req.cuisine !== 'surprise' ? `Cuisine: ${clean(req.cuisine, 30)}.` : 'Cuisine: your choice, vary it.',
-    req.diets.length ? `Every dish must be strictly ${req.diets.map((d) => clean(d, 20)).join(' and ')}.` : '',
+    req.diets.length ? `Every dish must be strictly: ${req.diets.map((d) => DIET_RULES[d] ?? clean(d, 20)).join('; and ')}. If the cook has too little that fits, suggest fewer dishes instead of bending this.` : '',
     req.avoid.length ? `Allergies and foods to avoid: ${req.avoid.map((d) => clean(d, 30)).join(', ')}. Never use these or anything made from them, not even as an optional extra, a garnish or the missing ingredient, even if the cook has them.` : '',
     req.seen.length ? `Already suggested, so offer different dishes: ${req.seen.map((d) => clean(d, 60)).join('; ')}.` : '',
     `Write each recipe for ${req.servings} ${req.servings === 1 ? 'person' : 'people'}.`,

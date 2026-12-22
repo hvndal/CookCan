@@ -76,7 +76,6 @@
     "noneBody": "Versuch es noch einmal mit weit offener Tür und Licht, oder tippe ein, was du dahast."
   },
   "pick": {
-    "step": "Schritt 2 von 3",
     "lead": "Das haben wir",
     "poster": "gefunden.",
     "body": "Tippe an, womit du kochen möchtest. Ab drei Zutaten gibt’s die besten Ideen.",
@@ -88,7 +87,6 @@
     "selected_one": "{{count}} ausgewählt",
     "selected_other": "{{count}} ausgewählt",
     "more": "Wähle mindestens drei für die besten Ideen.",
-    "next": "Länderküche wählen",
     "rescan": "Neu scannen",
     "basicsHint": "Vorratsklassiker, die wir bei dir voraussetzen",
     "dishes_one": "Gericht, das du kochen kannst",
@@ -112,7 +110,6 @@
     "typeBody": "Füge drei oder mehr hinzu. Trenne sie mit Kommas, um mehrere auf einmal einzugeben."
   },
   "mood": {
-    "step": "Schritt 3 von 3",
     "lead": "Worauf hast du",
     "poster": "heute Lust?",
     "cuisine": "Länderküche",
@@ -146,7 +143,12 @@
     "dairyFree": "Milchfrei",
     "highProtein": "Proteinreich",
     "lowCarb": "Low Carb",
-    "halal": "Halal"
+    "halal": "Halal",
+    "pescatarian": "Pescetarisch",
+    "carnivore": "Carnivore",
+    "paleo": "Paleo",
+    "lowSodium": "Salzarm",
+    "kosher": "Koscher"
   },
   "results": {
     "lead": "Heute Abend kannst du",
@@ -226,7 +228,8 @@
     "pendingBody": "Deine Zahlung wird bestätigt. Danach ist dein Abo sofort aktiv.",
     "claimed": "Dieses Abo gehört zu einem anderen CookCan-Konto. Melde dich mit diesem an.",
     "restored": "Dein Abo ist wieder aktiv.",
-    "nothing": "Kein aktives Abo für diesen Apple Account gefunden."
+    "nothing": "Kein aktives Abo für diesen Apple Account gefunden.",
+    "fairUse": "*Unbegrenzt bei angemessener privater Nutzung: bis zu etwa 40-mal am Tag."
   },
   "you": {
     "title": "Profil",

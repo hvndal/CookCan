@@ -41,7 +41,7 @@ export default function Fix() {
             </View>
           </View> : null}
         </ScrollView>
-        <View style={{ padding: s.xxl, paddingTop: s.md }}><Button label={t(typed ? 'pick.next' : 'fix.done')} disabled={typed && ingredients.length < 3} onPress={() => (typed ? router.replace('/cook/mood') : router.back())} /></View>
+        <View style={{ padding: s.xxl, paddingTop: s.md }}><Button label={t(typed ? 'mood.go' : 'fix.done')} disabled={typed && ingredients.length < 3} onPress={() => (typed ? router.push('/cook/results') : router.back())} /></View>
       </KeyboardAvoidingView>
     </Screen>
   );
