@@ -138,7 +138,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
         for (const part of names.split(/[,;\n\u3001\uFF0C]+/)) {
           const name = part.trim().slice(0, 40), id = idOf(name);
           if (!id) continue;
-          const at = next.findIndex((i) => i.id === id);
+          const at = next.findIndex((i) => i.id === id || idOf(i.name) === id);
           if (at >= 0) next[at] = { ...next[at], selected: true }; else next.push({ id, name, group: 'added', selected: true });
         }
         return { ...s, ingredients: next.slice(0, 40) };

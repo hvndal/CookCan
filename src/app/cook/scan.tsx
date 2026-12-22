@@ -7,7 +7,7 @@ import { StatusBar } from 'expo-status-bar';
 import { Image as ImageIcon, Keyboard, Sparkles, X, Zap } from 'lucide-react-native';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { AccessibilityInfo, Alert, Linking, Platform, StyleSheet, View } from 'react-native';
+import { AccessibilityInfo, Alert, Linking, Platform, StyleSheet, useWindowDimensions, View } from 'react-native';
 import Animated, { cancelAnimation, Easing, useAnimatedStyle, useReducedMotion, useSharedValue, withDelay, withRepeat, withSequence, withSpring, withTiming } from 'react-native-reanimated';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
@@ -28,7 +28,7 @@ function hash(str: string) {
   for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
   return h >>> 0;
 }
-/** The API gives no coordinates, so each label gets a stable slot: same fridge, same layout. Two columns, four rows. */
+/** Used when the server could not say where things are: each label gets a stable slot, same fridge, same layout. Two columns, four rows. */
 function layout(names: string[]) {
   const seed = names.join('|');
   const slots = [0, 1, 2, 3, 4, 5, 6, 7].sort((a, b) => hash(`${seed}${a}`) - hash(`${seed}${b}`));
@@ -39,6 +39,24 @@ function layout(names: string[]) {
     const right = 54 + (hash(`${name}x`) % 3);
     return { x: col === 0 ? left : right, y: 17 + row * 13 + (col === 1 ? 4 : 0) + (hash(`${name}y`) % 5) };
   });
+}
+/** Puts each label on its food. The photo fills the screen and is cropped at the sides, so positions are worked out on the enlarged photo, then nudged down until no two labels touch. */
+function onFood(items: Ingredient[], photo: { w: number; h: number }, W: number, H: number) {
+  const scale = Math.max(W / photo.w, H / photo.h);
+  const offX = (photo.w * scale - W) / 2, offY = (photo.h * scale - H) / 2;
+  const top = H * 0.14, bottom = H * 0.8;
+  const placed: { x: number; y: number; w: number }[] = [];
+  const spots = items.map((it, i) => ({ i, box: it.box!, w: Math.min(W * 0.4, 46 + it.name.length * 9.5) })).sort((a, b) => a.box[0] - b.box[0]);
+  const out: { x: number; y: number }[] = [];
+  for (const { i, box, w } of spots) {
+    const cx = ((box[1] + box[3]) / 2000) * photo.w * scale - offX, cy = ((box[0] + box[2]) / 2000) * photo.h * scale - offY;
+    const x = Math.min(W - w - 12, Math.max(12, cx - w / 2));
+    let y = Math.min(bottom, Math.max(top, cy - 20));
+    for (let n = 0; n < 12 && placed.some((p) => Math.abs(p.y - y) < 46 && x < p.x + p.w + 6 && p.x < x + w + 6); n++) y += 12;
+    placed.push({ x, y, w });
+    out[i] = { x: (x / W) * 100, y: (y / H) * 100 };
+  }
+  return out;
 }
 
 function PopPill({ label, index, x, y, reduced }: { label: string; index: number; x: number; y: number; reduced: boolean }) {
@@ -87,6 +105,9 @@ export default function Scan() {
   const [phase, setPhase] = useState<Phase>('live');
   const [shot, setShot] = useState<string | number | null>(null);
   const [found, setFound] = useState<Ingredient[]>([]);
+  const [total, setTotal] = useState(0);
+  const [size, setSize] = useState<{ w: number; h: number } | null>(null);
+  const { width: W, height: H } = useWindowDimensions();
   const web = Platform.OS === 'web';
   const busy = phase !== 'live';
   const working = useRef(false);
@@ -97,8 +118,8 @@ export default function Scan() {
   // iOS ignores accessibilityLiveRegion, so say each phase out loud for VoiceOver.
   useEffect(() => {
     if (phase === 'looking') AccessibilityInfo.announceForAccessibility(t('scan.looking'));
-    else if (phase === 'found') AccessibilityInfo.announceForAccessibility(t('scan.found', { count: found.length }));
-  }, [phase, found.length, t]);
+    else if (phase === 'found') AccessibilityInfo.announceForAccessibility(t('scan.found', { count: total }));
+  }, [phase, total, t]);
 
   // Pulse for the "looking" hint.
   const pulse = useSharedValue(1);
@@ -123,7 +144,9 @@ export default function Scan() {
         Alert.alert(t('scan.noneTitle'), t('scan.noneBody'), [{ text: t('scan.type'), onPress: typeIt }, { text: t('results.retry'), style: 'cancel' }]);
         return;
       }
-      setFound(ingredients.slice(0, 8));
+      // Labels go on what the server is sure about and can point to, first; eight is as many as stay readable.
+      setFound([...ingredients].sort((a, b) => Number(!!b.box && b.selected) - Number(!!a.box && a.selected)).slice(0, 8));
+      setTotal(ingredients.length);
       setPhase('found');
       // A screen-reader user moves on with a button; everyone else sees the labels land first.
       const sr = await AccessibilityInfo.isScreenReaderEnabled().catch(() => false);
@@ -167,9 +190,9 @@ export default function Scan() {
 
   const pills = useMemo(() => {
     const names = found.map((i) => i.name);
-    const spots = layout(names);
+    const spots = size && found.every((i) => i.box) ? onFood(found, size, W, H) : layout(names);
     return names.map((label, i) => ({ label, ...spots[i] }));
-  }, [found]);
+  }, [found, size, W, H]);
 
   const needsPermission = !web && permission && !permission.granted;
   // No live camera: a quiet pantry photo with a clear way forward instead of a dead screen.
@@ -204,9 +227,9 @@ export default function Scan() {
     <View style={{ flex: 1, backgroundColor: '#000' }}>
       <StatusBar style="light" />
       {shot !== null
-        ? <Image source={shot} style={StyleSheet.absoluteFill} contentFit="cover" />
+        ? <Image source={shot} style={StyleSheet.absoluteFill} contentFit="cover" onLoad={(e) => setSize({ w: e.source.width, h: e.source.height })} />
         : permission?.granted ? <CameraView ref={cam} style={StyleSheet.absoluteFill} facing="back" enableTorch={torch} /> : null}
-      {busy ? <View pointerEvents="none" style={[StyleSheet.absoluteFill, { backgroundColor: phase === 'looking' ? 'rgba(26,13,13,0.38)' : 'rgba(26,13,13,0.3)' }]} /> : null}
+      {busy ? <View pointerEvents="none" style={[StyleSheet.absoluteFill, { backgroundColor: phase === 'looking' ? 'rgba(26,13,13,0.38)' : 'rgba(26,13,13,0.12)' }]} /> : null}
       <LinearGradient pointerEvents="none" colors={['rgba(26,13,13,0.5)', 'rgba(26,13,13,0)']} style={{ position: 'absolute', top: 0, start: 0, end: 0, height: 160 }} />
       <LinearGradient pointerEvents="none" colors={['rgba(26,13,13,0)', 'rgba(26,13,13,0.7)']} style={{ position: 'absolute', bottom: 0, start: 0, end: 0, height: 240 }} />
       {phase === 'live' ? <CornerBrackets style={{ top: '19%', bottom: '31%', start: 28, end: 28 }} /> : null}
@@ -221,11 +244,11 @@ export default function Scan() {
             ? <GlassCircle label={t('scan.flash')} active={torch} onPress={() => setTorch((v) => !v)}><Zap size={22} color={torch ? c.butter : c.white} fill={torch ? c.butter : 'none'} /></GlassCircle>
             : <View style={{ width: 48 }} />}
         </Row>
-        <View style={{ alignItems: 'center' }}>
+        <View style={[{ alignItems: 'center' }, phase !== 'live' && { marginTop: 'auto', marginBottom: s.lg }]}>
           <Animated.View accessibilityLiveRegion="polite" style={[phase === 'looking' && pulseStyle]}>
             <Row gap={s.sm} style={phase === 'live' ? st.hint : { ...st.hint, ...shadow.lift }}>
               <Sparkles size={16} color={c.white} />
-              <Txt v="labelS" color={c.white}>{phase === 'looking' ? t('scan.looking') : phase === 'found' ? t('scan.found', { count: found.length }) : t('scan.hint')}</Txt>
+              <Txt v="labelS" color={c.white}>{phase === 'looking' ? t('scan.looking') : phase === 'found' ? t('scan.found', { count: total }) : t('scan.hint')}</Txt>
             </Row>
           </Animated.View>
         </View>

@@ -46,7 +46,7 @@ export default function SignIn() {
     if (x.name === 'AuthRetryableFetchError' || x.status === 0 || e instanceof TypeError) return fail(t('common.offline'));
     if (x.code === 'otp_expired' || x.code === 'invalid_credentials') return fail(t('auth.codeWrong'));
     if (x.status === 429 || x.code?.startsWith('over_')) return fail(t('auth.tooMany'));
-    if (x.code === 'email_address_invalid' || x.code === 'email_address_not_authorized' || x.code === 'validation_failed') return fail(t('auth.emailFailed'));
+    if (x.code === 'email_address_invalid' || x.code === 'email_address_not_authorized' || (x.code === 'validation_failed' && step !== 'choose')) return fail(t('auth.emailFailed'));
     fail(t('common.failed'));
   };
   const run = async (work: () => Promise<{ error: unknown }>, then?: () => void) => {

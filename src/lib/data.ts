@@ -47,7 +47,8 @@ export const CUISINE_PHOTOS = {
   middleEastern: require('@/assets/cuisine/middleEastern.jpg'), korean: require('@/assets/cuisine/korean.jpg'), greek: require('@/assets/cuisine/greek.jpg'),
 } as const;
 export type ListItem = { id: string; name: string; done: boolean };
-export type Ingredient = { id: string; name: string; group: 'fresh' | 'fridge' | 'added'; selected: boolean };
+/** `box` is where the food sits in the photo: top, left, bottom, right, each 0 to 1000. Absent for typed ingredients. */
+export type Ingredient = { id: string; name: string; group: 'fresh' | 'fridge' | 'added'; selected: boolean; box?: [number, number, number, number] };
 export type Recipe = {
   id: string; title: string; minutes: number; kcal: number; servings: number; texture: Texture;
   missing?: string; macros: string; ingredients: [string, string][]; steps: string[];

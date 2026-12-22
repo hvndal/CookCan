@@ -1,0 +1,104 @@
+{
+ "en-US": [
+  "Tomatoes",
+  "Eggs",
+  "Feta",
+  "Spinach"
+ ],
+ "en-CA": [
+  "Tomatoes",
+  "Eggs",
+  "Feta",
+  "Spinach"
+ ],
+ "en-GB": [
+  "Tomatoes",
+  "Eggs",
+  "Feta",
+  "Spinach"
+ ],
+ "en-AU": [
+  "Tomatoes",
+  "Eggs",
+  "Feta",
+  "Spinach"
+ ],
+ "fr-FR": [
+  "Tomates",
+  "Œufs",
+  "Feta",
+  "Épinards"
+ ],
+ "fr-CA": [
+  "Tomates",
+  "Œufs",
+  "Feta",
+  "Épinards"
+ ],
+ "de-DE": [
+  "Tomaten",
+  "Eier",
+  "Feta",
+  "Spinat"
+ ],
+ "es-ES": [
+  "Tomates",
+  "Huevos",
+  "Feta",
+  "Espinacas"
+ ],
+ "es-MX": [
+  "Tomates",
+  "Huevos",
+  "Feta",
+  "Espinacas"
+ ],
+ "pt-BR": [
+  "Tomates",
+  "Ovos",
+  "Feta",
+  "Espinafre"
+ ],
+ "pt-PT": [
+  "Tomates",
+  "Ovos",
+  "Feta",
+  "Espinafres"
+ ],
+ "nl-NL": [
+  "Tomaten",
+  "Eieren",
+  "Feta",
+  "Spinazie"
+ ],
+ "sv": [
+  "Tomater",
+  "Ägg",
+  "Fetaost",
+  "Spenat"
+ ],
+ "da": [
+  "Tomater",
+  "Æg",
+  "Feta",
+  "Spinat"
+ ],
+ "no": [
+  "Tomater",
+  "Egg",
+  "Feta",
+  "Spinat"
+ ],
+ "ja": [
+  "トマト",
+  "卵",
+  "フェタチーズ",
+  "ほうれん草"
+ ],
+ "ko": [
+  "토마토",
+  "달걀",
+  "페타 치즈",
+  "시금치"
+ ]
+}
